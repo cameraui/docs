@@ -4,22 +4,22 @@ title: Streaming
 
 # Streaming
 
-**Settings → Streaming** (admins only) sets what the streaming engine offers other apps: the camera streams over RTSP, the ONVIF export, the RTMP server, WebRTC for live view and the HomeKit port. Most changes apply while everything keeps running. A new RTSP or WebRTC port restarts the streaming engine, the page asks first, and live views and recordings pause for a few seconds. Without host networking in Docker, publish a changed port as well.
+**Settings → Streaming** (admins only) sets what the streaming engine offers other apps: the camera streams over RTSP, the ONVIF server, the RTMP server, WebRTC for live view and the HomeKit port. Most changes apply while everything keeps running. A new RTSP or WebRTC port restarts the streaming engine, the page asks first, and live views and recordings pause for a few seconds. Without host networking in Docker, publish a changed port as well.
 
 ## RTSP
 
-Other apps take each camera stream over RTSP, on port 2001 by default.[^desktop] The camera's **Sources** tab shows the **RTSP URL** of every stream.
+Other apps take each camera stream over RTSP, on port 2001 by default.[^desktop] A camera's settings show the RTSP URL of each of its streams under **Streaming**.
 
 - **Username** and **Password.** The login other apps use for the streams. A new installation starts with the username `cameraui` and a random password. An older one may still use `admin` and `admin`, which anyone on your network can guess, so change it there. Apps that use the old login need the new one.
 - **Default query.** What an app gets when its RTSP URL asks for nothing else: **Video and audio** by default. The other choices narrow it to the video or to MP4 codecs, or widen it to every audio track or every track. **Own query** takes any query the streaming engine understands.
 
 ## ONVIF
 
-**ONVIF export** starts the ONVIF server, on port 2005 by default, and **Address** shows what other apps enter. See [ONVIF export](/cameras/onvif-export).
+**ONVIF server** starts the ONVIF device with all cameras, on port 2005 by default, and **Address** shows what other apps enter. A camera gets a device of its own in its settings under **Streaming**. See [ONVIF export](/cameras/onvif-export).
 
 ## RTMP
 
-**RTMP server** starts the RTMP server, on port 2003 by default. Apps send RTMP streams to camera.ui or take camera streams from it, with **Address** followed by the name of a stream, as in its RTSP URL. The RTMP server has no login: while it is on, anyone on your network can take the camera streams and send their own. A stream stays off the RTMP server when you switch off **RTMP** for it in the camera's **Sources** tab.
+**RTMP server** starts the RTMP server, on port 2003 by default. Apps send RTMP streams to camera.ui or take camera streams from it, with **Address** followed by the name of a stream, as in its RTSP URL. The RTMP server has no login: while it is on, anyone on your network can take the camera streams and send their own. A camera's settings show the addresses of its streams under **Streaming**, and its streams stay off the RTMP server when you switch off **RTMP** there.
 
 ## WebRTC
 

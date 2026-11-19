@@ -21,7 +21,7 @@ Für Admins verfügbar:
 - **Benutzer.** Konten, Rollen und aktive Sitzungen. Siehe [Benutzer](/de/admin/users).
 - **Aufnahmen.** Aufnahme- und Speicher-Optionen. Siehe [Aufnahmen](/de/recording/).
 - **Remote Zugriff.** Den Server von außen erreichen, die Adressen, über die Apps ihn im eigenen Netzwerk erreichen, sowie Reverse-Proxy und Anmeldung über Proxy. Siehe [Remote-Zugriff](/de/remote/).
-- **Streaming.** RTSP, ONVIF-Export, WebRTC und die übrigen Streaming-Ports. Siehe [Streaming](/de/admin/streaming).
+- **Streaming.** RTSP, der ONVIF-Server, RTMP, WebRTC und die übrigen Streaming-Ports. Siehe [Streaming](/de/admin/streaming).
 - **MQTT.** Verbinde camera.ui mit einem MQTT-Broker. Siehe [MQTT](/de/admin/mqtt).
 - **Assistent.** Modelle, Verhalten und Werkzeuge des Assistenten. Siehe [Assistent einrichten](/de/admin/assistant-setup).
 - **Backup.** Dein Setup sichern und wiederherstellen, sowie wiederkehrende Backups planen. Siehe [Backup](/de/admin/backup).

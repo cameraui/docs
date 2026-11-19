@@ -4,22 +4,22 @@ title: Streaming
 
 # Streaming
 
-**Einstellungen → Streaming** (nur Admins) legt fest, was die Streaming-Engine anderen Apps anbietet: die Kamerastreams über RTSP, den ONVIF-Export, den RTMP-Server, WebRTC für die Live-Ansicht und den HomeKit-Port. Die meisten Änderungen gelten, während alles weiterläuft. Ein neuer RTSP- oder WebRTC-Port startet die Streaming-Engine neu, die Seite fragt vorher, und Live-Ansichten und Aufnahmen setzen ein paar Sekunden aus. Läuft Docker ohne Host-Netzwerk, gib einen geänderten Port auch dort frei.
+**Einstellungen → Streaming** (nur Admins) legt fest, was die Streaming-Engine anderen Apps anbietet: die Kamerastreams über RTSP, den ONVIF-Server, den RTMP-Server, WebRTC für die Live-Ansicht und den HomeKit-Port. Die meisten Änderungen gelten, während alles weiterläuft. Ein neuer RTSP- oder WebRTC-Port startet die Streaming-Engine neu, die Seite fragt vorher, und Live-Ansichten und Aufnahmen setzen ein paar Sekunden aus. Läuft Docker ohne Host-Netzwerk, gib einen geänderten Port auch dort frei.
 
 ## RTSP
 
-Andere Apps holen sich jeden Kamerastream über RTSP, standardmäßig auf Port 2001.[^desktop] Der Tab **Quellen** der Kamera zeigt die **RTSP-URL** jedes Streams.
+Andere Apps holen sich jeden Kamerastream über RTSP, standardmäßig auf Port 2001.[^desktop] Die Einstellungen einer Kamera zeigen unter **Streaming** die RTSP-URL jedes ihrer Streams.
 
 - **Benutzername** und **Passwort.** Die Anmeldung, mit der andere Apps die Streams holen. Eine neue Installation startet mit dem Benutzernamen `cameraui` und einem zufälligen Passwort. Eine ältere nutzt eventuell noch `admin` und `admin`, das kann jeder in deinem Netzwerk erraten, ändere es dort also. Apps mit der alten Anmeldung brauchen die neue.
 - **Standard-Query.** Was eine App bekommt, wenn ihre RTSP-URL nichts anderes verlangt: standardmäßig **Video und Ton**. Die übrigen Optionen beschränken das auf das Video oder auf MP4-Codecs oder erweitern es auf alle Tonspuren oder alle Spuren. **Eigene Query** nimmt jede Query, die die Streaming-Engine versteht.
 
 ## ONVIF
 
-**ONVIF-Export** startet den ONVIF-Server, standardmäßig auf Port 2005, und **Adresse** zeigt, was andere Apps eintragen. Siehe [ONVIF-Export](/de/cameras/onvif-export).
+**ONVIF-Server** startet das ONVIF-Gerät mit allen Kameras, standardmäßig auf Port 2005, und **Adresse** zeigt, was andere Apps eintragen. Ein eigenes Gerät bekommt eine Kamera in ihren Einstellungen unter **Streaming**. Siehe [ONVIF-Export](/de/cameras/onvif-export).
 
 ## RTMP
 
-**RTMP-Server** startet den RTMP-Server, standardmäßig auf Port 2003. Apps senden RTMP-Streams an camera.ui oder holen Kamerastreams von dort ab, mit der **Adresse** und dahinter dem Namen eines Streams, wie in dessen RTSP-URL. Der RTMP-Server hat keine Anmeldung: Solange er läuft, kann jeder in deinem Netzwerk die Kamerastreams abholen und eigene senden. Ein Stream bleibt dem RTMP-Server fern, wenn du für ihn im Tab **Quellen** der Kamera **RTMP** ausschaltest.
+**RTMP-Server** startet den RTMP-Server, standardmäßig auf Port 2003. Apps senden RTMP-Streams an camera.ui oder holen Kamerastreams von dort ab, mit der **Adresse** und dahinter dem Namen eines Streams, wie in dessen RTSP-URL. Der RTMP-Server hat keine Anmeldung: Solange er läuft, kann jeder in deinem Netzwerk die Kamerastreams abholen und eigene senden. Die Einstellungen einer Kamera zeigen unter **Streaming** die Adressen ihrer Streams, und ihre Streams bleiben dem RTMP-Server fern, wenn du dort **RTMP** ausschaltest.
 
 ## WebRTC
 

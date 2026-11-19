@@ -148,7 +148,8 @@ camera.ui nutzt diese Ports (durch Host-Networking bereits abgedeckt):
 | 2002 | tcp | SRTP |
 | 2003 | tcp | RTMP, nur wenn du es [einschaltest](/de/admin/streaming#rtmp) |
 | 2004 | tcp/udp | WebRTC |
-| 2005 | tcp | ONVIF, nur wenn du es [einschaltest](/de/cameras/onvif-export) |
+| 2005 | tcp | ONVIF, nur wenn du es [einschaltest](/de/cameras/onvif-export#onvif-server) |
+| frei wählbar | tcp | ONVIF, der Port jeder Kamera mit [eigenem Gerät](/de/cameras/onvif-export#ein-gerät-pro-kamera) |
 | 1883 | tcp | MQTT-Broker, nur wenn du den eingebauten aktivierst |
 
 WebRTC-Medien laufen über UDP auf 2004, TCP auf demselben Port ist der Fallback. Ohne Host-Networking beide mappen.
