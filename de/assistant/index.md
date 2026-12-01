@@ -78,4 +78,6 @@ Die Antworten kommen von einem Sprachmodell und können falsch sein. Wo es darau
 
 **[Assistent einrichten](/de/admin/assistant-setup)** — Modelle, welche Plugins sie nutzen dürfen, Grenzen und der MCP-Endpunkt.
 
+**[Ein KI-Assistent für deine Kameras](https://cameraui.com/de/guides/camera-ai-assistant-mcp)** — Ratgeber auf cameraui.com: Chat und MCP im Vergleich und welches Modell passt.
+
 [^license]: Die Aufnahme-Werkzeuge bauen auf der Aufnahme (NVR) auf, die ein aktives camera.ui-Abo braucht.

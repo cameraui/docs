@@ -10,9 +10,17 @@ The **Settings → System** page (admins only) handles the server's version, the
 
 It shows the **server** version, and the **app** version in the desktop and mobile apps. Installing updates happens on the [Updates page](/install/updating#the-updates-page); what stays here is **Manage**, which lists every published version to install a specific one, and **Beta updates**, the toggle at the top of the page that decides whether pre-releases are offered at all. When an installed version needs a restart to take effect, the version line shows both and offers **Restart**. See [Updating](/install/updating) for how updates work across platforms.
 
-## Instance language
+## Language and units
 
-**Instance language** in the same card is the language of notifications and of the texts plugins write, such as [AI descriptions](/detection/genai-descriptions). Notification texts exist in English and German so far, with any other language they stay English. Each user picks their own interface language under **Appearance**.
+The **Language & units** card holds two settings for the whole installation, **Save** applies them.
+
+### Instance language
+
+**Instance language** is the language of notifications and of the texts plugins write, such as [AI descriptions](/detection/genai-descriptions). Notification texts exist in English and German so far, with any other language they stay English. Each user picks their own interface language under **Appearance**.
+
+### Units
+
+**Units** decides how readings and lengths are shown, metric (°C, km, m) or imperial (°F, mi, ft). It applies wherever a reading appears or is entered: sensor states, thermostat targets, automations, the assistant's answers and AI descriptions, and also to the lengths on the [floor plan](/cameras/floor-plan) and the radius of a geofence. Automation thresholds keep their value when you switch, they are only shown in the other unit.
 
 ## Server
 

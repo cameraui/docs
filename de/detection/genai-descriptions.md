@@ -29,5 +29,8 @@ Mit einem lokalen Modell (Ollama, ein lokaler OpenAI-kompatibler Server, ein Plu
 
 Ein gezeichneter Grundriss ergänzt die Prompts um Text-Kontext: wie die Räume zusammenhängen, Gehzeiten zwischen den Kameras und was Sensoren in der Nähe gerade melden.
 
-[^license]: KI-Beschreibungen bauen auf Aufnahmen auf, die ein aktives camera.ui-Abo erfordern.
+## Nächste Schritte
 
+**[KI-Benachrichtigungen für Kameras](https://cameraui.com/de/guides/ai-camera-notifications)** — Ratgeber auf cameraui.com: lokales oder Cloud-Modell und ein Push über mehrere Kameras.
+
+[^license]: KI-Beschreibungen bauen auf Aufnahmen auf, die ein aktives camera.ui-Abo erfordern.

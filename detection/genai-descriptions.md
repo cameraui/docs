@@ -29,5 +29,8 @@ With a local model (Ollama, a local OpenAI-compatible server, a plugin model), e
 
 A drawn floor plan adds text context to the prompts: how the rooms connect, walking times between cameras, and what nearby sensors read at the time.
 
-[^license]: AI descriptions build on recording, which requires an active camera.ui subscription.
+## Next steps
 
+**[AI camera notifications](https://cameraui.com/guides/ai-camera-notifications)** — guide on cameraui.com: a local or a cloud model, and one push across several cameras.
+
+[^license]: AI descriptions build on recording, which requires an active camera.ui subscription.

@@ -20,7 +20,7 @@ Dann ziehst du Teile aus der Palette auf die Fläche. Am Telefon öffnet der Plu
 - **Art.** Ein Raum ist **Innen**, **Außen, auf dem Grundstück** oder **Außenwelt**. Das Letzte ist Straße, Gehweg, Nachbargrundstück: Wer von dort kommt, wurde vorher nirgends gesehen, camera.ui sucht dann keine frühere Sichtung. Zeichne das Tor oder den Vorweg dorthin, wo man hereinkommt.
 - **Verbindungen.** Räume, die sich nur eine Wand teilen, sind nicht verbunden. Setz eine **Tür**, einen **Offenen Durchgang** oder eine **Treppe** auf die gemeinsame Wand, schieb sie auf der Wand entlang und zieh an den Punkten die Breite. Zwischen zwei Ebenen ist die Verbindung immer eine Treppe.
 - **Kameras.** Zieh eine Kamera in den Raum, den sie beobachtet, und stell rechts **Blickrichtung**, **Blickwinkel** und **Reichweite** ein. Der Kegel auf dem Plan folgt, und der Raum, in den du sie ziehst, wird ihr Raum in den [Kamera-Einstellungen](/de/cameras/settings). Eine Kamera ohne Raum trägt nichts zum räumlichen Kontext bei.
-- **Sensoren.** Genauso. Ein Kontakt oder ein Schloss, das genau eine Tür meldet, bekommt **Gehört zu Durchgang**, damit sein Zustand als diese Tür gelesen wird und nicht als etwas im Raum.
+- **Sensoren.** Genauso. Ein Kontakt oder ein Schloss, das genau eine Tür meldet, bekommt **Gehört zu Durchgang**, damit sein Zustand als diese Tür gelesen wird und nicht als etwas im Raum. Die eigenen Sensoren einer Kamera, ihr Licht oder ihre Sirene etwa, bleiben im Raum ihrer Kamera und ziehen mit ihr um.
 - **Norden.** Zieh den Kompass, bis er zur Wirklichkeit passt.
 - **Notiz.** Räume, Kameras, Sensoren und Verbindungen nehmen je eine freie Notiz für das, was die Zeichnung nicht zeigt. Die KI liest sie mit, wenn sie ein Ereignis beschreibt.
 
@@ -32,7 +32,7 @@ Zentimetergenauigkeit bringt nichts. Räume in ungefähr der richtigen Größe a
 
 - Der Kegel einer Kamera leuchtet, während sie etwas sieht, mit Symbolen für das Erkannte.
 - Zeig auf eine Kamera für ihr Livebild und **Kamera öffnen**.
-- Zeig auf einen Sensor für seinen Zustand. Admins bedienen dort auch Geräte: Ein Licht schaltet, eine Alarmanlage bietet ihre Modi an.
+- Zeig auf einen Sensor oder wähl ihn aus, um seine [Karte](/de/sensors/controls#karten) zu sehen. Admins bedienen dort ihr Zubehör.
 - **Blinde Bereiche** schraffiert jeden Teil eines Raums, den keine Kamera abdeckt.
 
 ## Wofür der Plan genutzt wird

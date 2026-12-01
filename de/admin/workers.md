@@ -43,7 +43,7 @@ worker:
 
 Unter `name` erscheint der Worker auf dem Master. Ohne den Eintrag nimmt er seinen Hostnamen.
 
-Unter dem Code zeigt der Master seinen Fingerabdruck. Der Worker schreibt beim Pairing denselben Fingerabdruck ins Log; ein anderer heißt, dass er sich mit einer anderen Maschine gekoppelt hat.
+Unter dem Code zeigt der Master die **Master-Adresse für eine Desktop-App**, die Adresse, die du eingibst, wenn eine [Desktop-App](/de/admin/worker-setup#desktop-app) als Worker dazukommt. Darunter zeigt er seinen Fingerabdruck. Der Worker schreibt beim Pairing denselben Fingerabdruck ins Log; ein anderer heißt, dass er sich mit einer anderen Maschine gekoppelt hat.
 
 Nur der erste Start braucht den Code, und er darf danach in der Konfiguration stehen bleiben: ein verbrauchter Code wird nie wieder gesendet. Ein Worker, der startet, bevor der Master erreichbar ist, versucht es weiter, mindestens einmal pro Minute. Ein Worker ohne Code oder mit einem Code, den der Master abgelehnt hat, läuft weiter und wartet auf einen neuen. Er liest `camera.ui.yaml` alle 30 Sekunden, ein neuer Code in einer Umgebungsvariable gilt ab dem nächsten Start des Containers.
 

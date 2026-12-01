@@ -14,6 +14,8 @@ Hinter Apache, nginx, Traefik oder einem anderen Reverse-Proxy braucht camera.ui
 
 **Verbindungen bleiben lange offen.** Ein Live-Stream hält eine Verbindung so lange, wie du zusiehst. Proxy-Timeouts im Sekundenbereich zerschneiden das Bild in regelmäßigen Abständen.
 
+**Der ursprüngliche Hostname muss ankommen.** MCP-Clients, die sich [im Browser anmelden](/de/admin/assistant-setup#mcp-die-instanz-aus-anderen-ki-werkzeugen-nutzen), prüfen, dass die Adresse, die camera.ui nennt, die ist, die sie aufgerufen haben. Reiche den `Host`-Header weiter, wie in den Beispielen unten, oder `X-Forwarded-Host` von einem [vertrauenswürdigen Proxy](#proxy-auf-einer-anderen-maschine).
+
 **Nur ein vertrauenswürdiger Proxy reicht die Adresse des Clients weiter.** camera.ui liest `X-Forwarded-For` von einem Proxy auf derselben Maschine, der sich über `127.0.0.1` oder `::1` verbindet, und von den Adressen, denen du [vertraust](#proxy-auf-einer-anderen-maschine). Hinter jedem anderen Proxy zeigen die Sitzungslisten die Adresse des Proxys.
 
 ## Apache
@@ -105,7 +107,7 @@ Dieser Listener bindet sich an dieselbe Adresse wie der Hauptport, ist also in d
 
 ## Andere Websites
 
-Eine Seite unter einer anderen Adresse, etwa ein Dashboard, kann die API von camera.ui aus dem Browser nur aufrufen, wenn ihre Adresse unter **Erlaubte Websites** in der Karte **Reverse-Proxy** steht, als `https://dashboard.example.com`.
+Eine Seite unter einer anderen Adresse, etwa ein Dashboard, kann die API von camera.ui aus dem Browser nur aufrufen, wenn ihre Adresse unter **Erlaubte Websites** in der Karte **Reverse-Proxy** steht, als `https://dashboard.example.com`. Dort gehört auch die Adresse eines anderen camera.ui-Servers hin, der als [Instanz](/de/admin/instances) zu diesem wechselt.
 
 ## Wenn die Oberfläche lädt, aber leer bleibt
 

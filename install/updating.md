@@ -14,7 +14,7 @@ Before the server installs a new version, from **Update all** or on its own, cam
 
 A row can also say why it cannot be updated from here. **Updates with the desktop app** means an app too old to install its own updates remotely, so update it on its machine. **No launcher, update it on its own machine** means a worker that runs without the camera.ui service, which is what installs new versions. **Update it once on its own machine** means a worker on a release too old to take updates from the master. **Requires Node.js …** means the new version needs a newer Node.js than this machine runs, see [Updating Node.js](/install/linux#updating-node-js).
 
-camera.ui checks for new versions every 10 minutes and notifies you when the server, a plugin or a worker has one.
+camera.ui checks for new versions every 10 minutes and notifies you when the server, a plugin or a worker has one. A version that was withdrawn after its release is neither offered as an update nor listed in the version picker.
 
 ## Updating the server
 
@@ -60,4 +60,4 @@ To update the **server**, use the **Updates** page, or run `cameraui update-serv
 
 ## Updating the mobile apps
 
-The [mobile apps](/install/mobile) update through the App Store and Google Play (on iOS during the beta: TestFlight), and also receive over-the-air updates to the interface.
+The [mobile apps](/install/mobile) update through the App Store and Google Play (on iOS during the beta: TestFlight), and also receive over-the-air updates to the interface. The app installs such an update when you tap the update notice, or the next time it goes to the background.

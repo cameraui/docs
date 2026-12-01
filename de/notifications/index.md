@@ -21,6 +21,12 @@ Die Liste behält die letzten 100 Alarme pro Kamera, pro Plugin, pro Automation 
 
 Beide Arten von Einträgen bleiben in der Liste und lösen nie einen Push aus.
 
+### Stummschalten
+
+Die durchgestrichene Glocke neben den Einstellungen in der ganzen Liste schaltet deine Alarme für 1, 8 oder 24 Stunden stumm oder bis du sie wieder einschaltest, die in der Glocke für 1 Stunde. Push und die Desktop-App bleiben dann auf allen deinen Geräten still, kritische Alarme kommen weiter durch, und die Liste bleibt aktuell. Solange stummgeschaltet ist, ist das Glocken-Symbol oben durchgestrichen und eine Zeile über der Liste sagt, bis wann. **Wieder einschalten** beendet es.
+
+Die durchgestrichene Glocke in den Details eines Kamera-Alarms schaltet nur diese Kamera 1 Stunde stumm.
+
 ## Push aufs Handy bekommen
 
 Push aufs Handy braucht alles davon. Fehlt eines, landen Alarme nur in der In-App-Glocke:
@@ -75,7 +81,7 @@ Jede Kamera hat eigene Benachrichtigungs-Einstellungen, in den [Einstellungen](/
 - **Kameras ohne Objekterkennung.** Sie senden stattdessen **Motion Detected** mit Bild, einmal pro Ereignis. Ihre [Bewegungszonen](/de/cameras/zones-and-masks#bewegungszonen) legen fest, wo Bewegung zählt, und die Sperrzeit gilt.
 - **Welche Gesichter und Kennzeichen dich alarmieren.** Legen ebenfalls die [Alarmzonen](/de/cameras/zones-and-masks#wer-genau-und-welches-kennzeichen) fest. Eine Zone kann benennen, für wen sie meldet, mit Einträgen für unbekannte Gesichter und für alle Hinterlegten, und dasselbe für Kennzeichen. Nichts ausgewählt meldet für alle.
 - **Bei Geräuschen melden.** Welche Geräusche, etwa Alarme oder Glasbruch.
-- **Bei Sensoren melden.** Welche Sensor-Trigger eine Benachrichtigung schicken, etwa eine Türklingel, ein Kontakt, ein Schloss oder ein Rauchmelder. Schalter, Lichter und Strom melden, wenn sie eingeschaltet werden.
+- **Bei Sensoren melden.** Welche Sensor-Trigger eine Benachrichtigung schicken, etwa eine Türklingel, ein Kontakt, ein Schloss oder ein Rauchmelder. Geräte wie Schalter, Lichter oder Ventilatoren melden, wenn sie eingeschaltet werden, siehe [die Kaskade](/de/detection/motion#die-kaskade), wann welcher Sensor zählt.
 - **Geschwindigkeit.** Wie lange auf ein gutes Bild gewartet wird. **Immediate** sendet sofort, mit Bild nur, wenn schon eines da ist. **Balanced** (Standard) wartet bis zu 2 Sekunden, **Best** bis zu 4. Ein erkanntes Gesicht sendet immer sofort, das Bild wird danach leise nachgereicht.
 - **Sperrzeit (Sekunden).** Eine Ruhephase nach einem Alarm. Standardmäßig 30 Sekunden, bis zu 600. Türklingel und Alarme umgehen sie.
 - **Video in der Benachrichtigung.** Hängt einen kurzen Clip des Moments an den Push. Auf dem iPhone spielt er direkt in der Benachrichtigung, auf Android animiert die aufgeklappte Benachrichtigung den Clip Bild für Bild,[^androidframes] und der In-App-Alarm öffnet mit einem Player. Nutzt die niedrigste aufgezeichnete Qualität. Standardmäßig aus.

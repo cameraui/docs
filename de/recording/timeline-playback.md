@@ -16,7 +16,7 @@ Mit der **Zeitleiste** einer Kamera scrubbst du durch ihr aufgenommenes Material
 - **Ereignis-Markierungen** zeigen ein Vorschaubild. Ein Klick darauf oder auf eine volle Ereignis-Leiste spielt ab ihrem Beginn.
 - **Bewegung, Geräusche, Sensoren und Linienübertritte** innerhalb eines Ereignisses erscheinen als kleine Punkte, jeder dort, wo er begann. Liegen Punkte für die Zoomstufe zu dicht, werden sie zu einem mit der Anzahl neben seinem Icon. Fahr über einen Punkt, um zu sehen, was es war und wann, ein Klick springt dorthin.
 - **Klingeln und Alarme.** Ein Türklingel-Druck, eine Sirene, eine Alarmanlage, ein Kontakt-Ereignis oder ein Alarmgeräusch erscheint als volle Ereignis-Leiste mit eigenem Icon und Vorschaubild, auch wenn die Kamera nichts gesehen hat. Ein Klingeln während eines laufenden Bewegungs-Ereignisses erscheint sofort, nicht erst wenn die Bewegung endet.
-- **Filter, Export und Aufnahmen löschen** liegen hinter dem Pfeil-Button in einer Ecke der Timeline. Ein Punkt am Pfeil zeigt, dass ein Filter aktiv ist.
+- **Filter, Export und Aufnahmen löschen** liegen hinter dem Pfeil-Button in einer Ecke der Timeline. Ein Punkt am Pfeil zeigt, dass ein Filter aktiv ist, **Filter zurücksetzen** oben im Filter stellt die Standardwerte wieder her.
 - **Nach Ereignistyp filtern.** Der Filter-Button wählt, welche Ereignistypen auf der Timeline ein Vorschaubild oder einen Punkt und in der Erkennungsliste eine Karte bekommen, die Leisten bleiben. **Anderes Geräusch** ist standardmäßig aus, **Bewegung** bei Kameras mit Objekterkennung. Wo sich zwei Bilder überdecken würden, gewinnt ein Objekt vor einem Sensor, dann ein Alarmgeräusch, ein anderes Geräusch und Bewegung. Jede Kamera behält ihren eigenen Filter, auf ihrer Timeline und in ihren Ereignis-Dialogen. Die Camview-Timeline über mehrere Kameras hat einen eigenen. Beide bleiben an deinem Konto.
 - **Nach Zone filtern.** Aktiviere im Filter **Nach Zone filtern** und markiere Bereiche im Kamerabild, um nur dort erkannte Ereignisse zu behalten.
 - **Zoome** vom Überblick bis auf Sekunden: Zieh die Timeline mit zwei Fingern auf oder zu oder scrolle mit gedrückter Strg-Taste. Auf größeren Bildschirmen gibt es dazu einen Zoom-Regler oder Buttons. In der tiefsten Stufe ist das Scrubben bildgenau in der Wiedergabequalität und die Timeline zeigt ein **Feinsteuerung**-Badge. Dauert ein volles Bild zu lange, kommt beim Ziehen der niedrig aufgelöste Stream und das Bild wird scharf, sobald du loslässt.
@@ -27,6 +27,8 @@ Mit der **Zeitleiste** einer Kamera scrubbst du durch ihr aufgenommenes Material
 Jede Kamera hat in ihren [Einstellungen](/de/cameras/settings) unter **Interface** eine **Wiedergabe Quelle**: **Auto**, **High**, **Mid** oder **Low**. Auto ist der Standard und die Einstellung, bei der du bleiben solltest.
 
 Eine Aufnahme kann in einer Qualität ein Loch haben und in einer anderen nicht, etwa wenn der High-Stream wegbrach, während der Low-Stream weiterlief. Bei Auto nimmt die Wiedergabe die beste Qualität, für die an dieser Stelle Material da ist, ein Badge nennt sie, solange es nicht die oberste ist, und sobald die High-Aufnahme wieder da ist, wechselt sie zurück. Eine fest gewählte Qualität bleibt, Loch inklusive.
+
+In [Camview](/de/cameras/camview) gilt stattdessen die Auflösung aus ihrer Leiste, Hohe Auflösung wirkt dort wie Auto. Beim Scrubben nutzt Camview immer die niedrige Auflösung.
 
 ## Wenn eine Kamera nicht aufgenommen hat
 

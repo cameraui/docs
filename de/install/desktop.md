@@ -114,3 +114,7 @@ Im Server-Modus liegen Einstellungen und Aufnahmen im benutzerbezogenen Datenord
 Über die Aufnahme-Einstellungen ziehen die Aufnahmen auf eine andere Disk um, etwa eine externe Platte. Meide eine Netzwerkfreigabe, siehe [Speicher & Aufbewahrung](/de/recording/storage#wo-aufnahmen-liegen).
 
 Siehe [Backup & Wiederherstellung](/de/admin/backup), um eine Kopie zu behalten.
+
+## Nächste Schritte
+
+**[NVR-Software für den Mac](https://cameraui.com/de/guides/nvr-software-mac)** — Ratgeber auf cameraui.com: der Mac mini als Rekorder rund um die Uhr, auch nach einem Stromausfall.

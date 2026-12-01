@@ -12,14 +12,16 @@ The assistant uses models you bring; nothing is sent to camera.ui. **Add model**
 
 - **Ollama.** Runs on your own hardware. Install [Ollama](https://ollama.com), pull a model that supports tool calling, and enter the **Server URL** if Ollama does not run on the camera.ui machine. Where a model comes as an instruct and a thinking variant, take the instruct one (`qwen3-vl:4b-instruct`, not `qwen3-vl:4b`): a small thinking model reasons at length before every tool call, and a question takes minutes.
 - **OpenAI-compatible server.** Any server speaking the OpenAI chat completions API: LM Studio, vLLM, LiteLLM, llama.cpp. Enter its **Server URL** and, if it requires one, an **API key**.
-- **OpenAI, Anthropic, Google Gemini, OpenRouter.** Cloud providers. Paste the **API key** of your account, or reuse the key of a model you already added for the same provider. The key is stored encrypted on the server and never reaches the browser or a plugin. The provider bills you per token.
+- **OpenAI, Anthropic, Google Gemini, OpenRouter.** Cloud providers. Paste the **API key** of your account, or reuse the key of a model you already added for the same provider. The key is stored encrypted on the server and never reaches the browser or a plugin. The provider bills you per token. A chat subscription such as Claude Pro does not cover the API; to work with Claude on your plan, connect Claude Desktop or Claude Code over [MCP](#mcp-use-the-instance-from-other-ai-tools).
 - **A plugin.** Plugin models show up in the provider list, **Apple LLM (plugin)** for example, and answer on the machine the plugin runs on. The Apple LLM plugin needs a Mac with Apple Silicon and Apple Intelligence (macOS 26, pictures from macOS 27). It holds only a short conversation: fine for questions about cameras and the docs, weak on long multi-step tasks.
 
-<Shot src="/img/admin/assistant-models.png" alt="The model list with the default star and the badges for tools and pictures" />
+<Shot src="/img/admin/assistant-models.png" alt="The model list with the Default badge and the badges for tools and pictures" />
 
 Pick the **Model** from the list the provider offers (the arrow loads it) or type its name. Saving checks whether the model calls tools and accepts pictures: Ollama reports both for its models, every other model gets two short test requests. The result shows as badges in the list (**Tools**, **No tools**, **Pictures**, **No pictures**, **Test failed**), and saving again repeats the test. A model the provider no longer lists is marked **Not available**: pick another one in its dialog or remove it. OpenAI-compatible servers are not checked.
 
-The default model answers wherever nothing else is picked: conversations without a profile, scheduled prompts, the recordings search and what the assistant remembers. The star next to a model makes it the default; with none picked, the first one in the list answers. Deleting a model moves the profiles and plugins that used it to the default.
+The default model answers wherever nothing else is picked: conversations without a profile, scheduled prompts, the recordings search and what the assistant remembers. **Make default** in a model's menu (the three dots) makes it the default; with none picked, the first one in the list answers. Deleting a model moves the profiles and plugins that used it to the default.
+
+**Disable** in the same menu turns a model off without deleting it, the list then shows it greyed out and marked **Off**. Until it is enabled again, the default model answers wherever it was picked: in conversations, profiles, scheduled prompts, text alerts and for plugins. The default model itself can't be turned off, make another one the default first.
 
 A model can be kept for admins: switch off **Available to users** in its dialog and the list marks it **Admins only**. What users run then falls back to the default model, or to the first one open to them. Without such a model the assistant counts as not set up for them.
 
@@ -73,11 +75,13 @@ The provider charges each search on top of the tokens. The estimated cost under 
 
 ## MCP: use the instance from other AI tools
 
-The assistant's tools are also available over the Model Context Protocol, so Claude Code, Claude Desktop, Cursor and similar tools can ask your instance directly, with their own model. Turn on **Enable MCP endpoint**, create an API token under Account, and paste the setup snippet the page shows for your client. The endpoint is `/api/assistant/mcp`, authenticated with the token as bearer.
+The assistant's tools are also available over the Model Context Protocol, so Claude Code, Claude Desktop, Cursor and similar tools can ask your instance directly, with their own model. Turn on **Enable MCP endpoint** and paste the setup snippet the page shows for your client. The endpoint is `/api/assistant/mcp`. On first use the client opens your browser, you sign in to camera.ui and **Allow** the connection, and the app then shows under [Connected apps](/admin/security#connected-apps). A client without this sign-in sends an [API token](/admin/security#api-tokens) as bearer instead.
 
 <Shot src="/img/admin/assistant-mcp.png" alt="The MCP card with the endpoint and the ready-made setup command for the selected client" />
 
-By default only reading tools are offered: cameras, snapshots, system status, recordings, the read side of the API. **Allow changes** adds the tools that change something. camera.ui cannot ask for confirmation over MCP, so the client is responsible for that; Claude Code and Claude Desktop ask before every tool call. The tools follow the role of the token owner, a user account never sees admin tools. The endpoint is independent of the chat model, so it works even when no model is configured.
+By default only reading tools are offered: cameras, snapshots, system status, recordings, the read side of the API. **Allow changes** adds the tools that change something. camera.ui cannot ask for confirmation over MCP, so the client is responsible for that; Claude Code and Claude Desktop ask before every tool call. The tools follow the role of the signed-in user, a user account never sees admin tools. The endpoint is independent of the chat model, so it works even when no model is configured.
+
+A client that runs in the cloud, a connector on claude.ai say, needs an address of your server that is reachable from the internet and stays the same: a [named Cloudflare tunnel](/remote/cloudflare) or your [own domain](/remote/custom-domain). The address of a Quick Tunnel changes, and the client loses the connection with it.
 
 ## External MCP servers
 

@@ -85,4 +85,8 @@ To try a model, open the AI backend's page and its **Face Recognition** tab: dro
 
 After enrolling someone new, select **Rescan existing events** to re-check past recordings and tag them with the newly known face.
 
+## Next steps
+
+**[Face recognition in Home Assistant](https://cameraui.com/guides/home-assistant-face-recognition)** — guide on cameraui.com: automations by name, the right camera, and why not for the door lock.
+
 [^license]: Face recognition (matching faces against your enrolled people) builds on recording and requires an active camera.ui subscription. Detecting that a face is present is part of the free detection.

@@ -41,16 +41,17 @@ Du kannst mehrere Server hinzufügen und unter **Settings → Switch server** zw
 - **Episoden.** [Episoden](/de/detection/episodes) erscheinen als Mosaik-Karten zwischen deinen Ereignissen und auf dem Home-Screen. Öffnest du eine, spielt sie die ganze Story und wechselt von selbst zwischen den Kameras. Links und rechts springen zwischen den Kameras.
 - **Gegensprechen.** Im Vollbild-Player spricht der Mikrofon-Button über die Kamera, sofern sie Gegensprechen unterstützt.
 - **PTZ.** Eine Kamera, die schwenken, neigen oder zoomen kann, bekommt im Player einen Bewegen-Button. Halte eine Richtung, um weiter zu fahren, ein kurzer Druck rückt ein Stück. Home-Position und Presets erscheinen, wenn die Kamera sie hat. Nur für Admin-Konten. Siehe [PTZ & Autotrack](/de/sensors/ptz).
+- **Privatsphäre-Modus.** Eine Kamera im [Privatsphäre-Modus](/de/cameras/privacy-mode) zeigt statt ihres Livebilds eine Privatsphäre-Abdeckung, ihre Aufnahmen spielen weiter. Im Player schalten Admin-Konten ihn mit dem Augen-Button ein und mit **End privacy mode** aus.
 - **Top Shelf.** Liegt die App in der obersten Reihe des Apple-TV-Home-Screens, zeigt das Top Shelf deine neuesten Erkennungen. **Settings → Top Shelf** wählt die Kameras, deren Ereignisse dort erscheinen, pro Apple TV.
 
 Die Wiedergabe folgt der [Wiedergabe-Quelle](/de/recording/timeline-playback#wiedergabequalität) jeder Kamera, Episoden eingeschlossen. Bei Auto spielt eine Lücke in der High-Aufnahme die nächste Qualität mit Material, genau wie im Webinterface.
 
 ### Sensoren
 
-Die Sensoren-Seite legt jeden Sensor als Kachel an, nach Typ gruppiert, mit seinem aktuellen Zustand.[^sensors] Schalten können nur Admin-Konten, andere Konten sehen nur die Zustände.
+Die Sensoren-Seite legt jeden Sensor als Kachel an, nach Typ gruppiert, mit seinem aktuellen Zustand.[^sensors] Schalten können nur Admin-Konten, andere Konten sehen nur Zustände und Verlauf.
 
-- **Klick zum Umschalten.** Lichter, Schalter, Sirenen, Schlösser und Garagentore schalten beim Auswählen um.
-- **Halten für mehr.** Auswahltaste halten oder Play/Pause öffnet Helligkeit, Lautstärke, Alarmmodi oder Schloss- und Garagensteuerung.
+- **Klick zum Schalten.** Lichter, Schalter, Steckdosen, Ventilatoren, Luftreiniger, Luftbefeuchter und Gongs schalten beim Auswählen um, eine Szene startet, ein Saug- oder Mähroboter startet oder pausiert. Schlösser schließen bei einem Klick nur ab, Garagentore, Abdeckungen und Ventile schließen nur, eine laute Sirene geht aus, und ein Display löscht, was es zeigt. Aufschließen, Öffnen, Sirene einschalten und Deaktivieren gehen über das Panel.
+- **Halten für das Panel.** Auswahltaste halten oder Play/Pause öffnet das Panel mit allem, was das Gerät steuern kann (Helligkeit und Farbe, Lautstärke, Modi und Zieltemperatur, Geschwindigkeit, Position, Quellen, Presets), und seinen letzten 24 Stunden. Sensoren ohne Klick-Aktion öffnen es beim Auswählen.
 - **Live.** Sensoren und Zustände aktualisieren sich, sobald sie sich auf dem Server ändern.
 
 ## Updates

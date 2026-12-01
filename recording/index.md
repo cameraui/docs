@@ -22,7 +22,7 @@ If signing in ends with **Server limit reached for your plan**, the license is s
 
 A license runs on one installation of a server at a time. If another installation signs in, the first one stops recording and shows a notice. Signing in there again moves the license back. A server you remove in the cloud dashboard stops recording.
 
-With an active license, new cameras start recording on their own while a camera slot is free: continuously, in every stream quality. A battery camera that its plugin reports as one starts in **Ad-hoc** instead. Mode, qualities and on/off are in the camera's recording settings.
+With an active license, new cameras start recording on their own while a camera slot is free: continuously, in every stream quality. A battery or cloud camera starts in **Ad-hoc** instead, see [Operation](/cameras/add-camera#operation). Mode, qualities and on/off are in the camera's recording settings.
 
 Recording takes H.264, H.265 and MJPEG. An MJPEG camera records its pictures as it sends them, which needs [several times the storage](/recording/storage#rough-sizing) of H.264, and a picture wider or taller than 2040 pixels is cropped to 2040 around its center. A camera that sends another codec records nothing, and its timeline shows a recording error that says so. [Live view](/cameras/live-view#streaming-modes) shows how to transcode such a camera on the server.
 
@@ -30,7 +30,7 @@ Recording takes H.264, H.265 and MJPEG. An MJPEG camera records its pictures as 
 
 The **License** card in **Settings → Recordings** shows how many recording slots your plan includes, how many cameras are active, and how many currently use a slot. In the browser and the desktop app, **Manage plan** in the **License & Cloud** card opens your plan in a new tab. With several servers, you also split its slots between them there.
 
-A camera without a free slot keeps detecting, its events and its live view, but does not record, so check the **License** card if footage is missing from one camera. Turning off recording on a camera frees its slot for another.
+A camera without a free slot keeps detecting, its events and its live view, but does not record, so check the **License** card if footage is missing from one camera. Turning off recording on a camera frees its slot for another. To stop recording for a while without giving up the slot, use **Pause recording** in the camera's recording settings.
 
 When more cameras have recording on than your plan has slots, the **Recording slots** card lists them in order. The cameras at the top record, the others wait for a free slot. Move a waiting camera up to record it instead of the one it passes. The double arrow moves it to the top in one step. A camera you turn recording on for joins at the bottom.
 

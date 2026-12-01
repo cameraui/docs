@@ -6,16 +6,13 @@ title: Integration
 
 The **camera.ui integration** connects an existing camera.ui server to Home Assistant. Your cameras, their sensors, motion and object detection, PTZ controls and the full camera.ui interface all show up inside Home Assistant.
 
-It talks to the server directly over your local network, and events arrive by push. No MQTT broker or cloud service is involved. The integration's domain is `cameraui`. To run camera.ui itself inside Home Assistant OS, see the [App](/home-assistant/app) page.
+It talks to the server directly over your local network, and events arrive by push, without an MQTT broker. The integration's domain is `cameraui`. To run camera.ui itself inside Home Assistant OS, see the [App](/home-assistant/app) page.
 
 ## Install
 
-The integration is a custom repository on GitHub and needs Home Assistant 2026.3 or newer. [This link](https://my.home-assistant.io/redirect/hacs_repository/?owner=cameraui&repository=homeassistant-integration&category=integration) opens it in your Home Assistant, or add it by hand:
+The integration needs Home Assistant 2026.3 or newer. [This link](https://my.home-assistant.io/redirect/hacs_repository/?owner=cameraui&repository=homeassistant-integration&category=integration) opens it in your Home Assistant. Without the link, search for **camera.ui** under **Settings → Marketplace** and install it.
 
-1. Under **Settings → Marketplace**, choose **Add from link** and enter `https://github.com/cameraui/homeassistant-integration`. A custom repository needs a GitHub connection, the Marketplace asks for it the first time.
-2. Install **camera.ui** and restart Home Assistant.
-
-Without the Marketplace (Home Assistant before 2026.11), add the repository in [HACS](https://hacs.xyz) as a custom **Integration** repository.
+Without the Marketplace (Home Assistant before 2026.11), find **camera.ui** in [HACS](https://hacs.xyz), download it and restart Home Assistant.
 
 ## Connecting
 
@@ -36,7 +33,7 @@ If discovery doesn't reach the server (a different subnet, for example), add it 
 
 Both paths need an [API token](/admin/security#api-tokens). Create one in camera.ui under **Settings → Account → API tokens**.
 
-Use a token from an **admin account**. Controlling camera.ui sensors from Home Assistant (locks, covers, lights, sirens, alarm panels, PTZ) needs admin rights; with a viewer token the entities show up but their controls are rejected.
+Use a token from an **admin account**: controlling sensors and PTZ from Home Assistant needs admin rights. With a viewer token the entities show up, but their controls are rejected.
 
 Setup checks the token against the server: a rejected token gives an authentication error, an unreachable server a connection error.[^ssl]
 
@@ -46,38 +43,61 @@ Setup checks the token against the server: a rejected token gives an authenticat
 
 The integration creates **one Home Assistant device per camera** and keeps the list in sync. It re-reads the camera list every 60 seconds, and a camera you remove in camera.ui is removed from Home Assistant automatically.
 
+When Home Assistant creates the device of a camera or sensor that has a room, it puts the device into the area of that name and creates the area if needed. Devices that already exist keep their area, or stay without one. The room Default is left out.
+
 ### Cameras
 
 Each camera device carries a **camera entity** that streams live and serves snapshots. The device is labeled with the manufacturer `camera.ui` and links back to the server's web interface.
+
+With an admin token the device also gets a **Privacy mode** switch for the camera's [privacy mode](/cameras/privacy-mode). While it is on, the camera entity shows the privacy picture and offers no stream. A disabled camera offers no stream either.
 
 <Shot src="/img/home-assistant/device-page.png" alt="A camera.ui device in Home Assistant with its sensors" />
 
 ### Sensors
 
-Every [exposed sensor](/sensors/) in camera.ui is mirrored into Home Assistant on the matching platform, whether it belongs to a camera or not:
+Every sensor you expose with the **Expose sensor** toggle on the [Sensors page](/sensors/setup#the-sensors-page) is mirrored into Home Assistant, whether it belongs to a camera or not. Camera hardware (a camera's own spotlight, siren or battery) has no toggle: it always follows its camera and lands on the camera's device. The sensors of a [device](/sensors/#devices) share one Home Assistant device with its name, manufacturer, model and firmware. Every other sensor becomes a device of its own, linked below its camera when it is assigned to exactly one.
 
-| camera.ui sensor | Home Assistant platform |
+| camera.ui sensor | Platform | From Home Assistant |
+|---|---|---|
+| Binary / contact | `binary_sensor` | Read only |
+| Measurement | `sensor` | Read only |
+| Switch | `switch` | On, off |
+| Light | `light` | On, off; brightness, white tone and color where it has them |
+| Siren, chime | `siren` | On, off |
+| Lock | `lock` | Lock, unlock |
+| Garage door, cover | `cover` | Open, close; stop, position and tilt where it can |
+| Thermostat | `climate` | Mode, target temperature or range; target humidity where it has one |
+| Fan, air purifier | `fan` | On, off; speed, direction and oscillation where it can |
+| Humidifier | `humidifier` | On, off, target humidity, modes |
+| Water heater | `water_heater` | Mode, target temperature |
+| Robot vacuum | `vacuum` | Start, pause, stop, return to dock, beep to be found, spot cleaning, fan speed |
+| Lawn mower | `lawn_mower` | Start, pause, dock |
+| Media player | `media_player` | Play, pause, stop, skip, on, off, volume, mute, source |
+| Valve | `valve` | Open, close; position where it can |
+| Scene | `scene` | Run |
+| Alarm system | `alarm_control_panel` | Arm home, away or night, disarm |
+| Button, access | `event` | Fires on each press (single, double or long) and each access attempt (granted or denied), with the method and the user as attributes |
+| Display | `text` | Shows its message on the display |
+
+Robots, media players and alarm systems offer only the commands and modes the device has.
+
+A sensor's settings sit next to its main entity. The volume, a chime's tone, a display's presets and an air purifier's child lock are under **Configuration** on the device page.
+
+| Setting | Entity |
 |---|---|
-| Binary / contact | `binary_sensor` |
-| Measurement | `sensor` |
-| Switch | `switch` |
-| Light | `light` |
-| Siren | `siren` |
-| Lock | `lock` |
-| Cover | `cover` |
-| Alarm system | `alarm_control_panel` |
+| Volume of a siren or chime | `number` |
+| A chime's tone, the presets of a display, fan or air purifier, a thermostat's presets and fan modes | `select` |
+| Auto mode and child lock of an air purifier, away mode of a water heater | `switch` |
+| Each reading of an air quality sensor, an air purifier's filter life | `sensor` |
+| A filter that needs a change | `binary_sensor` |
 
-Camera hardware (a camera's own spotlight, siren or battery) lands on the camera's device. Every other sensor becomes a device of its own, linked below its camera when it is assigned to exactly one. Whether a sensor comes across at all is the **Expose sensor** toggle on the [Sensors page](/sensors/setup#the-sensors-page). Camera hardware has no toggle, it always follows its camera.
-
-The controllable ones work both ways: a **switch** and a **siren** turn on and off, a **light** turns on and off (and dims, if it reports brightness), a **cover** opens and closes, a **lock** locks and unlocks, and an **alarm panel** arms home, away or night and disarms.
-
-Adding, renaming, re-assigning, exposing or deleting a sensor in camera.ui updates the matching Home Assistant entity live, without a restart. A sensor whose plugin is offline shows as unavailable.
+Adding, renaming, re-assigning, exposing or deleting a sensor in camera.ui updates the matching Home Assistant entity live, without a restart. A sensor shows as unavailable while its plugin is stopped, its device can't be reached or, for a camera's own sensor, the camera is offline.
 
 ### Motion and object detection
 
 Every camera gets a **motion** binary sensor that turns on while a detection is active.
 
-Cameras with object detection also get one binary sensor each for **person**, **vehicle**, **animal** and **package**. Each turns on while that object is in view and clears when the detection ends.[^objectclass]
+Cameras with object detection also get one binary sensor each for **person**, **vehicle** and **animal**. Each turns on while that object is in view and clears when the detection ends.[^objectclass]
 
 If the connection to camera.ui drops, the entities become unavailable. Once it is back, a detection that is still running carries on without a second `start`. One that ended in the meantime ends then: motion and object sensors turn off, recognition sensors clear and `cameraui_event` fires `end`.
 
@@ -89,7 +109,11 @@ Cameras with the matching detector get value sensors for **face**, **license pla
 
 ### Updates
 
-Home Assistant also gets **update entities** for the camera.ui server and its plugins. Available updates show up in Home Assistant's updates list and install from there. The update dialog offers to create a backup first, which writes a camera.ui [backup](/admin/backup) and stops the update if that fails. A server update that a [worker](/admin/workers) would not survive stops with the worker's name: update that worker first, or start the update on camera.ui's Updates page and confirm it there ([Updating](/install/updating)). Turn **Allow updates from Home Assistant** off in the integration options to keep the updates visible without an install button.
+Home Assistant also gets **update entities** for the camera.ui server and its plugins, which install from Home Assistant's updates list. With the backup option in the update dialog, camera.ui writes a [backup](/admin/backup) first and stops the update if that fails. A server update that a [worker](/admin/workers) would not survive stops with the worker's name: update that worker first, or start the update on camera.ui's Updates page and confirm it there ([Updating](/install/updating)). With **Allow updates from Home Assistant** off in the integration options, the updates stay visible without an install button.
+
+### Assistant usage
+
+With an admin token the **camera.ui** device also gets **Assistant cost this month** and **Assistant tokens this month**: the [assistant usage](/admin/assistant-setup#thinking-cost-and-limits) of all users and plugins, the cost as camera.ui's estimate in US dollars. Both start at 0 at the beginning of each month (UTC) and after a **Reset** in camera.ui. Home Assistant's statistics keep the running total, so a statistic card shows the cost of any period, since your last top-up for example. If the assistant is off when the sensors are added, they come disabled: enable them on the device page.
 
 ## PTZ
 
@@ -118,11 +142,13 @@ action:
 
 ### Device triggers
 
-Each camera device offers three triggers in the automation editor:
+Each camera device offers three triggers in the automation editor, matching the `start`, `end` and `recognized` states of the [event bus](#the-event-bus):
 
 - **Detection started.** A detection began on the camera.
 - **Detection ended.** The detection cleared.
 - **Object recognized.** A face, plate or classification was recognized during a detection.
+
+A new object label during a detection (`object`) has no device trigger, use the event bus for it.
 
 ### The event bus
 
@@ -184,13 +210,9 @@ automation:
           entity_id: light.driveway
 ```
 
-There is no device trigger for the `object` state, so use the event bus for that one.[^objecttrigger]
-
-[^objecttrigger]: The three device triggers map to `start`, `end` and `recognized`. To react to a specific object label appearing mid-detection, listen for `cameraui_event` with `state: object` as shown above.
-
 ## Sidebar panel
 
-Setup adds a **camera.ui** entry to the Home Assistant sidebar that embeds the full camera.ui interface. The panel is **admin only**: it appears for administrator accounts and stays hidden for everyone else.
+Setup adds a **camera.ui** entry to the Home Assistant sidebar that embeds the full camera.ui interface. Administrators always see it, signed in with the integration's token. Everyone else sees it only when **Cards and panel** in the integration options is set to **All Home Assistant users** and a **Viewer token** is stored there. They are signed in as the camera.ui user of that token and share its account, so whatever camera.ui stores per user is the same for all of them.
 
 ## Dashboard cards
 
@@ -198,7 +220,7 @@ Three cards come with the integration and register themselves: a camera, a camvi
 
 ### Card access
 
-The integration's options decide who may use them: **Administrators only**, the default, or **All Home Assistant users**. The cards reach camera.ui through Home Assistant using the integration's own token, so opening them up hands every Home Assistant user what that token can see. **Viewer token** takes a second camera.ui token that is used for everyone who is not a Home Assistant administrator, which is how you point them at a restricted camera.ui account instead.
+The integration option **Cards and panel** decides who may use them: **Administrators only**, the default, or **All Home Assistant users**. The cards reach camera.ui through Home Assistant using the integration's own token, so opening them up hands every Home Assistant user what that token can see. **Viewer token** takes a second camera.ui token for everyone who is not a Home Assistant administrator, so they get a restricted camera.ui account instead.
 
 All dashboards that use one token share its [connection limit](/admin/users#connection-limit). With many wall displays, a **Viewer token** gives the non-administrators a limit of their own.
 

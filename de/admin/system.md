@@ -10,9 +10,17 @@ Die Seite **Einstellungen → System** (nur Admins) kümmert sich um die Version
 
 Sie zeigt die **Server**-Version, und in der Desktop- und der mobilen App die **App**-Version. Installiert wird auf der [Updates-Seite](/de/install/updating#die-updates-seite); hier bleiben **Verwalten**, das jede veröffentlichte Version zum gezielten Installieren auflistet, und **Beta-Updates**, der Schalter oben auf der Seite, der entscheidet, ob Vorabversionen überhaupt angeboten werden. Braucht eine installierte Version einen Neustart, zeigt die Versionszeile beide an und bietet **Neustart**. Siehe [Aktualisieren](/de/install/updating), wie Updates plattformübergreifend funktionieren.
 
-## Instanzsprache
+## Sprache und Einheiten
 
-**Instanzsprache** in derselben Karte ist die Sprache der Benachrichtigungen und der Texte, die Plugins schreiben, etwa der [KI-Beschreibungen](/de/detection/genai-descriptions). Benachrichtigungen gibt es bisher auf Englisch und Deutsch, bei jeder anderen Sprache bleiben sie englisch. Seine Oberflächensprache wählt jeder Nutzer selbst unter **Erscheinungsbild**.
+Die Karte **Sprache & Einheiten** hält zwei Einstellungen für die ganze Installation, **Speichern** übernimmt sie.
+
+### Instanzsprache
+
+**Instanzsprache** ist die Sprache der Benachrichtigungen und der Texte, die Plugins schreiben, etwa der [KI-Beschreibungen](/de/detection/genai-descriptions). Benachrichtigungen gibt es bisher auf Englisch und Deutsch, bei jeder anderen Sprache bleiben sie englisch. Seine Oberflächensprache wählt jeder Nutzer selbst unter **Erscheinungsbild**.
+
+### Einheiten
+
+**Einheiten** legt fest, wie Messwerte und Längen angezeigt werden, metrisch (°C, km, m) oder imperial (°F, mi, ft). Das gilt überall, wo ein Messwert erscheint oder eingegeben wird: im Sensorstatus, bei Zieltemperaturen von Thermostaten, in Automationen, in den Antworten des Assistenten und in KI-Beschreibungen, außerdem für die Längen im [Grundriss](/de/cameras/floor-plan) und den Radius eines Geofence. Schwellen in Automationen behalten beim Wechsel ihren Wert, sie werden nur in der anderen Einheit angezeigt.
 
 ## Server
 

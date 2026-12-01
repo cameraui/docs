@@ -10,7 +10,7 @@ Admins öffnen den Einstellungs-Drawer einer Kamera mit der **Einstellungen**-Sc
 
 ## Übersicht
 
-Status und Geräteinfo der Kamera, plus eine Live-Ansicht ihrer Sensoren und ihres Zubehörs. Read-only-Sensoren (Kontakt, Temperatur, Bewegung usw.) zeigen ihren aktuellen Status, und die steuerbaren bedienst du direkt hier, etwa ein Licht einschalten, eine Tür verriegeln oder eine Alarmanlage scharf schalten.
+Status und Geräteinfo der Kamera, plus eine [Karte](/de/sensors/controls#karten) für jeden ihrer Sensoren und jedes Zubehör, die Erkennung zuerst. Read-only-Sensoren (Kontakt, Temperatur, Bewegung usw.) zeigen ihren aktuellen Status, und die steuerbaren bedienst du direkt hier, etwa ein Licht einschalten, eine Tür verriegeln oder eine Alarmanlage scharf schalten.
 
 ## Quellen
 
@@ -20,12 +20,12 @@ Hier verwaltest du die Stream-[Quellen](/de/cameras/add-camera#quellen-und-rolle
 
 Das Haupt-Konfigurationsformular, gegliedert in Bereiche:
 
-- **Allgemein.** Name, Raum, Kameratyp und ob die Kamera deaktiviert ist (hier entfernst du auch eine Kamera). Der Raum gruppiert die [Startseite](/de/cameras/home) und ist der Raum, in dem die Kamera im [Grundriss](/de/cameras/floor-plan) steht. Wähle einen deiner Räume oder leg hier einen an. Der Löschen-Knopf daneben entfernt den gewählten Raum: seine Kameras wechseln nach **Standard**, und der Raum verschwindet aus dem Grundriss. Wechselt eine Kamera in einen anderen Raum, fällt sie aus dem Grundriss, bis du sie dort in den neuen Raum ziehst.
+- **Allgemein.** Name, Raum, Kameratyp, ob die Kamera deaktiviert ist, und der [Privatsphäre-Modus](/de/cameras/privacy-mode) (hier entfernst du auch eine Kamera). Der Raum bringt die Kamera auf die Seite dieses Raums auf der [Startseite](/de/cameras/home#seiten) und ist der Raum, in dem die Kamera im [Grundriss](/de/cameras/floor-plan) steht. Wähle einen deiner Räume oder leg hier einen an. Der Löschen-Knopf daneben entfernt den gewählten Raum: seine Kameras wechseln nach **Standard**, und der Raum verschwindet aus dem Grundriss. Wechselt eine Kamera in einen anderen Raum, fällt sie aus dem Grundriss, bis du sie dort in den neuen Raum ziehst.
 - **Branding.** Hersteller, Modell und weitere Gerätedetails.
 - **Interface.** Alles dazu, wie diese Kamera angezeigt und abgespielt wird: [Streaming-Modus und -Quelle](/de/cameras/live-view#streaming-modi), die [Wiedergabe-Quelle](/de/recording/timeline-playback#wiedergabequalität) für Aufnahmen, der [Aktivitätsmodus](/de/cameras/live-view#aktivitätsmodus-immer-an-und-standby) und das Anzeige-Seitenverhältnis. Fürs Verhältnis wähle einen Preset (16:9, 4:3, 1:1 und mehr) oder gib ein eigenes `Breite:Höhe` wie `21:9` ein.
 - **Streaming.** Wie andere Apps diese Kamera erreichen: die RTSP-URL jedes Streams, ein [eigenes ONVIF-Gerät](/de/cameras/onvif-export#ein-gerät-pro-kamera) mit seinem Port und ob ihre Streams auf dem [RTMP-Server](/de/admin/streaming#rtmp) sind.
 - **Erkennung.** Feinabstimmung pro Kamera für Bewegungs-, Objekt-, Audio-, Gesichts-, Kennzeichen- und Sensor-Erkennung: Empfindlichkeit, Konfidenz, Timeouts, Trigger, die Geräusche, die zählen, und Umgang mit statischen Objekten, plus ein Snooze-Schalter. Jeder Abschnitt hat neben seiner Überschrift einen Button, der ihn auf die Standardwerte zurücksetzt. Die Konfidenzwerte, die die KI-Backends nutzen, kommen von hier, eine Änderung greift also sofort. Welche Objekttypen die Kamera meldet, legst du unter **Zonen** fest. Siehe [Erkennung & KI](/de/detection/).
-- **Aufnahme.** Ob und wie diese Kamera aufgezeichnet wird: Modus, Vorpuffer und welche Streams auf die Disk gehen. Die Aufnahme übernimmt ein installiertes NVR-Plugin. Siehe [Aufnahmen](/de/recording/).
+- **Aufnahme.** Ob und wie diese Kamera aufgezeichnet wird: Modus, Vorpuffer und welche Streams auf die Disk gehen. **Aufnahme pausieren** hält sie vorerst an, die Kamera behält ihren Slot. Die Aufnahme übernimmt ein installiertes NVR-Plugin. Siehe [Aufnahmen](/de/recording/).
 - **Benachrichtigungen.** Was diese Kamera aufs Handy schickt: der eigene An/Aus-Schalter der Kamera, Video in der Benachrichtigung, welche Geräusche und Sensoren melden, die Sperrzeit und die Geschwindigkeit. Welche Erkennungen dich benachrichtigen, legst du unter **Zonen** an den Alarmzonen fest. Siehe [Benachrichtigungen](/de/notifications/).
 - **Autotrack.** Eine PTZ-Kamera erkannten Objekten automatisch folgen lassen. Siehe [PTZ & Autotrack](/de/sensors/ptz).
 - **Snapshot.** Wann die Kamera ein neues Standbild macht: regelmäßig, beim Ansehen oder nur auf Anfrage. Siehe [Snapshots und wie sie sich aktualisieren](/de/cameras/home#snapshots-und-wie-sie-sich-aktualisieren).

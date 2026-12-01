@@ -67,7 +67,7 @@ Set your own value when the recordings share a disk with other data, otherwise t
 
 ## Footage from removed cameras
 
-If you delete a camera or unassign the NVR from it, its recordings stay on disk. They still count towards **Max Storage** and are aged out and cleaned up like an active camera's.
+When you remove a camera, **Delete recordings and events too** in the confirmation deletes its recordings and all its events, favorites included. Without it, or when you unassign the NVR from a camera, its recordings stay on disk. They still count towards **Max Storage** and are aged out and cleaned up like an active camera's. The **Camera Storage** table below keeps listing them, a removed camera as **Removed camera**, and **Delete recordings** in its row deletes them.
 
 To keep that footage, put an empty file named `.cameraui-keep` into the camera's folder in your recordings directory. camera.ui then leaves the folder alone: not counted, not aged out, not touched when space runs low.[^keepmarker]
 
@@ -79,7 +79,7 @@ To keep that footage, put an empty file named `.cameraui-keep` into the camera's
 
 **Metrics → Storage** shows disk usage in the **Storage Overview** and, in the **Camera Storage** table, per camera: size on disk, days of footage held, recording rate per day, mode, and its own limits.
 
-The dot in front of each camera shows its recording state: green while it records, blue while a camera in Event or Ad-hoc mode waits for the next event, orange when your plan has no [camera slot](/recording/#camera-slots) left for it, grey when recording is off. Red means it should record and doesn't: the camera or all its recorded streams are unreachable, or recording has paused.
+The dot in front of each camera shows its recording state: green while it records, blue while a camera in Event or Ad-hoc mode waits for the next event, orange when your plan has no [camera slot](/recording/#camera-slots) left for it, yellow while its recording is paused, by you, by privacy mode or because the camera is disabled, grey when recording is off. Red means it should record and doesn't: the camera or all its recorded streams are unreachable, or recording has paused.
 
 Once recording is off for a camera, **Delete recordings** at the end of its row removes its recordings. Turn on **Delete events too** to remove all its events as well, favorites included, otherwise they stay without footage. What is recorded after you confirm stays.
 

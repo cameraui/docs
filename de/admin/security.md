@@ -38,8 +38,12 @@ Integrationen, die selbst mit camera.ui sprechen, etwa die [Home-Assistant-Integ
 
 Ein Token hat vollen Zugriff auf dein Konto, behandle es also wie ein Passwort. Die Liste zeigt, wann jedes zuletzt genutzt wurde, und **Widerrufen** macht eines sofort ungültig.
 
+## Verbundene Apps
+
+KI-Werkzeuge, die du über [MCP](/de/admin/assistant-setup#mcp-die-instanz-aus-anderen-ki-werkzeugen-nutzen) verbunden hast, stehen unter **Einstellungen → Account → Verbundene Apps**, mit der Adresse, zu der sie zurückkehren, und wann sie zuletzt genutzt wurden. Eine App handelt mit deinem Konto, bis du sie trennst, und eine neue Verbindung braucht wieder deine Anmeldung und **Erlauben**.
+
 ## Passwort
 
-**Benutzernamen ändern** und **Passwort ändern** unter **Konto** verlangen beide dein aktuelles Passwort und melden dich überall sofort ab. Deine API-Tokens bleiben gültig.
+**Benutzernamen ändern** und **Passwort ändern** unter **Konto** verlangen beide dein aktuelles Passwort und melden dich überall sofort ab. Deine API-Tokens und verbundenen Apps bleiben gültig.
 
 Nach mehreren falschen Passwörtern in Folge pausiert camera.ui die Anmeldung für diesen Benutzer eine Weile. Warte kurz und melde dich dann erneut an.

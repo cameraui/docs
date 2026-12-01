@@ -22,7 +22,7 @@ Endet die Anmeldung mit **Server-Limit deines Tarifs erreicht**, hält noch ein 
 
 Eine Lizenz läuft immer nur auf einer Installation eines Servers. Meldet sich eine andere Installation an, stoppt die erste die Aufnahme und zeigt einen Hinweis. Meldest du dich dort wieder an, wandert die Lizenz zurück. Ein Server, den du im Cloud-Dashboard entfernst, stoppt die Aufnahme.
 
-Mit aktiver Lizenz nehmen neue Kameras von selbst auf, solange ein Kamera-Slot frei ist: durchgehend, in allen Stream-Qualitäten. Eine Akku-Kamera, die ihr Plugin als solche meldet, startet stattdessen in **Ad-hoc**. Modus, Qualitäten und An/Aus stehen in den Aufnahme-Einstellungen der Kamera.
+Mit aktiver Lizenz nehmen neue Kameras von selbst auf, solange ein Kamera-Slot frei ist: durchgehend, in allen Stream-Qualitäten. Eine Akku- oder Cloud-Kamera startet stattdessen in **Ad-hoc**, siehe [Betrieb](/de/cameras/add-camera#betrieb). Modus, Qualitäten und An/Aus stehen in den Aufnahme-Einstellungen der Kamera.
 
 Aufnehmen geht mit H.264, H.265 und MJPEG. Eine MJPEG-Kamera nimmt ihre Bilder so auf, wie sie sie sendet. Das braucht ein [Mehrfaches an Speicher](/de/recording/storage#grobe-dimensionierung) gegenüber H.264, und ein Bild, das breiter oder höher als 2040 Pixel ist, wird mittig auf 2040 beschnitten. Eine Kamera mit einem anderen Codec nimmt nichts auf, und ihre Timeline zeigt dazu einen Aufnahmefehler. Wie du eine solche Kamera auf dem Server transkodierst, steht unter [Live-Ansicht](/de/cameras/live-view#streaming-modi).
 
@@ -30,7 +30,7 @@ Aufnehmen geht mit H.264, H.265 und MJPEG. Eine MJPEG-Kamera nimmt ihre Bilder s
 
 Die Karte **License** unter **Einstellungen → Aufnahmen** zeigt, wie viele Aufnahme-Slots dein Tarif enthält, wie viele Kameras aktiv sind und wie viele gerade einen Slot belegen. Im Browser und in der Desktop-App öffnet **Plan verwalten** in der Karte **Lizenz & Cloud** deinen Tarif in einem neuen Tab. Hast du mehrere Server, verteilst du dort auch die Slots auf sie.
 
-Eine Kamera ohne freien Slot erkennt weiter, behält Ereignisse und Live-Ansicht, nimmt aber nicht auf. Fehlt bei einer Kamera Material, schau also auf die Karte **License**. Schaltest du die Aufnahme an einer Kamera aus, wird ihr Slot frei.
+Eine Kamera ohne freien Slot erkennt weiter, behält Ereignisse und Live-Ansicht, nimmt aber nicht auf. Fehlt bei einer Kamera Material, schau also auf die Karte **License**. Schaltest du die Aufnahme an einer Kamera aus, wird ihr Slot frei. Willst du eine Weile nicht aufnehmen und den Slot behalten, nimm **Aufnahme pausieren** in den Aufnahme-Einstellungen der Kamera.
 
 Haben mehr Kameras die Aufnahme an, als dein Tarif Slots hat, listet die Karte **Aufnahme-Slots** sie der Reihe nach. Die Kameras oben nehmen auf, die übrigen warten auf einen freien Slot. Schiebst du eine wartende Kamera nach oben, nimmt sie statt der Kamera auf, an der sie vorbeizieht. Der Doppelpfeil schiebt sie in einem Schritt ganz nach oben. Eine Kamera, bei der du die Aufnahme einschaltest, kommt ans Ende.
 

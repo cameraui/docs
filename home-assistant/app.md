@@ -25,6 +25,8 @@ Once started, the app adds a **camera.ui** entry to the Home Assistant sidebar. 
 
 Sign-out and password are not offered in the panel, the username can't be changed there, and API tokens are offered only to the master.
 
+The accounts the panel signs in have no password you could enter. For the [mobile apps](/install/mobile), the [Apple TV app](/install/tv) or the direct address, add a camera.ui user in the panel under [Users](/admin/users#managing-users), with the admin role for full access, and sign in with that.
+
 On **first start** the app downloads the camera.ui server and the default plugin, which needs an internet connection and takes a few minutes.[^firstboot] Follow the first boot in the app's **Log** tab.
 
 [^direct]: The app also listens on `https://<host>:3443` directly over the host network. Reaching it that way shows a self-signed certificate warning once.

@@ -54,6 +54,25 @@ The select button works in both views: update, enable, disable or uninstall seve
 
 A specific version can be picked at install. Afterwards, enable the plugin and assign it where it's needed.
 
+## Installing from a file
+
+**Install from file**, the button next to the settings on the Plugins page, takes a plugin you packed yourself as `.tgz`, without publishing it. Installing it again replaces it, also under the same version.
+
+- **Local.** The plugin list marks it **Local**. camera.ui looks for no updates for it. Installing a version from the store turns it back into a regular plugin.
+- **This server only.** A local plugin cannot be moved to a [worker](/admin/worker-assignments#plugins).
+- **Backups.** A restore does not install it again. The restore lists it, install it from the file once more.
+
+### Developing a plugin
+
+The [camera.ui CLI](https://github.com/cameraui/cli#readme) builds your plugin and installs it on your server in one step:
+
+```sh
+cui login 192.168.1.10
+cui deploy --watch
+```
+
+`cui login` asks for an [API token](/admin/security#api-tokens) of an admin and remembers the server. `cui deploy --watch` installs the plugin again on every saved change and shows its log in the terminal. Plain `cui deploy` installs once.
+
 ## Private registry or mirror
 
 Plugins come from whichever npm registry your `.npmrc` points at, so a company mirror or a private registry works for the store, for installs and for a plugin's own dependencies. Put the file in the home directory of the user that runs camera.ui:

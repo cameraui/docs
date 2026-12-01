@@ -14,14 +14,11 @@ Switch **Enabled** on and fill in the connection. Every save restarts the connec
 
 ## Mode
 
-**Mode** decides where the broker lives.
-
-- **External broker.** camera.ui connects to a broker you already run (Mosquitto, the Home Assistant Mosquitto add-on, and so on).
-- **Built-in broker.** camera.ui runs its own broker and connects to it locally.
+**Mode** decides where the broker lives: an **External broker** you already run (Mosquitto, the Home Assistant Mosquitto add-on and so on), or the **Built-in broker** that camera.ui runs itself.
 
 ### Built-in broker
 
-camera.ui starts the broker on **Port** (default `1883`) and shows the **Broker address** as a read-only field with a copy button, in the form `mqtt://<server host>:<port>`. Devices log in with:
+camera.ui starts the broker on **Port** (default `1883`). **Broker address** shows where devices connect, `mqtt://<server host>:<port>`, and they log in with:
 
 - **Username.** Defaults to `cameraui`.
 - **Password.** Generated randomly on first start, replaceable with your own.[^anon]
@@ -34,8 +31,6 @@ camera.ui starts the broker on **Port** (default `1883`) and shows the **Broker 
 - **Username** and **Password.** Leave both empty for an anonymous broker. An empty password field after saving keeps the stored password.
 
 ## Client ID and topic prefix
-
-Both apply to either mode.
 
 - **Client ID.** The name camera.ui registers with at the broker. Defaults to `cameraui`. Change it if something else on your network already uses that ID.
 - **Topic prefix.** Everything camera.ui publishes lives below this prefix. Defaults to `cameraui`. Letters, numbers, `_`, `-` and `/` separators only.
@@ -52,25 +47,13 @@ The TLS fields appear for an external broker on `mqtts://`.
 
 **Test connection** opens a short-lived, separate connection with the values currently in the form, without saving. For the built-in broker, save first: the test connects to the running broker.[^test]
 
-The status card at the top shows the live state of the connection:
-
-| State | Meaning |
-|---|---|
-| Disabled | MQTT is off, or an external broker has no host set |
-| Connecting… | The connection is being established |
-| Connected | Connected to the broker |
-| Reconnecting… | The connection dropped, camera.ui is retrying |
-| Error | The last attempt failed · the card shows the broker's message |
-
-When the built-in broker is running, the card says so along with its port.
+The status card at the top shows the live state of the connection. **Disabled** also means that an external broker has no host set, and on **Error** the card shows the broker's message. While the built-in broker runs, the card shows its port.
 
 ## Topic reference
 
 `<prefix>` below is your topic prefix, `<id>` the camera's ID, `<sensorId>` a sensor's ID. In topic segments, `#`, `+`, `/` and whitespace are replaced with `-`.
 
-State topics are retained, so a subscriber that connects later still gets the current value. Events are not retained.
-
-Sensors publish under their own tree, not under a camera: a [sensor](/sensors/) is its own entity and can belong to several cameras or none. Only [exposed](/sensors/) sensors are published; turning the expose toggle off clears the sensor's retained topics.
+Sensors publish under their own tree, not under a camera, since a [sensor](/sensors/) can belong to several cameras or none. Only [exposed](/sensors/) sensors are published; turning the expose toggle off clears the sensor's retained topics.
 
 ### What camera.ui publishes
 
@@ -87,18 +70,23 @@ Sensors publish under their own tree, not under a camera: a [sensor](/sensors/) 
 | `<prefix>/camera/<id>/event` | JSON detection event, start to end | no |
 | `<prefix>/camera/<id>/motion` | `ON` · `OFF` | yes |
 | `<prefix>/camera/<id>/detection/<label>` | `ON` · `OFF`, one topic per detected label | yes |
-| `<prefix>/camera/<id>/snapshot` | JPEG of the last event thumbnail | yes |
-| `<prefix>/sensor/<sensorId>/meta` | JSON: ID, type, name, display name, plugin, assigned cameras | yes |
+| `<prefix>/camera/<id>/privacy` | `ON` · `OFF`, the camera's [privacy mode](/cameras/privacy-mode) | yes |
+| `<prefix>/camera/<id>/snapshot` | JPEG of the camera's snapshot, with every new picture | yes |
+| `<prefix>/sensor/<sensorId>/meta` | JSON: ID, type, name, display name, short name, device, plugin, assigned cameras | yes |
+| `<prefix>/sensor/<sensorId>/availability` | `online` · `offline`, offline while the sensor's device or camera can't be reached | yes |
 | `<prefix>/sensor/<sensorId>/<property>` | the property's value as JSON | yes |
+| `<prefix>/sensor/<sensorId>/vacuum_state` | for a robot vacuum: JSON with its activity and suction level, the state Home Assistant reads | yes |
+| `<prefix>/sensor/<sensorId>/lock_state` | for a lock: `locked` · `unlocked` · `locking` · `unlocking` · `jammed` · `unknown`, the state Home Assistant reads | yes |
 
 `<prefix>/status` is also the last will: if camera.ui goes away without saying goodbye, the broker publishes `offline` for it.
 
-The motion topic goes `ON` when an event includes motion, a label topic when that label is first detected. Both go back to `OFF` when the event ends. The event payload carries the detection details without any image data. The image goes to the snapshot topic.
+The motion topic goes `ON` when an event includes motion, a label topic when that label is first detected. Both go back to `OFF` when the event ends. The event payload carries the detection details without any image data.
 
 ### What camera.ui subscribes to
 
 | Topic | Purpose |
 |---|---|
+| `<prefix>/camera/<id>/privacy/set` | `ON` or `OFF` turns privacy mode on or off |
 | `<prefix>/sensor/<sensorId>/<property>/set` | Set a sensor property |
 
 Publish to a `/set` topic to control a sensor: `ON` and `OFF` become true and false, anything else is read as JSON and falls back to plain text. Detection sensors ignore commands, their values come from the camera.
@@ -115,22 +103,57 @@ MQTT discovery is one of two ways to get camera.ui entities into Home Assistant.
 
 Turn it on and check the **Discovery prefix**. It has to match the discovery prefix configured in Home Assistant, which is `homeassistant` unless you changed it.
 
-Home Assistant then builds one device per camera, using the camera's name, plus its model and firmware version when camera.ui knows them. Each device gets:
+### Cameras
+
+Home Assistant builds one device per camera, using the camera's name, plus its model and firmware version when camera.ui knows them. Each device gets:
 
 - **Status.** A connectivity sensor, listed under diagnostics.
 - **Motion.** A motion sensor.
 - **Snapshot.** A camera entity fed by the snapshot topic.
-- **Person, Vehicle, Animal, Package.** Detection sensors, only for cameras that have object detection.
+- **Privacy mode.** A switch for the camera's privacy mode.
+- **Person, Vehicle, Animal.** Detection sensors, only for cameras that have object detection.
 
-Every [exposed sensor](/sensors/) becomes a device of its own when its type maps to a Home Assistant one: contact, occupancy, smoke and leak sensors, doorbells, temperature, humidity and battery readings, switches, lights (with brightness where the light supports it), sirens, locks, garage doors and security systems. A sensor assigned to exactly one camera is linked below that camera's device. Switches, lights, sirens, locks, garage doors and security systems are controllable from Home Assistant.[^detsensors]
+### Sensors
 
-Entities stay available only while both camera.ui and the camera are online. Status is the exception: it follows camera.ui alone, so it can still report the camera as offline. Turning discovery back off, turning MQTT off, or changing the discovery prefix or topic prefix removes the entities camera.ui created.
+Every [exposed sensor](/sensors/) becomes a device of its own when its type maps to a Home Assistant one.[^detsensors] A sensor assigned to exactly one camera is linked below that camera's device. The sensors of a [device](/sensors/#devices) share one Home Assistant device instead, with the device's name, manufacturer, model and firmware.
+
+| camera.ui sensor | In Home Assistant |
+|---|---|
+| Contact, occupancy, presence, smoke, leak, glass break, gas, carbon monoxide, heat, cold, vibration, tamper, problem, power, doorbell | `binary_sensor` |
+| Temperature, humidity, battery, carbon dioxide, illuminance, air quality | `sensor` |
+| Button, access reader | `event` |
+| Switch, outlet | `switch` |
+| Light | `light`, with brightness, color temperature and color where it has them |
+| Siren, chime | `siren` |
+| Display | `text` |
+| Lock | `lock` |
+| Garage door, cover | `cover`, with position, tilt and stop where it has them |
+| Valve | `valve`, with position where it has one |
+| Fan | `fan`, with speed, direction and oscillation where it has them |
+| Air purifier | `fan`, with speed, filter life and filter change where it has them |
+| Humidifier | `humidifier`, with its modes and the humidity it measures where it has them |
+| Water heater | `water_heater`, with its modes |
+| Robot vacuum | `vacuum`, with its suction levels where it has them |
+| Lawn mower | `lawn_mower` |
+| Scene | `scene` |
+| Thermostat | `climate`, with a target humidity where it has one |
+| Security system | `alarm_control_panel` |
+
+All but the `binary_sensor`, `sensor` and `event` entities can be controlled from Home Assistant, a security system and a thermostat in the modes they have. Volume, tones, display presets, the presets of a fan or an air purifier and the presets and fan modes of a thermostat come as number and select entities next to them, the auto mode and child lock of an air purifier and the away mode of a water heater as switches. Volume, tones, display presets and the child lock sit under **Configuration** on the device page.
+
+### Areas and availability
+
+When Home Assistant creates the device of a camera or sensor that has a room, it puts the device into the area of that name. Devices that already exist keep their area, or stay without one. The room Default is left out.
+
+Entities stay available only while both camera.ui and the camera are online. A sensor's entities need camera.ui and the sensor's device, and a camera's own sensors go offline with their camera. Status and Privacy mode are the exceptions: they follow camera.ui alone, so Status can still report the camera as offline.
+
+Turning discovery back off, turning MQTT off, or changing the discovery prefix or topic prefix removes the entities camera.ui created.
 
 ## Next steps
 
 - **[Automations](/automations/)** — react to an incoming MQTT message, or publish one as an action.
 - **[Sensors](/sensors/)** — the sensors that show up on the sensor topics and in Home Assistant, and the expose toggle that controls it.
 
-[^detsensors]: Detection sensors (motion, object, audio, face, license plate and the like) get no entity of their own. They feed the Motion and detection entities above.
+[^detsensors]: Detection sensors (motion, object, audio, face, license plate and the like) get no entity of their own. They feed the Motion and detection entities above. Media players get none either, Home Assistant has no MQTT media player. The [camera.ui integration](/home-assistant/integration) brings them in.
 [^anon]: Clearing the username or the password lets the built-in broker accept any client without credentials.
 [^test]: Testing the built-in broker before it's ever been saved reports that the broker isn't running.

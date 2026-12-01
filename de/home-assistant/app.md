@@ -25,6 +25,8 @@ Nach dem Start legt das App einen Eintrag **camera.ui** in der Home-Assistant-Se
 
 Abmelden und Passwort gibt es im Panel nicht, den Benutzernamen kannst du dort nicht ändern, API-Tokens gibt es nur für den Master.
 
+Die Konten, mit denen das Panel anmeldet, haben kein Passwort, das du eingeben könntest. Für die [Mobile Apps](/de/install/mobile), die [Apple-TV-App](/de/install/tv) oder die direkte Adresse legst du im Panel unter [Benutzer](/de/admin/users#benutzer-verwalten) einen camera.ui-Benutzer an, mit der Rolle Admin für vollen Zugriff, und meldest dich damit an.
+
 Beim **ersten Start** lädt das App den camera.ui-Server und das Standard-Plugin herunter, was eine Internetverbindung braucht und ein paar Minuten dauert.[^firstboot] Den ersten Boot kannst du im Tab **Log** des Apps mitverfolgen.
 
 [^direct]: Das App hört auch direkt unter `https://<host>:3443` im Host-Netzwerk. Dieser Weg zeigt einmalig eine Warnung wegen des selbstsignierten Zertifikats.

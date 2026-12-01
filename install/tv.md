@@ -41,16 +41,17 @@ You can add several servers and switch between them under **Settings → Switch 
 - **Episodes.** [Episodes](/detection/episodes) show up as mosaic cards among your events and on the Home screen. Opening one plays the whole story and switches cameras by itself. Left and right jump between cameras.
 - **Talk back.** In the fullscreen player, the microphone button speaks through the camera, if the camera supports two-way audio.
 - **PTZ.** A camera that can pan, tilt or zoom gets a move button in the player. Hold a direction to keep moving, a short press nudges. Home position and presets appear when the camera has them. Admin accounts only. See [PTZ & autotrack](/sensors/ptz).
+- **Privacy mode.** A camera in [privacy mode](/cameras/privacy-mode) shows a privacy cover instead of its live picture, its recordings still play. In the player, admin accounts turn it on with the eye button and end it with **End privacy mode**.
 - **Top Shelf.** With the app in the top row of the Apple TV home screen, the Top Shelf shows your newest detections. **Settings → Top Shelf** picks the cameras whose events appear there, per Apple TV.
 
 Playback follows each camera's [playback source](/recording/timeline-playback#playback-quality), episodes included. On Auto a gap in the high recording plays the next quality that has footage, the same as in the web interface.
 
 ### Sensors
 
-The Sensors page lays out every sensor as a tile, grouped by type, with its current state.[^sensors] Switching them takes an admin account, other accounts see the states only.
+The Sensors page lays out every sensor as a tile, grouped by type, with its current state.[^sensors] Switching them takes an admin account, other accounts see states and history only.
 
-- **Click to toggle.** Lights, switches, sirens, locks and garages flip on select.
-- **Hold for more.** Holding select, or pressing play/pause, opens brightness, volume, alarm modes, or lock and garage controls.
+- **Click to switch.** Lights, switches, outlets, fans, air purifiers, humidifiers and chimes switch on select, a scene runs, and a robot vacuum or mower starts or pauses. Locks only lock on a click, garages, covers and valves only close, a sounding siren turns off, and a display clears what it shows. Unlocking, opening, sounding a siren and disarming take the panel.
+- **Hold for the panel.** Holding select, or pressing play/pause, opens the panel with every control the device offers (brightness and color, volume, modes and target temperature, speed, position, sources, presets) and its last 24 hours. Sensors without a click action open it on select.
 - **Live.** Sensors and states update as they change on the server.
 
 ## Updates

@@ -14,10 +14,10 @@ The Cameras page lists devices that have been **discovered**, ready for you to a
 
 1. Open **Cameras**. Discovery runs automatically. If a camera doesn't appear, select **Rescan**.
 2. Select a camera under **Discovered**. If asked, enter **username** and **password** (a few cameras use a PIN) and select **Connect**.
-3. **Confirm camera** shows the **Name**, **Room** and **Sources** camera.ui read from the camera. Adjust them if needed.
-4. Select **Add camera**. The camera moves to **Adopted cameras**.
+3. **Confirm camera** shows what camera.ui read from the camera in three steps: **Camera** with name and room, [Operation](#operation) and **Sources**. Adjust them if needed, **Next** moves on.
+4. On the last step select **Add camera**. The camera moves to **Adopted cameras** and its settings open.
 
-A plugin also tells camera.ui whether a camera runs on battery and whether it is a doorbell. A battery camera is added so it can sleep: hot mode off, new pictures **Only on request**, live view in **Standby** and **Ad-hoc** recording. A doorbell is added as a doorbell.
+A plugin also tells camera.ui whether a camera runs on battery, streams through a cloud or is a doorbell, and the dialog starts from that.
 
 The eye icon hides a device; **Show hidden devices** brings it back.
 
@@ -28,12 +28,16 @@ The eye icon hides a device; **Show hidden devices** brings it back.
 
 For cameras that aren't discovered, or to set up streams yourself, select **Add camera** on the Cameras page.
 
-1. Give the camera a **Name**, and optionally assign it to a **Room**.
-2. Under **Sources**, set up at least one stream:
-   - Enter a **Source name**.
+1. Give the camera a **Name**, change the **Room** if needed, and select **Next**.
+2. Check [Operation](#operation) and select **Next**.
+3. Under **Sources**, set up at least one stream:
    - Pick a **Source role**: **High Resolution**, **Mid Resolution**, or **Low Resolution** for streaming, or **Snapshot** for stills. At least one streaming role is required.
+   - The **Source name** follows the role, for example `main` for High Resolution and `sub` for Low Resolution. Change it if you like.
    - Paste the full stream **URL** including the protocol, for example `rtsp://user:pass@192.168.1.50:554/stream`. camera.ui detects the protocol from the URL and shows **Detected protocol** under the field. Use the **(i)** button next to the field for protocol-specific help, or **Test camera source** to preview a frame.
-3. Select **Add source** to add another URL to the same source. To add a second source with another role, for example a low-resolution stream for fast scrubbing, use the plus button below the Sources card.
+4. The **+** next to the URL adds another URL to the same source. For a second source, for example a low-resolution stream for fast scrubbing, select **Another source** below the sources. It starts with the next free role.
+5. Select **Add camera**. Its settings open.
+
+**Back** takes you to the previous step.
 
 ::: tip
 The **NVR** plugin, if installed and enabled, is activated for every new camera automatically, whether you added it manually or adopted it from **Discovered**. Recording then starts on its own as long as your subscription has a free camera slot. You can change the mode or turn recording off per camera, see [Recording](/recording/).
@@ -52,6 +56,8 @@ One source is enough; a lower-resolution stream makes grids and playback lighter
 
 ### Source options
 
+The dialog shows **Audio track** per source and, with more than one source, **Use for snapshot**. **Keep streams ready** under [Operation](#operation) sets hot mode and preload for all sources. The other options are in the camera's settings under **Sources**.
+
 - **Use for snapshot.** The camera's snapshots come from this source: the cards, Home Assistant, HomeKit, automations and the API. A source with the **Snapshot** role always comes first. Without either, snapshots come from the lowest resolution stream, so turn this on for the main stream if you want sharper ones.
 - **Hot mode.** Keeps the connection to the camera always active, so there's no reconnect delay when a stream is opened.
 - **Preload.** Preloads the stream so the camera view opens with minimal delay.
@@ -61,6 +67,19 @@ One source is enough; a lower-resolution stream makes grids and playback lighter
 - **Connection timeout.** Seconds the camera gets for each step of connecting. Raise it for cameras that wake up slowly, a battery model for example. Empty means 5.
 
 With hot mode and preload on, opening a stream is near-instant, whether the camera uses H.264 or H.265.
+
+## Operation
+
+**Power** (**Mains** or **Battery**) and **Connection** (**Local** or **Cloud**) set how the camera runs. A stream URL of a cloud service switches **Connection** to **Cloud**.
+
+| | Mains, local | Battery | Cloud |
+|---|---|---|---|
+| Activity mode | Always On | Standby | Standby |
+| New picture | Regularly | Only on request | When viewed |
+| Recording mode | Continuous | Ad-hoc | Ad-hoc |
+| Keep streams ready | on | off | off |
+
+A battery camera that streams through a cloud gets the battery values. Each value can be changed in the dialog and later in the camera's settings. **Keep streams ready** switches hot mode and preload for all sources.
 
 ## Connection protocols
 

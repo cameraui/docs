@@ -18,8 +18,8 @@ A new flow (**+** on the **Automations** page) starts empty and disabled.
 
 A flow can have more than one trigger.
 
-- **Detection event.** Something detected at a camera: motion, a person, vehicle, or animal, an audio event like a doorbell or glass breaking, a recognized face, or a license plate. Filter by object, confidence, and event phase (start, update, end).
-- **Sensor change.** A sensor's state changes, like a contact sensor opening. This also covers your cameras' detection sensors: motion, objects, faces, license plates, and classifiers. Face, plate, and classifier sensors carry what was recognized, so a flow can react to a specific person, car, plate, or result, for example a bird classifier that reports the species.[^detvssensor]
+- **Detection event.** Something detected at a camera: motion, a person, vehicle, or animal, an audio event like a doorbell or glass breaking, a recognized face, a license plate, or the result of a classifier plugin. Pick one or more cameras, or leave **Cameras** empty for all of them, cameras you add later included. Under **Detect** one of the picked kinds is enough, and a face, plate, audio or classifier filter narrows its kind. Face, License Plate, Audio and Classifier only show up when one of the cameras has that detection. **As soon as detected** fires once per event, **When the event is over** once at its end, and **More phases** shows the single phases.
+- **Sensor change.** A sensor's state changes, like a contact sensor opening, a button press or an access attempt. This also covers your cameras' detection sensors: motion, objects, faces, license plates, and classifiers. Face, plate, and classifier sensors carry what was recognized, so a flow can react to a specific person, car, plate, or result, for example a bird classifier that reports the species.[^detvssensor]
 - **Schedule.** A recurring time, set with a cron expression.
 - **System event.** Something in camera.ui itself, such as a camera connecting or disconnecting, a plugin starting or stopping, or a plugin sending a notification. The last one turns every plugin push into a trigger, a text alert of the NVR plugin for example: its title and data fields become [variables](/automations/variables#system-event), so an **If/Else** condition can pick the one you mean.
 - **Webhook.** An external service calls a URL to start the flow.
@@ -40,9 +40,9 @@ A flow can have more than one trigger.
 
 - **Send notification.** Push an alert with a title, message, and severity.
 - **Notifications on/off.** Mute or unmute push. Under **Applies to** pick **Everyone**, **One camera**, or **One user**. Muting one camera leaves the others notifying. Muted alerts still land in the in-app bell and the events still show up on the timeline. Critical alerts always come through.
-- **Capture snapshot.** Take a fresh image from a camera.
-- **Control sensor.** Set an accessory, such as turning on a light or locking a door. Values can be fixed or taken from a variable.
-- **Camera control.** Change one or more of a camera's settings in one step: snooze detections, disable the camera, recording (on/off, mode, pre-buffer, and which streams it records), detection thresholds and timeouts, the sounds that count, PTZ autotrack (on/off, which object types it tracks, return to home, minimum confidence), and snapshot refresh.
+- **Capture snapshot.** Take a fresh image from a camera. **Camera of the event** takes it from the camera that fired the detection event.
+- **Control sensor.** Set an accessory, such as turning on a light, locking a door or showing a message on a display. Values can be fixed or taken from a variable. Fixed values offer only what the device accepts, an alarm system only its own modes. A value with several parts, a light's color or a camera's PTZ position, gets one field per part. If the device turns the value down or doesn't answer, the step fails and the steps after it don't run.
+- **Camera control.** Change one or more of a camera's settings in one step: snooze detections, disable the camera, [privacy mode](/cameras/privacy-mode), recording (on/off, mode, pre-buffer, and which streams it records), detection thresholds and timeouts, the sounds that count, PTZ autotrack (on/off, which object types it tracks, return to home, minimum confidence), and snapshot refresh.
 - **HTTP request.** Call an external service.
 - **MQTT publish.** Send a message to an MQTT topic. Set the topic and the payload, and turn on **Retain** if the broker should keep the message for anyone subscribing later. Wildcards aren't allowed in the topic. Needs the MQTT connection set up in Settings.
 - **Plugin call.** Run a detection or analysis plugin on an image.

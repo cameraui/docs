@@ -9,6 +9,8 @@ title: Instanzen
 Eine **Instanz** ist ein weiterer hier gespeicherter camera.ui-Server, sodass du zu ihm wechseln kannst, ohne dich neu anzumelden. Verwalte sie unter **Instanzen** (im Menü). Instanzen sind eigenständige, vollwertige Server; soll eine zweite Maschine stattdessen die Last *dieses* Servers mittragen, siehe [Worker](/de/admin/workers).
 
 - **Eine Instanz hinzufügen** mit Namen, ihrer URL und einem Benutzernamen und Passwort dafür.
+- **Im Browser** muss der andere Server die Adresse zulassen, unter der du camera.ui hier öffnest. Trag sie dort in der Karte **Reverse-Proxy** unter **Erlaubte Websites** ein, etwa `https://192.168.1.10:3443`, siehe [Andere Websites](/de/remote/reverse-proxy#andere-websites). Bis dahin zeigt die Karte der Instanz **Blockiert**. In der Handy-App ist das nicht nötig.
+- **Ihr Zertifikat.** Fügst du einen Server mit dem eigenen Zertifikat von camera.ui hinzu, merkt sich dieser Server das Zertifikat und spricht danach nur mit dem Server, der es hat. Steht auf der Karte **Zertifikat nicht vertraut**, etwa nachdem der andere Server neu eingerichtet wurde, gib unter **Bearbeiten** die Zugangsdaten neu ein, wenn das dein Server ist.
 - **Konten mit Zwei-Faktor-Authentifizierung.** Ein Konto mit 2FA braucht beim Hinzufügen oder beim Wechsel den 6-stelligen Code aus deiner Authenticator-App, siehe [Sicherheit](/de/admin/security#remote-instanzen).[^backupcodes] Bis dahin zeigt die Karte ein **2FA**-Tag und **Code eingeben** in ihrem Menü.
 - Jede Instanz-Karte zeigt ihren Status: Version, Uptime, Kameras, ob sie online ist und aufnimmt, sowie Ressourcennutzung.
 

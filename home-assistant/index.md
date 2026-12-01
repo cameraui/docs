@@ -33,8 +33,8 @@ Live camera changes arrive by push, and it re-checks the camera list once a minu
 You get, per camera:
 
 - **A live camera entity** with streaming. Snapshots and the live source (high, mid, or low RTSP) come straight from camera.ui.
-- **Motion and object-detection sensors.** Object sensors cover the labels person, vehicle, animal, and package.
-- **Sensors** across the `binary_sensor`, `sensor`, `switch`, `light`, `siren`, `lock`, `cover`, and `alarm_control_panel` domains. Switches, lights, sirens, locks, covers, and alarm panels are controllable from Home Assistant; contact and measurement sensors are read-only.
+- **Motion and object-detection sensors.** Object sensors cover the labels person, vehicle and animal.
+- **Sensors** across the `binary_sensor`, `sensor`, `event`, `switch`, `light`, `siren`, `lock`, `cover`, `valve`, `fan`, `humidifier`, `climate`, `water_heater`, `vacuum`, `lawn_mower`, `media_player`, `scene`, `text`, `number`, `select` and `alarm_control_panel` domains. Switches, lights, sirens, locks, covers, valves, fans, air purifiers, humidifiers, thermostats, water heaters, robot vacuums, lawn mowers, media players, scenes, displays and alarm panels are controllable from Home Assistant; contact and measurement sensors are read-only.
 - **A PTZ service**, `cameraui.ptz`, for continuous, stop, move, absolute, preset, and home actions.
 
 On top of that, the integration registers its dashboard cards, embeds the full camera.ui web UI as a sidebar panel, and fires a `cameraui_event` on the HA event bus for every detection, with device triggers wired up for the automation editor. Setup can start from zeroconf: camera.ui advertises itself over mDNS, so host and port are pre-filled and you only enter an access token.

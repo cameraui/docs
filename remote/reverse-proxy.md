@@ -14,6 +14,8 @@ Behind Apache, nginx, Traefik or any other reverse proxy, camera.ui needs more t
 
 **Connections stay open for a long time.** A live stream holds one connection for as long as you watch. Proxy timeouts in the low seconds cut the picture at regular intervals.
 
+**The original host name has to arrive.** MCP clients that [sign in through the browser](/admin/assistant-setup#mcp-use-the-instance-from-other-ai-tools) check that the address camera.ui reports is the one they called. Pass the `Host` header on, as the examples below do, or `X-Forwarded-Host` from a [trusted proxy](#proxy-on-another-machine).
+
 **Only a trusted proxy passes on the client's address.** camera.ui reads `X-Forwarded-For` from a proxy on the same machine, which connects over `127.0.0.1` or `::1`, and from the addresses you [trust](#proxy-on-another-machine). Behind any other proxy, the session lists show the proxy's address.
 
 ## Apache
@@ -105,7 +107,7 @@ This listener binds to the same address as the main port, so it is unencrypted o
 
 ## Other websites
 
-A page on another address, a dashboard for example, can call the camera.ui API from the browser only when its address is listed under **Allowed websites** in the **Reverse proxy** card, as `https://dashboard.example.com`.
+A page on another address, a dashboard for example, can call the camera.ui API from the browser only when its address is listed under **Allowed websites** in the **Reverse proxy** card, as `https://dashboard.example.com`. The address of another camera.ui server that switches to this one as an [instance](/admin/instances) goes there too.
 
 ## When the interface loads but stays empty
 

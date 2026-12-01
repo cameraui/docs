@@ -78,4 +78,6 @@ The answers come from a language model and can be wrong. Where it matters, check
 
 **[Assistant setup](/admin/assistant-setup)** — models, what plugins may use them, limits and the MCP endpoint.
 
+**[An AI assistant for your cameras](https://cameraui.com/guides/camera-ai-assistant-mcp)** — guide on cameraui.com: chat and MCP compared, and which model fits.
+
 [^license]: The recordings tools build on recording (NVR), which requires an active camera.ui subscription.

@@ -6,16 +6,13 @@ title: Integration
 
 Die **camera.ui Integration** verbindet einen bestehenden camera.ui Server mit Home Assistant. Deine Kameras, ihre Sensoren, Bewegungs- und Objekterkennung, PTZ-Steuerung und die komplette camera.ui Oberfläche erscheinen direkt in Home Assistant.
 
-Sie spricht den Server direkt über dein lokales Netzwerk an, Ereignisse kommen per Push. Kein MQTT-Broker und kein Cloud-Dienst ist beteiligt. Die Domain der Integration ist `cameraui`. Um camera.ui selbst in Home Assistant OS laufen zu lassen, siehe die Seite [App](/de/home-assistant/app).
+Sie spricht den Server direkt über dein lokales Netzwerk an, Ereignisse kommen per Push, ohne MQTT-Broker. Die Domain der Integration ist `cameraui`. Um camera.ui selbst in Home Assistant OS laufen zu lassen, siehe die Seite [App](/de/home-assistant/app).
 
 ## Installation
 
-Die Integration ist ein Custom-Repository auf GitHub und braucht Home Assistant 2026.3 oder neuer. [Dieser Link](https://my.home-assistant.io/redirect/hacs_repository/?owner=cameraui&repository=homeassistant-integration&category=integration) öffnet sie in deinem Home Assistant, oder du fügst sie von Hand hinzu:
+Die Integration braucht Home Assistant 2026.3 oder neuer. [Dieser Link](https://my.home-assistant.io/redirect/hacs_repository/?owner=cameraui&repository=homeassistant-integration&category=integration) öffnet sie in deinem Home Assistant. Ohne den Link suchst du unter **Einstellungen → Marketplace** nach **camera.ui** und installierst sie.
 
-1. Wähle unter **Einstellungen → Marketplace** **Über Link hinzufügen** und gib `https://github.com/cameraui/homeassistant-integration` ein. Ein benutzerdefiniertes Repository braucht eine GitHub-Verbindung, der Marketplace fragt beim ersten Mal danach.
-2. Installiere **camera.ui** und starte Home Assistant neu.
-
-Ohne Marketplace (Home Assistant vor 2026.11) fügst du das Repository in [HACS](https://hacs.xyz) als Custom-**Integration**-Repository hinzu.
+Ohne Marketplace (Home Assistant vor 2026.11) findest du **camera.ui** in [HACS](https://hacs.xyz). Lade die Integration dort herunter und starte Home Assistant neu.
 
 ## Verbinden
 
@@ -36,7 +33,7 @@ Wenn die Erkennung den Server nicht erreicht (zum Beispiel in einem anderen Subn
 
 Beide Wege brauchen einen [API-Token](/de/admin/security#api-tokens). Erstelle einen in camera.ui unter **Einstellungen → Account → API-Tokens**.
 
-Nimm den Token eines **Admin-Accounts**. Das Steuern von camera.ui-Sensoren aus Home Assistant (Schlösser, Tore, Lichter, Sirenen, Alarmanlagen, PTZ) braucht Admin-Rechte; mit einem Viewer-Token erscheinen die Entitäten zwar, ihre Befehle werden aber abgelehnt.
+Nimm den Token eines **Admin-Accounts**: Sensoren und PTZ aus Home Assistant zu steuern braucht Admin-Rechte. Mit einem Viewer-Token erscheinen die Entitäten zwar, ihre Befehle werden aber abgelehnt.
 
 Die Einrichtung prüft den Token gegen den Server: ein abgelehnter Token ergibt einen Authentifizierungsfehler, ein unerreichbarer Server einen Verbindungsfehler.[^ssl]
 
@@ -46,38 +43,61 @@ Die Einrichtung prüft den Token gegen den Server: ein abgelehnter Token ergibt 
 
 Die Integration legt **ein Home Assistant Gerät pro Kamera** an und hält die Liste aktuell. Sie liest die Kameraliste alle 60 Sekunden neu, und eine Kamera, die du in camera.ui entfernst, wird automatisch aus Home Assistant entfernt.
 
+Legt Home Assistant das Gerät einer Kamera oder eines Sensors mit Raum an, kommt es in den Bereich mit diesem Namen, den Home Assistant bei Bedarf anlegt. Geräte, die es schon gibt, behalten ihren Bereich oder bleiben ohne. Der Raum Default bleibt außen vor.
+
 ### Kameras
 
 Jedes Kameragerät trägt eine **Kamera-Entität**, die live streamt und Snapshots liefert. Das Gerät ist mit dem Hersteller `camera.ui` gekennzeichnet und verlinkt zurück auf die Weboberfläche des Servers.
+
+Mit einem Admin-Token bekommt das Gerät zusätzlich einen Schalter **Privatsphäre-Modus** für den [Privatsphäre-Modus](/de/cameras/privacy-mode) der Kamera. Solange er an ist, zeigt die Kamera-Entität das Privatsphäre-Bild und bietet keinen Stream an. Eine deaktivierte Kamera bietet ebenfalls keinen Stream an.
 
 <Shot src="/img/home-assistant/device-page.png" alt="Ein camera.ui-Gerät in Home Assistant mit seinen Sensoren" />
 
 ### Sensoren
 
-Jeder [freigegebene Sensor](/de/sensors/) in camera.ui wird auf der passenden Plattform in Home Assistant gespiegelt, egal ob er zu einer Kamera gehört oder nicht:
+Jeder Sensor, den du mit dem Schalter **Sensor freigeben** auf der [Sensoren-Seite](/de/sensors/setup#die-sensoren-seite) freigibst, wird in Home Assistant gespiegelt, egal ob er zu einer Kamera gehört oder nicht. Kamera-Hardware (das eigene Spotlight, die Sirene oder die Batterie einer Kamera) hat keinen Schalter: Sie folgt immer ihrer Kamera und landet am Gerät der Kamera. Die Sensoren eines [Geräts](/de/sensors/#geräte) teilen sich ein Home-Assistant-Gerät mit dessen Name, Hersteller, Modell und Firmware. Jeder andere Sensor wird ein eigenes Gerät und hängt unter seiner Kamera, wenn er genau einer zugewiesen ist.
 
-| camera.ui Sensor | Home Assistant Plattform |
+| camera.ui Sensor | Plattform | Aus Home Assistant |
+|---|---|---|
+| Binär / Kontakt | `binary_sensor` | Nur lesen |
+| Messwert | `sensor` | Nur lesen |
+| Schalter | `switch` | An, aus |
+| Licht | `light` | An, aus; Helligkeit, Weißton und Farbe, wenn es sie hat |
+| Sirene, Gong | `siren` | An, aus |
+| Schloss | `lock` | Ver- und entriegeln |
+| Garagentor, Abdeckung | `cover` | Öffnen, schließen; anhalten, Position und Neigung, wo es das kann |
+| Thermostat | `climate` | Modus, Zieltemperatur oder Bereich; Zielfeuchte, wenn er eine hat |
+| Ventilator, Luftreiniger | `fan` | An, aus; Geschwindigkeit, Richtung und Oszillation, wo er das kann |
+| Luftbefeuchter | `humidifier` | An, aus, Zielfeuchte, Modi |
+| Warmwasserbereiter | `water_heater` | Modus, Zieltemperatur |
+| Saugroboter | `vacuum` | Starten, pausieren, stoppen, in die Station fahren, piepen zum Finden, Punktreinigung, Saugstärke |
+| Mähroboter | `lawn_mower` | Starten, pausieren, in die Station fahren |
+| Mediaplayer | `media_player` | Abspielen, pausieren, stoppen, springen, an, aus, Lautstärke, stumm, Quelle |
+| Ventil | `valve` | Öffnen, schließen; Position, wo es das kann |
+| Szene | `scene` | Ausführen |
+| Alarmanlage | `alarm_control_panel` | Home, Away oder Night aktivieren, deaktivieren |
+| Taster, Zutritt | `event` | Feuert bei jedem Tastendruck (single, double oder long) und jedem Zutrittsversuch (granted oder denied), mit Methode und Person als Attribute |
+| Display | `text` | Zeigt seine Nachricht auf dem Display |
+
+Roboter, Mediaplayer und Alarmanlagen bieten nur die Befehle und Modi, die das Gerät hat.
+
+Die Einstellungen eines Sensors liegen neben seiner Haupt-Entität. Lautstärke, der Ton eines Gongs, die Vorlagen eines Displays und die Kindersicherung eines Luftreinigers stehen auf der Geräteseite unter **Konfiguration**.
+
+| Einstellung | Entität |
 |---|---|
-| Binär / Kontakt | `binary_sensor` |
-| Messwert | `sensor` |
-| Schalter | `switch` |
-| Licht | `light` |
-| Sirene | `siren` |
-| Schloss | `lock` |
-| Abdeckung | `cover` |
-| Alarmanlage | `alarm_control_panel` |
+| Lautstärke einer Sirene oder eines Gongs | `number` |
+| Ton eines Gongs, Vorlagen eines Displays, Ventilators oder Luftreinigers, Vorlagen und Lüftermodus eines Thermostats | `select` |
+| Automatik und Kindersicherung eines Luftreinigers, Abwesenheitsmodus eines Warmwasserbereiters | `switch` |
+| Jeder Messwert eines Luftqualitätssensors, Filterlebensdauer eines Luftreinigers | `sensor` |
+| Fälliger Filterwechsel | `binary_sensor` |
 
-Kamera-Hardware (das eigene Spotlight, die Sirene oder die Batterie einer Kamera) landet am Gerät der Kamera. Jeder andere Sensor wird ein eigenes Gerät und hängt unter seiner Kamera, wenn er genau einer zugewiesen ist. Ob ein Sensor überhaupt rüberkommt, entscheidet der Schalter **Sensor freigeben** auf der [Sensoren-Seite](/de/sensors/setup#die-sensoren-seite). Kamera-Hardware hat keinen Schalter, sie folgt immer ihrer Kamera.
-
-Die steuerbaren funktionieren in beide Richtungen: ein **switch** und eine **siren** schalten an und aus, ein **light** schaltet an und aus (und dimmt, wenn es Helligkeit meldet), ein **cover** öffnet und schließt, ein **lock** ver- und entriegelt, und ein **alarm_control_panel** aktiviert Home, Away oder Night und deaktiviert.
-
-Fügst du in camera.ui einen Sensor hinzu, benennst ihn um, weist ihn neu zu, gibst ihn frei oder löschst ihn, folgt die passende Home Assistant Entität live, ohne Neustart. Ein Sensor, dessen Plugin offline ist, zeigt sich als nicht verfügbar.
+Fügst du in camera.ui einen Sensor hinzu, benennst ihn um, weist ihn neu zu, gibst ihn frei oder löschst ihn, folgt die passende Home Assistant Entität live, ohne Neustart. Ein Sensor zeigt sich als nicht verfügbar, solange sein Plugin gestoppt ist, sein Gerät nicht erreichbar ist oder, bei einem eigenen Sensor einer Kamera, die Kamera offline ist.
 
 ### Bewegungs- und Objekterkennung
 
 Jede Kamera bekommt einen **motion**-Binärsensor, der eingeschaltet ist, solange eine Erkennung aktiv ist.
 
-Kameras mit Objekterkennung bekommen zusätzlich je einen Binärsensor für **person**, **vehicle**, **animal** und **package**. Jeder ist eingeschaltet, solange das Objekt im Bild ist, und geht aus, wenn die Erkennung endet.[^objectclass]
+Kameras mit Objekterkennung bekommen zusätzlich je einen Binärsensor für **person**, **vehicle** und **animal**. Jeder ist eingeschaltet, solange das Objekt im Bild ist, und geht aus, wenn die Erkennung endet.[^objectclass]
 
 Bricht die Verbindung zu camera.ui ab, werden die Entitäten nicht verfügbar. Steht sie wieder, läuft eine noch aktive Erkennung ohne zweites `start` weiter. Eine, die in der Zwischenzeit geendet hat, endet dann: Bewegungs- und Objektsensoren gehen aus, Erkennungssensoren leeren sich und `cameraui_event` feuert `end`.
 
@@ -89,7 +109,11 @@ Kameras mit dem passenden Detektor bekommen Wert-Sensoren für **face**, **licen
 
 ### Updates
 
-Home Assistant bekommt außerdem **Update-Entitäten** für den camera.ui-Server und seine Plugins. Verfügbare Updates erscheinen in der Updates-Liste von Home Assistant und lassen sich von dort installieren. Der Update-Dialog bietet an, vorher eine Sicherung anzulegen: Dann schreibt camera.ui zuerst ein [Backup](/de/admin/backup) und bricht das Update ab, wenn das schiefgeht. Ein Server-Update, nach dem sich ein [Worker](/de/admin/workers) nicht mehr verbinden würde, bricht mit dem Namen des Workers ab: Aktualisiere zuerst diesen Worker oder starte das Update auf der Updates-Seite von camera.ui und bestätige es dort ([Aktualisieren](/de/install/updating)). Schalte **Updates aus Home Assistant erlauben** in den Optionen der Integration aus, um die Updates sichtbar zu lassen, aber ohne Installieren-Knopf.
+Home Assistant bekommt außerdem **Update-Entitäten** für den camera.ui-Server und seine Plugins, die sich aus der Updates-Liste von Home Assistant installieren lassen. Mit der Sicherungs-Option im Update-Dialog schreibt camera.ui zuerst ein [Backup](/de/admin/backup) und bricht das Update ab, wenn das schiefgeht. Ein Server-Update, nach dem sich ein [Worker](/de/admin/workers) nicht mehr verbinden würde, bricht mit dem Namen des Workers ab: Aktualisiere zuerst diesen Worker oder starte das Update auf der Updates-Seite von camera.ui und bestätige es dort ([Aktualisieren](/de/install/updating)). Ist **Updates aus Home Assistant erlauben** in den Optionen der Integration aus, bleiben die Updates sichtbar, aber ohne Installieren-Knopf.
+
+### Assistent-Verbrauch
+
+Mit einem Admin-Token bekommt das Gerät **camera.ui** außerdem **Assistent-Kosten diesen Monat** und **Assistent-Tokens diesen Monat**: den [Verbrauch des Assistenten](/de/admin/assistant-setup#nachdenken-kosten-und-grenzen) aller Nutzer und Plugins, die Kosten als Schätzung von camera.ui in US-Dollar. Beide beginnen am Monatsanfang (UTC) und nach **Zurücksetzen** in camera.ui wieder bei 0. Die Statistik von Home Assistant führt die laufende Summe weiter, eine Statistik-Karte zeigt also die Kosten für jeden Zeitraum, zum Beispiel seit deiner letzten Aufladung. Ist der Assistent aus, wenn die Sensoren angelegt werden, sind sie deaktiviert: Aktiviere sie auf der Geräteseite.
 
 ## PTZ
 
@@ -118,11 +142,13 @@ action:
 
 ### Geräte-Trigger
 
-Jedes Kameragerät bietet drei Trigger im Automatisierungs-Editor:
+Jedes Kameragerät bietet drei Trigger im Automatisierungs-Editor, passend zu den Zuständen `start`, `end` und `recognized` des [Event-Bus](#der-event-bus):
 
 - **Detection started.** Eine Erkennung hat an der Kamera begonnen.
 - **Detection ended.** Die Erkennung ist beendet.
 - **Object recognized.** Ein Gesicht, Kennzeichen oder eine Klassifizierung wurde während einer Erkennung erkannt.
+
+Für ein neues Objekt-Label während einer Erkennung (`object`) gibt es keinen Geräte-Trigger, nutze dafür den Event-Bus.
 
 ### Der Event-Bus
 
@@ -184,13 +210,9 @@ automation:
           entity_id: light.driveway
 ```
 
-Für den Zustand `object` gibt es keinen Geräte-Trigger, nutze dafür den Event-Bus.[^objecttrigger]
-
-[^objecttrigger]: Die drei Geräte-Trigger entsprechen `start`, `end` und `recognized`. Um auf ein bestimmtes Objekt-Label mitten in einer Erkennung zu reagieren, lausche wie oben gezeigt auf `cameraui_event` mit `state: object`.
-
 ## Sidebar-Panel
 
-Die Einrichtung fügt der Home Assistant Seitenleiste einen **camera.ui**-Eintrag hinzu, der die komplette camera.ui Oberfläche einbettet. Das Panel ist **nur für Admins**: Es erscheint für Administrator-Konten und bleibt für alle anderen verborgen.
+Die Einrichtung fügt der Home Assistant Seitenleiste einen **camera.ui**-Eintrag hinzu, der die komplette camera.ui Oberfläche einbettet. Administratoren sehen ihn immer, angemeldet mit dem Token der Integration. Alle anderen sehen ihn nur, wenn in den Optionen der Integration **Karten und Panel** auf **Alle Home-Assistant-Benutzer** steht und dort ein **Viewer-Token** hinterlegt ist. Sie sind dann als camera.ui-Benutzer dieses Tokens angemeldet und teilen sich sein Konto, alles, was camera.ui pro Benutzer speichert, ist also für alle gleich.
 
 ## Dashboard-Karten
 
@@ -198,7 +220,7 @@ Drei Karten kommen mit der Integration und melden sich selbst an: eine Kamera, e
 
 ### Kartenzugriff
 
-Die Optionen der Integration legen fest, wer sie nutzen darf: standardmäßig **nur Administratoren**, wahlweise **alle Home-Assistant-Nutzer**. Die Karten erreichen camera.ui über Home Assistant mit dem Token der Integration, wer sie freigibt, gibt also jedem Home-Assistant-Nutzer das, was dieses Token sehen darf. **Viewer-Token** nimmt ein zweites camera.ui-Token, das für alle ohne Home-Assistant-Adminrechte verwendet wird, damit lässt sich ein eingeschränktes camera.ui-Konto dahinter setzen.
+Die Option **Karten und Panel** der Integration legt fest, wer sie nutzen darf: standardmäßig **Nur Administratoren**, wahlweise **Alle Home-Assistant-Benutzer**. Die Karten erreichen camera.ui über Home Assistant mit dem Token der Integration, wer sie freigibt, gibt also jedem Home-Assistant-Nutzer das, was dieses Token sehen darf. **Viewer-Token** nimmt ein zweites camera.ui-Token für alle ohne Home-Assistant-Adminrechte, damit sie ein eingeschränktes camera.ui-Konto bekommen.
 
 Alle Dashboards, die dasselbe Token nutzen, teilen sich dessen [Verbindungslimit](/de/admin/users#verbindungslimit). Bei vielen Wanddisplays gibt ein **Viewer-Token** den Nutzern ohne Adminrechte ein eigenes Limit.
 

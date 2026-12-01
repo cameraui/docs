@@ -70,4 +70,4 @@ Stell die Zeitleiste des Rasters auf **Suche** oder drück <kbd>F</kbd>. Dann l�
 
 ## Leistung
 
-Camview streamt jede Kamera in **niedriger Auflösung**, damit ein volles Raster flüssig bleibt. Eine einzelne Ansicht fasst bis zu **26** Kameras. Gib deinen Kameras dafür eine niedrig aufgelöste [Quelle](/de/cameras/add-camera#quellen-und-rollen).
+Camview startet jede Kamera in **niedriger Auflösung**, damit ein volles Raster flüssig bleibt. Die Auflösung in der Leiste gilt für das Live-Bild und für Aufnahmen, beim Scrubben durch Aufnahmen bleibt es bei niedriger Auflösung. Eine einzelne Ansicht fasst bis zu **26** Kameras. Gib deinen Kameras dafür eine niedrig aufgelöste [Quelle](/de/cameras/add-camera#quellen-und-rollen).

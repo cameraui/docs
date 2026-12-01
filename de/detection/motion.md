@@ -33,3 +33,11 @@ Auch die eingeblendete Uhrzeit einer Kamera kann Bewegung auslösen, vor allem n
 ## Die Kaskade
 
 Wenn Bewegung auslöst, startet sie die schwereren Detektoren (Objekt, Gesicht usw.). Du kannst diese Kaskade auch von anderen Sensoren starten lassen, etwa einem Tür-Kontaktsensor, der die Objekterkennung auslöst, unter **Sensor-Trigger** in den Erkennungs-Einstellungen der Kamera.
+
+Jeder Sensor, der der Kamera zugewiesen ist, kann ein Trigger sein, außer reinen Messwerten wie Temperatur oder CO₂ und Displays. Er löst aus, sobald der Sensor aktiv wird:
+
+- ein Alarmsensor wie Kontakt, Rauch- oder Wassermelder schlägt an, eine Türklingel oder ein Gong läutet, ein Taster wird gedrückt, ein Leser gewährt Zutritt
+- ein Schloss wird entriegelt, ein Garagentor, eine Abdeckung oder ein Ventil öffnet, die Alarmanlage löst Alarm aus
+- ein Licht, Schalter, eine Steckdose, ein Ventilator, Luftbefeuchter, Luftreiniger, Warmwasserbereiter oder Mediaplayer geht an, eine Sirene ertönt, eine Szene läuft
+- ein Thermostat arbeitet, heizt oder kühlt etwa, ein Saugroboter saugt, ein Mähroboter mäht
+- jemand kommt nach Hause, eine Batterie wird schwach, die Luftqualität wird schlecht

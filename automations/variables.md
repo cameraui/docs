@@ -14,15 +14,16 @@ Every trigger fills a set of variables that later steps use as <span v-pre>`{{ev
 |---|---|
 | `event.id` | ID of the event |
 | `event.cameraId` | ID of the camera |
-| `event.state` | `active`, or `ended` on **Event End** |
+| `event.cameraName` | Name of the camera |
+| `event.state` | `active`, or `ended` when the event is over |
 | `event.types` | Everything the event contained so far, comma-separated[^types] |
 | `event.type` | First entry of `event.types`, usually what started the event: `motion` or `audio` |
-| `event.label` | The detected object (`person`, `vehicle`, `animal`), otherwise the audio event, otherwise `event.type` |
+| `event.label` | The detected object (`person`, `vehicle`, `animal`), otherwise the classifier result, otherwise the audio event, otherwise `event.type` |
 | `event.confidence` | Best score from `0` to `1`, `0` when nothing reported one (plain motion) |
 | `event.faces` | Recognized names, comma-separated |
 | `event.plates` | Recognized license plates, comma-separated |
 
-Faces, plates and the detected object travel with the **segments**, the stretches in which an object is tracked. **Event Start**, **Event Update** and **Event End** don't carry them: `event.faces` and `event.plates` stay empty and `event.label` falls back to the audio event or `event.type`. To send who or what was seen, set **Trigger on** to **Segment Start**, **Segment Update** or **Segment End**.
+**As soon as detected**, **When the event is over** and **Repeatedly while it lasts** carry everything the event showed until then: every recognized face and plate, and what the filter asked for. The segment phases under **More phases** carry only their **segment**, the stretch in which objects are tracked.
 
 Audio events are `doorbell`, `glass_break`, `siren`, `speaking`, `gunshot`, `dog_bark`, `baby_cry`, `alarm`, `scream`, `cat`, `car_alarm` and `smoke_alarm`.
 
@@ -110,4 +111,4 @@ A webhook is called with `POST` and a JSON object as body.
 
 <span v-pre>`{{= … }}`</span> calculates with numbers: <span v-pre>`{{= event.confidence * 100 }}`</span> gives the confidence in percent. It knows `+`, `-`, `*`, `/`, `%` and parentheses, rounds results with decimals to two places, and counts a variable that isn't a number as `0`.
 
-[^types]: `motion` and `audio`, the objects `person`, `vehicle` and `animal`, `face` and `license_plate`, a classifier result such as `bird`, and the event types a camera reports itself: `contact`, `doorbell`, `switch`, `light`, `siren`, `security_system`, `line-crossing`, `occupancy`, `smoke`, `leak`, `gas`, `carbonMonoxide`, `heat`, `cold`, `vibration`, `tamper`, `problem`, `power`, `lock` and `garage`.
+[^types]: `motion` and `audio`, the objects `person`, `vehicle` and `animal`, `face` and `license_plate`, a classifier result such as `bird`, and the event types a camera or its sensors report: `contact`, `doorbell`, `switch`, `light`, `siren`, `security_system`, `line-crossing`, `occupancy`, `smoke`, `leak`, `gas`, `carbonMonoxide`, `heat`, `cold`, `vibration`, `tamper`, `problem`, `power`, `lock`, `garage`, `glassBreak`, `access`, `presence`, `cover`, `valve`, `fan`, `humidifier`, `airPurifier`, `thermostat`, `waterHeater`, `vacuum`, `lawnMower`, `mediaPlayer`, `scene`, `chime`, `button`, `battery` and `airQuality`.

@@ -33,8 +33,8 @@ Live-Änderungen der Kameras kommen per Push, und als Rückfall prüft sie einma
 Du bekommst pro Kamera:
 
 - **Eine Live-Kamera-Entität** mit Streaming. Snapshots und die Live-Quelle (RTSP high, mid oder low) kommen direkt aus camera.ui.
-- **Bewegungs- und Objekterkennungssensoren.** Die Objektsensoren decken die Labels person, vehicle, animal und package ab.
-- **Sensoren** in den Domains `binary_sensor`, `sensor`, `switch`, `light`, `siren`, `lock`, `cover` und `alarm_control_panel`. Switches, Lights, Sirens, Locks, Covers und Alarm-Panels sind aus Home Assistant steuerbar; Kontakt- und Messsensoren sind read-only.
+- **Bewegungs- und Objekterkennungssensoren.** Die Objektsensoren decken die Labels person, vehicle und animal ab.
+- **Sensoren** in den Domains `binary_sensor`, `sensor`, `event`, `switch`, `light`, `siren`, `lock`, `cover`, `valve`, `fan`, `humidifier`, `climate`, `water_heater`, `vacuum`, `lawn_mower`, `media_player`, `scene`, `text`, `number`, `select` und `alarm_control_panel`. Switches, Lights, Sirens, Locks, Covers, Valves, Fans, Luftreiniger, Luftbefeuchter, Thermostate, Warmwasserbereiter, Saugroboter, Mähroboter, Mediaplayer, Szenen, Displays und Alarm-Panels sind aus Home Assistant steuerbar; Kontakt- und Messsensoren sind read-only.
 - **Einen PTZ-Dienst**, `cameraui.ptz`, für continuous, stop, move, absolute, preset und home.
 
 Dazu registriert die Integration ihre Dashboard-Karten, bettet die komplette camera.ui-Web-UI als Seitenleisten-Panel ein und feuert für jede Erkennung ein `cameraui_event` auf dem HA-Event-Bus, mit Geräte-Triggern für den Automatisierungs-Editor. Die Einrichtung kann über zeroconf starten: camera.ui kündigt sich per mDNS an, Host und Port sind also vorausgefüllt und du gibst nur einen Access Token ein.

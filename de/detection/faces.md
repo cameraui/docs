@@ -85,4 +85,8 @@ Zum Ausprobieren eines Modells öffne die Seite des KI-Backends und dort den Rei
 
 Nachdem du jemanden neu angelegt hast, wähle **Bestehende Events erneut scannen**, um vergangene Aufnahmen erneut zu prüfen und mit dem neu bekannten Gesicht zu markieren.
 
+## Nächste Schritte
+
+**[Gesichtserkennung in Home Assistant](https://cameraui.com/de/guides/home-assistant-face-recognition)** — Ratgeber auf cameraui.com: Automationen nach Namen, die richtige Kamera und warum nicht fürs Türschloss.
+
 [^license]: Gesichtserkennung (der Abgleich mit deinen angelegten Personen) baut auf Aufnahmen auf und erfordert ein aktives camera.ui-Abo. Die reine Gesichts-Detection (dass ein Gesicht da ist) gehört zur kostenlosen Erkennung.

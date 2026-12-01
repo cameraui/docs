@@ -38,8 +38,12 @@ Integrations that talk to camera.ui on their own, the [Home Assistant integratio
 
 A token has full access to your account, so treat it like a password. The list shows when each was last used, and **Revoke** kills one immediately.
 
+## Connected apps
+
+AI tools you connected over [MCP](/admin/assistant-setup#mcp-use-the-instance-from-other-ai-tools) show under **Settings → Account → Connected apps**, with the address they return to and when they were last used. An app acts with your account until you disconnect it, and connecting it again needs your sign-in and **Allow** once more.
+
 ## Password
 
-**Change username** and **Change password** under **Account** both ask for your current password and sign you out everywhere at once. Your API tokens keep working.
+**Change username** and **Change password** under **Account** both ask for your current password and sign you out everywhere at once. Your API tokens and connected apps keep working.
 
 After several wrong passwords in a row, camera.ui pauses the sign-in for that user for a while. Wait, then sign in again.

@@ -14,15 +14,16 @@ Jeder Trigger füllt Variablen, die spätere Schritte als <span v-pre>`{{event.l
 |---|---|
 | `event.id` | ID des Ereignisses |
 | `event.cameraId` | ID der Kamera |
-| `event.state` | `active`, bei **Ereignisende** `ended` |
+| `event.cameraName` | Name der Kamera |
+| `event.state` | `active`, wenn das Ereignis vorbei ist `ended` |
 | `event.types` | Alles, was das Ereignis bisher enthielt, durch Kommas getrennt[^types] |
 | `event.type` | Erster Eintrag von `event.types`, meist der Auslöser des Ereignisses: `motion` oder `audio` |
-| `event.label` | Das erkannte Objekt (`person`, `vehicle`, `animal`), sonst das Audio-Ereignis, sonst `event.type` |
+| `event.label` | Das erkannte Objekt (`person`, `vehicle`, `animal`), sonst das Ergebnis des Klassifizierers, sonst das Audio-Ereignis, sonst `event.type` |
 | `event.confidence` | Bester Wert von `0` bis `1`, `0`, wenn nichts einen gemeldet hat (reine Bewegung) |
 | `event.faces` | Erkannte Namen, durch Kommas getrennt |
 | `event.plates` | Erkannte Kennzeichen, durch Kommas getrennt |
 
-Gesichter, Kennzeichen und das erkannte Objekt kommen mit den **Segmenten**, den Abschnitten, in denen ein Objekt verfolgt wird. **Ereignisstart**, **Ereignisaktualisierung** und **Ereignisende** tragen sie nicht: `event.faces` und `event.plates` bleiben leer, und `event.label` fällt auf das Audio-Ereignis oder `event.type` zurück. Um mitzuschicken, wer oder was zu sehen war, stell **Auslösen bei** auf **Segment Start**, **Segment Update** oder **Segment Ende**.
+**Sobald erkannt**, **Wenn das Ereignis vorbei ist** und **Wiederholt, solange es läuft** tragen alles, was das Ereignis bis dahin gezeigt hat: jedes erkannte Gesicht und Kennzeichen und das, wonach der Filter fragt. Die Segment-Phasen unter **Mehr Phasen** tragen nur ihr **Segment**, den Abschnitt, in dem Objekte verfolgt werden.
 
 Audio-Ereignisse sind `doorbell`, `glass_break`, `siren`, `speaking`, `gunshot`, `dog_bark`, `baby_cry`, `alarm`, `scream`, `cat`, `car_alarm` und `smoke_alarm`.
 
@@ -110,4 +111,4 @@ Ein Webhook wird mit `POST` und einem JSON-Objekt als Body aufgerufen.
 
 <span v-pre>`{{= … }}`</span> rechnet mit Zahlen: <span v-pre>`{{= event.confidence * 100 }}`</span> ergibt die Konfidenz in Prozent. Es kennt `+`, `-`, `*`, `/`, `%` und Klammern, rundet Ergebnisse mit Nachkommastellen auf zwei Stellen und zählt eine Variable, die keine Zahl ist, als `0`.
 
-[^types]: `motion` und `audio`, die Objekte `person`, `vehicle` und `animal`, `face` und `license_plate`, ein Klassifizierer-Ergebnis wie `bird` und die Ereignistypen, die eine Kamera selbst meldet: `contact`, `doorbell`, `switch`, `light`, `siren`, `security_system`, `line-crossing`, `occupancy`, `smoke`, `leak`, `gas`, `carbonMonoxide`, `heat`, `cold`, `vibration`, `tamper`, `problem`, `power`, `lock` und `garage`.
+[^types]: `motion` und `audio`, die Objekte `person`, `vehicle` und `animal`, `face` und `license_plate`, ein Klassifizierer-Ergebnis wie `bird` und die Ereignistypen, die eine Kamera oder ihre Sensoren melden: `contact`, `doorbell`, `switch`, `light`, `siren`, `security_system`, `line-crossing`, `occupancy`, `smoke`, `leak`, `gas`, `carbonMonoxide`, `heat`, `cold`, `vibration`, `tamper`, `problem`, `power`, `lock`, `garage`, `glassBreak`, `access`, `presence`, `cover`, `valve`, `fan`, `humidifier`, `airPurifier`, `thermostat`, `waterHeater`, `vacuum`, `lawnMower`, `mediaPlayer`, `scene`, `chime`, `button`, `battery` und `airQuality`.

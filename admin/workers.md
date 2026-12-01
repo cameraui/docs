@@ -43,7 +43,7 @@ worker:
 
 `name` is how the worker shows up on the master. Without it, the worker uses its host name.
 
-Below the code the master shows its fingerprint. The worker logs the same fingerprint when it pairs; a different one means it paired with another machine.
+Below the code the master shows the **Master address for a desktop app**, the address to enter when a [desktop app](/admin/worker-setup#desktop-app) joins as worker. Below that it shows its fingerprint. The worker logs the same fingerprint when it pairs; a different one means it paired with another machine.
 
 Only the first start needs the code, and it may stay in the configuration afterwards: a used code is never sent again. A worker that starts before the master is reachable keeps trying, at least once a minute. A worker without a code, or with one the master refused, keeps running and waits for a new one. It reads `camera.ui.yaml` every 30 seconds, a new code in an environment variable takes effect when the container restarts.
 

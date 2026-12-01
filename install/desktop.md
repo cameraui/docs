@@ -115,3 +115,7 @@ In Server mode, settings and recordings live in the app's per-user data director
 The recording settings can move recordings to another disk, an external drive for example. Avoid a network share, see [Storage & retention](/recording/storage#where-recordings-are-stored).
 
 See [Backup & restore](/admin/backup) to keep a copy.
+
+## Next steps
+
+**[NVR software for Mac](https://cameraui.com/guides/nvr-software-mac)** — guide on cameraui.com: a Mac mini as a recorder around the clock, also after a power failure.

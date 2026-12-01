@@ -22,7 +22,7 @@ A camera added through a plugin (such as ONVIF or Reolink) also has a category f
 
 ## Assign and enable sensors
 
-Within a category, pick a **sensor type**, then choose the **plugin** that should provide it. Detection types take one provider at a time; accessories can come from several plugins. Each enabled sensor appears in the **Sensors** list, where you can rename it.
+Within a category, pick a **sensor type**, then choose the **plugin** that should provide it. Detection types take one provider at a time; accessories can come from several plugins. A camera's own detector that is not the provider still shows what the camera reports and can start [automations](/automations/), but events come only from the provider. Each enabled sensor appears in the **Sensors** list, where you can rename it.
 
 A doorbell sensor assigned to a camera starts a camera event on every ring, without enabling it under Detection.
 
@@ -34,28 +34,33 @@ Enabled sensors show up in the camera's Overview and on the video. See [Controls
 
 ## The Sensors page
 
-The page has two lists. **Adopted sensors** holds everything camera.ui manages, plugin-provided and virtual. A camera's own sensors (motion, battery, PTZ) are listed only where their plugin is enabled for that category on that camera. The settings button next to the search field holds **Show only enabled camera sensors** (on by default) and **Hide camera sensors**; turn both off to see everything when cleaning up.
+The page has two lists. **Adopted sensors** holds everything camera.ui manages, plugin-provided and virtual. Sensors another plugin adds to a camera, the detectors of an AI backend say, are listed only where that plugin is enabled for their category on that camera. The filter in the search field picks the sensor types the list shows. The analysis stages of detection plugins, such as Face Recognition and CLIP, are hidden until you switch them on there. The settings button next to the search field holds **Show only enabled camera sensors** (on by default) and **Hide camera sensors**. To see everything when cleaning up, turn both off and pick **All types** in the filter.
 
-Each row shows the connection state, name, **ID**, type, providing plugin and assigned cameras. The ID is the sensor's address in its source system (for Home Assistant, the entity id) and tells same-named sensors apart; search matches it too. It is a label, not the identity: rename the entity in Home Assistant and the sensor keeps its cameras, automations and history, only the ID changes. Sensors you created yourself have none.
+Each row shows the connection state, name, **ID**, type, room, providing plugin and assigned cameras. The ID is the sensor's address in its source system (for Home Assistant, the entity id) and tells same-named sensors apart; search matches it too. It is a label, not the identity: rename the entity in Home Assistant and the sensor keeps its cameras, automations and history, only the ID changes. Sensors you created yourself have none.
 
-The dot before the name shows one of four states: connected, not connected (the plugin is stopped), unavailable (the plugin runs but cannot reach the sensor, or the source reports it as unavailable), and removed in the source (the entity was deleted there). Nothing is deleted on its own: a removed sensor stays until you delete it, so nothing that referenced it breaks silently. A lock next to the camera marks camera hardware, a crossed-out eye marks a sensor hidden from your smart home, and the icon glows while the sensor is active. The floating buttons create a virtual sensor and start select mode for deleting several at once.
+The dot before the name shows one of four states: connected, not connected (the plugin is stopped), unavailable (the plugin runs but cannot reach the sensor, the source reports it as unavailable, or, for a camera's own sensor, the camera is offline), and removed in the source (the entity was deleted there). Nothing is deleted on its own: a removed sensor stays until you delete it, so nothing that referenced it breaks silently. A lock next to the camera marks camera hardware, a crossed-out eye marks a sensor hidden from your smart home, and the icon glows while the sensor is active.
 
-**Discovered** lists what plugins found, with name, ID, type, room and plugin. Nothing is adopted on its own: a plugin like Home Assistant offers everything it understands and leaves the choice to you. An adopted sensor (one row, or many via the select button) moves into the list above, where it can be assigned to cameras. The eye button hides a sensor you don't want, selection mode hides several at once, **Show hidden sensors** brings them back. Hidden sensors belong to your account. **Rescan** asks the plugins again; the list also refreshes by itself while the page is open.
+A [device](/sensors/#devices) shows as one row with its sensor count, the arrow lists its sensors. An eye with a minus marks a device with some of its sensors hidden. Click the device row to rename the device, see manufacturer, model, firmware and serial number, set the room of all its sensors, or expose all of them at once; sensors you adopt many at once into an exposed device are exposed too. Click one of its sensors for that sensor's settings. Deleting a device deletes its sensors.
+
+The same sensor on several cameras, like the face or plate sensor of a detection plugin or the siren of a camera plugin, is one row with the number of cameras. Click it to list the cameras, then click a camera for that sensor's settings. The dot shows the worst state among them.
+
+**Discovered** lists what plugins found, with name, ID, type, room and plugin. Nothing is adopted on its own: a plugin like Home Assistant offers everything it understands and leaves the choice to you. Adopting one sensor asks for its name, room, cameras and whether it is exposed, adopting a device for its name, room and exposure. The room from the plugin is already picked, and a room camera.ui doesn't have yet is created when you add it. Sensors adopted many at once via the select button skip these settings and take their room from the plugin. Adopted sensors move into the list above. A device found by a plugin is one row: adopting it adopts all its sensors, the arrow lists them to adopt one at a time, and in select mode single sensors can be unticked. The eye button hides a sensor you don't want, selection mode hides several at once, **Show hidden sensors** brings them back. Hidden sensors belong to your account. **Rescan** asks the plugins again; the list also refreshes by itself while the page is open.
 
 <Shot src="/img/sensors/sensors-page.png" alt="Sensors page listing all sensors" />
 
 Click a row to edit the sensor:
 
-- **Name.** How the sensor appears everywhere.
+- **Name.** How the sensor appears everywhere. In a device this is its own name after the device name.
 - **ID.** The sensor's address in the system it comes from, read-only. Only shown when the sensor has one.
+- **Room.** Where the sensor is. A sensor from Home Assistant brings its area along, and placing it on the [floor plan](/cameras/floor-plan) sets the room too. A camera's own sensors are in their camera's room.
 - **Assigned cameras.** Pick any number of cameras. The sensor shows up on those cameras and can trigger their detection. Camera hardware is fixed to its camera and can't be re-assigned.
 - **Expose sensor.** Whether the sensor shows up in HomeKit, Home Assistant, and MQTT.
 
-Controllable sensors can also be operated right in this dialog.
+A virtual sensor also has its capabilities and its device here, see [Virtual sensors](/sensors/virtual). Controllable sensors can also be operated right in this dialog.
 
 Row actions:
 
-- **History.** The sensor's recorded state changes.
+- **History.** The sensor's recorded changes of the last 24 hours, the last 7 days or all of them, as a chart: a line for each reading, a colored band for each state. Point at the chart, or drag a finger along it, to read every value at that moment. The list button shows the changes one by one.
 - **Delete sensor.** Any adopted or virtual sensor, connected or not. Only a camera's own hardware sensors cannot be deleted while their camera is connected, they would come back with it.[^delete]
 
 ## Virtual sensors

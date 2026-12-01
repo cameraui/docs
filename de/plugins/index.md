@@ -54,6 +54,25 @@ Der Auswahl-Button funktioniert in beiden Ansichten: mehrere Plugins in einem Sc
 
 Beim Installieren lässt sich eine bestimmte Version wählen. Danach das Plugin aktivieren und zuweisen, wo es gebraucht wird.
 
+## Aus einer Datei installieren
+
+**Aus Datei installieren**, der Button neben den Einstellungen auf der Plugins-Seite, nimmt ein selbst gepacktes Plugin als `.tgz`, ohne dass du es veröffentlichst. Eine erneute Installation ersetzt es, auch unter derselben Version.
+
+- **Lokal.** Die Plugin-Liste markiert es als **Lokal**. camera.ui sucht dafür keine Updates. Installierst du eine Version aus dem Store, wird es wieder ein normales Plugin.
+- **Nur dieser Server.** Ein lokales Plugin lässt sich nicht auf einen [Worker](/de/admin/worker-assignments#plugins) verschieben.
+- **Backups.** Eine Wiederherstellung installiert es nicht neu. Sie führt es auf, installiere es dann noch einmal aus der Datei.
+
+### Ein Plugin entwickeln
+
+Die [camera.ui CLI](https://github.com/cameraui/cli#readme) baut dein Plugin und installiert es in einem Schritt auf deinem Server:
+
+```sh
+cui login 192.168.1.10
+cui deploy --watch
+```
+
+`cui login` fragt nach einem [API-Token](/de/admin/security#api-tokens) eines Admins und merkt sich den Server. `cui deploy --watch` installiert das Plugin bei jeder gespeicherten Änderung neu und zeigt sein Log im Terminal. Ein einfaches `cui deploy` installiert einmal.
+
 ## Private Registry oder Mirror
 
 Plugins kommen aus der npm-Registry, auf die deine `.npmrc` zeigt. Ein Firmen-Mirror oder eine private Registry funktioniert damit für den Store, für Installationen und für die Abhängigkeiten eines Plugins. Die Datei liegt im Home-Verzeichnis des Benutzers, der camera.ui ausführt:

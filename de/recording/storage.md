@@ -67,7 +67,7 @@ Setz einen eigenen Wert, wenn die Aufnahmen sich eine Disk mit anderen Daten tei
 
 ## Aufnahmen entfernter Kameras
 
-Wenn du eine Kamera löschst oder die Zuweisung des NVR aufhebst, bleiben ihre Aufnahmen auf der Disk. Sie zählen weiterhin zu **Max Storage** und werden wie bei einer aktiven Kamera gealtert und bereinigt.
+Beim Entfernen einer Kamera löscht **Aufnahmen und Ereignisse ebenfalls löschen** im Bestätigungsdialog ihre Aufnahmen und alle ihre Ereignisse, Favoriten eingeschlossen. Ohne diese Option, oder wenn du die Zuweisung des NVR aufhebst, bleiben ihre Aufnahmen auf der Disk. Sie zählen weiterhin zu **Max Storage** und werden wie bei einer aktiven Kamera gealtert und bereinigt. Die Tabelle **Kameraspeicher** weiter unten führt sie weiter, eine entfernte Kamera als **Gelöschte Kamera**, und **Aufnahmen löschen** in ihrer Zeile löscht sie.
 
 Um das Material zu behalten, lege eine leere Datei namens `.cameraui-keep` in den Ordner der Kamera in deinem Aufnahmeverzeichnis. camera.ui lässt den Ordner dann unangetastet: nicht mitgezählt, nicht gelöscht, auch nicht bei knappem Platz.[^keepmarker]
 
@@ -79,7 +79,7 @@ Um das Material zu behalten, lege eine leere Datei namens `.cameraui-keep` in de
 
 **Metrics → Speicher** zeigt die Belegung in der **Speicherübersicht** und pro Kamera in der Tabelle **Kameraspeicher**: Größe auf der Disk, gehaltene Tage Material, Aufnahme-Rate pro Tag, Modus und ihre eigenen Grenzen.
 
-Der Punkt vor jeder Kamera zeigt ihren Aufnahme-Zustand: grün, solange sie aufnimmt, blau, solange eine Kamera im Modus Event oder Ad-hoc auf das nächste Ereignis wartet, orange, wenn dein Tarif keinen [Kamera-Slot](/de/recording/#kamera-slots) mehr für sie hat, grau bei ausgeschalteter Aufnahme. Rot heißt, sie sollte aufnehmen und tut es nicht: Die Kamera oder alle ihre aufgenommenen Streams sind nicht erreichbar, oder die Aufnahme pausiert.
+Der Punkt vor jeder Kamera zeigt ihren Aufnahme-Zustand: grün, solange sie aufnimmt, blau, solange eine Kamera im Modus Event oder Ad-hoc auf das nächste Ereignis wartet, orange, wenn dein Tarif keinen [Kamera-Slot](/de/recording/#kamera-slots) mehr für sie hat, gelb, solange ihre Aufnahme pausiert ist, durch dich, den Privatsphäre-Modus oder weil die Kamera deaktiviert ist, grau bei ausgeschalteter Aufnahme. Rot heißt, sie sollte aufnehmen und tut es nicht: Die Kamera oder alle ihre aufgenommenen Streams sind nicht erreichbar, oder die Aufnahme pausiert.
 
 Ist die Aufnahme einer Kamera aus, löscht **Aufnahmen löschen** am Ende ihrer Zeile ihre Aufnahmen. Mit **Ereignisse auch löschen** gehen auch alle ihre Ereignisse, Favoriten eingeschlossen, sonst bleiben sie ohne Aufnahme. Was nach deiner Bestätigung aufgenommen wird, bleibt.
 

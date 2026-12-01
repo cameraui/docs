@@ -20,7 +20,7 @@ Then drag pieces from the palette onto the canvas. On a phone the plus button op
 - **Kind.** A room is **Inside**, **Outside, on the property**, or **Outside world**. The last one is the street, the pavement, a neighbour's land: someone arriving from there was not seen anywhere before, so camera.ui does not look for an earlier sighting. Draw the gate or the front path as the place where they get in.
 - **Connections.** Rooms that only share a wall are not connected. Put a **Door**, an **Open passage** or **Stairs** on the shared wall, slide it along the wall and drag its dots to set the width. Between two levels the connection is always stairs.
 - **Cameras.** Drag a camera into the room it watches, then set **Direction**, **Field of view** and **Range** on the right. The cone on the plan follows, and the room you drop it in becomes its room in the [camera settings](/cameras/settings). A camera without a room adds nothing to the spatial context.
-- **Sensors.** Same idea. A contact or a lock that reports on one specific door gets **Belongs to passage**, so its state is read as that door opening rather than as something happening in the room.
+- **Sensors.** Same idea. A contact or a lock that reports on one specific door gets **Belongs to passage**, so its state is read as that door opening rather than as something happening in the room. A camera's own sensors, its light or siren say, stay in their camera's room and move with it.
 - **North.** Drag the compass until it matches reality.
 - **Note.** Rooms, cameras, sensors and connections each take a free-text note for what the drawing cannot show. The AI reads it when it describes an event.
 
@@ -32,7 +32,7 @@ Changes are kept only when you select **Save**. The dots button holds undo, redo
 
 - A camera's cone lights up while the camera sees something, with icons for what was detected.
 - Point at a camera for its live picture and **Open camera**.
-- Point at a sensor for its state. Admins also get an accessory's control there: a light toggles, an alarm panel offers its modes.
+- Point at a sensor, or select it, for its [card](/sensors/controls#cards). Admins operate accessories there.
 - **Blind spots** hatches every part of a room that no camera covers.
 
 ## What the plan is used for

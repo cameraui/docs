@@ -14,10 +14,10 @@ Die Kameras-Seite listet Geräte, die **entdeckt** wurden und bereit zum Hinzuf�
 
 1. Öffne **Kameras**. Die Suche läuft automatisch. Erscheint eine Kamera nicht, wähle **Neu scannen**.
 2. Wähle eine Kamera unter **Entdeckt**. Gib bei Bedarf **Benutzername** und **Passwort** ein (einige Kameras nutzen eine PIN) und wähle **Verbinden**.
-3. **Kamera bestätigen** zeigt **Name**, **Raum** und die **Quellen**, die camera.ui aus der Kamera gelesen hat. Passe sie bei Bedarf an.
-4. Wähle **Kamera hinzufügen**. Die Kamera wandert zu **Verbundene Kameras**.
+3. **Kamera bestätigen** zeigt in drei Schritten, was camera.ui aus der Kamera gelesen hat: **Kamera** mit Name und Raum, [Betrieb](#betrieb) und **Quellen**. Passe sie bei Bedarf an, **Weiter** geht zum nächsten Schritt.
+4. Wähle im letzten Schritt **Kamera hinzufügen**. Die Kamera wandert zu **Verbundene Kameras** und ihre Einstellungen öffnen sich.
 
-Ein Plugin teilt camera.ui außerdem mit, ob eine Kamera mit Akku läuft und ob sie eine Klingel ist. Eine Akku-Kamera wird so angelegt, dass sie schlafen kann: Hot Modus aus, neue Bilder **Nur auf Anfrage**, Live-Ansicht in **Standby** und Aufnahme **Ad-hoc**. Eine Klingel wird als Klingel angelegt.
+Ein Plugin teilt camera.ui außerdem mit, ob eine Kamera mit Akku läuft, über eine Cloud streamt oder eine Klingel ist, und der Dialog startet damit.
 
 Das Augen-Symbol blendet ein Gerät aus, **Ausgeblendete Geräte anzeigen** holt es zurück.
 
@@ -28,12 +28,16 @@ Das Augen-Symbol blendet ein Gerät aus, **Ausgeblendete Geräte anzeigen** holt
 
 Für Kameras, die nicht entdeckt werden, oder um Streams selbst einzurichten, wähle **Kamera hinzufügen** auf der Kameras-Seite.
 
-1. Gib der Kamera einen **Namen** und weise sie optional einem **Raum** zu.
-2. Richte unter **Quellen** mindestens einen Stream ein:
-   - Gib einen **Quellenname** ein.
+1. Gib der Kamera einen **Namen**, ändere bei Bedarf den **Raum** und wähle **Weiter**.
+2. Prüfe [Betrieb](#betrieb) und wähle **Weiter**.
+3. Richte unter **Quellen** mindestens einen Stream ein:
    - Wähle eine **Quellenrolle**: **Hohe Auflösung**, **Mittlere Auflösung** oder **Niedrige Auflösung** fürs Streaming, oder **Snapshot** für Standbilder. Mindestens eine Streaming-Rolle ist erforderlich.
+   - Der **Quellenname** folgt der Rolle, zum Beispiel `main` für Hohe Auflösung und `sub` für Niedrige Auflösung. Du kannst ihn ändern.
    - Füge die vollständige Stream-**URL** samt Protokoll ein, zum Beispiel `rtsp://user:pass@192.168.1.50:554/stream`. camera.ui erkennt das Protokoll aus der URL und zeigt unter dem Feld **Erkanntes Protokoll** an. Über die **(i)**-Schaltfläche neben dem Feld bekommst du protokollspezifische Hilfe, mit **Kameraquelle testen** ein Vorschaubild.
-3. Wähle **Quelle hinzufügen**, um derselben Quelle eine weitere URL zu geben. Für eine zweite Quelle mit anderer Rolle, zum Beispiel ein niedrig aufgelöster Stream fürs schnelle Scrubben, nutze die Plus-Schaltfläche unter der Quellen-Karte.
+4. Das **+** neben der URL gibt derselben Quelle eine weitere URL. Für eine zweite Quelle, zum Beispiel ein niedrig aufgelöster Stream fürs schnelle Scrubben, wähle **Weitere Quelle** unter den Quellen. Sie startet mit der nächsten freien Rolle.
+5. Wähle **Kamera hinzufügen**. Ihre Einstellungen öffnen sich.
+
+Mit **Zurück** kommst du zum vorherigen Schritt.
 
 ::: tip
 Das **NVR**-Plugin wird, sofern installiert und aktiviert, für jede neue Kamera automatisch aktiviert, egal ob du sie manuell hinzugefügt oder aus **Entdeckt** übernommen hast. Die Aufnahme startet dann von selbst, solange dein Abo noch einen freien Kamera-Platz hat. Modus und Aufnahme kannst du pro Kamera ändern oder abschalten, siehe [Aufnahme](/de/recording/).
@@ -52,6 +56,8 @@ Eine Quelle genügt; ein niedriger aufgelöster Stream entlastet Raster und Wied
 
 ### Quellen-Optionen
 
+Der Dialog zeigt pro Quelle **Audiospur** und bei mehreren Quellen **Für Snapshot verwenden**. **Streams bereithalten** unter [Betrieb](#betrieb) schaltet Hot Modus und Vorladen für alle Quellen. Die übrigen Optionen findest du in den Einstellungen der Kamera unter **Quellen**.
+
 - **Für Snapshot verwenden.** Die Snapshots der Kamera kommen von dieser Quelle: die Karten, Home Assistant, HomeKit, Automationen und die API. Eine Quelle mit der Rolle **Snapshot** geht immer vor. Ohne beides kommen sie vom Stream mit der niedrigsten Auflösung, schalte es also für den Hauptstream ein, wenn du schärfere willst.
 - **Hot Modus.** Hält die Verbindung zur Kamera dauerhaft aktiv, sodass es beim Öffnen eines Streams keine Reconnect-Verzögerung gibt.
 - **Vorladen.** Lädt den Stream vor, sodass die Kamera-Ansicht mit minimaler Verzögerung öffnet.
@@ -61,6 +67,19 @@ Eine Quelle genügt; ein niedriger aufgelöster Stream entlastet Raster und Wied
 - **Verbindungs-Timeout.** Sekunden, die die Kamera für jeden Verbindungsschritt bekommt. Für langsam aufwachende Kameras erhöhen, etwa ein Batteriemodell. Leer bedeutet 5.
 
 Mit aktivem Hot Modus und Vorladen öffnet ein Stream nahezu sofort, egal ob die Kamera H.264 oder H.265 nutzt.
+
+## Betrieb
+
+**Stromversorgung** (**Netz** oder **Akku**) und **Verbindung** (**Lokal** oder **Cloud**) legen fest, wie die Kamera läuft. Eine Stream-URL eines Cloud-Dienstes stellt **Verbindung** auf **Cloud**.
+
+| | Netz, lokal | Akku | Cloud |
+|---|---|---|---|
+| Aktivitätsmodus | Immer An | Standby | Standby |
+| Neues Bild | Regelmäßig | Nur auf Anfrage | Beim Ansehen |
+| Aufnahmemodus | Continuous | Ad-hoc | Ad-hoc |
+| Streams bereithalten | an | aus | aus |
+
+Eine Akku-Kamera, die über eine Cloud streamt, bekommt die Akku-Werte. Jeder Wert lässt sich im Dialog und später in den Einstellungen der Kamera ändern. **Streams bereithalten** schaltet Hot Modus und Vorladen für alle Quellen.
 
 ## Verbindungs-Protokolle
 

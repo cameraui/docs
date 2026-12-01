@@ -15,10 +15,11 @@ Ein Kamera-Shortcut bringt eine Nachbar-Kamera in Reichweite:
 
 ## Sensor-Shortcuts
 
-Ein Sensor-Shortcut bringt ein Zubehör aufs Video:
+Ein Sensor-Shortcut bringt einen Sensor oder ein Zubehör aufs Video:
 
-- **Hover** liest den aktuellen Status, etwa offen/geschlossen eines Kontaktsensors, eine Temperatur oder den Status eines Schlosses.
-- **Klick** steuert es, bei steuerbarem Zubehör: ein Licht oder einen Schalter umschalten, ver-/entriegeln, eine Garage öffnen, eine Sirene auslösen, eine Türklingel läuten oder einen Scharf-Zustand einer Alarmanlage wählen. Read-only-Sensoren zeigen nur ihren Status.
+- **Hover** zeigt seine [Karte](/de/sensors/controls#karten), mit dem Status und den Bedienelementen der Karte.
+- **Klick** öffnet seine große Ansicht, dort bedienst du ihn. Ein Klick allein schaltet den Sensor nie. Am Handy öffnet die große Ansicht am unteren Bildschirmrand.
+- **Long-Press** öffnet ebenfalls die große Ansicht. Dort steht **Vom Bild entfernen**.
 
 Das Steuern von Zubehör erfordert Admin-Rechte. Siehe [Sensoren & Zubehör](/de/sensors/) für die Funktion der einzelnen Typen.
 
@@ -27,6 +28,6 @@ Das Steuern von Zubehör erfordert Admin-Rechte. Siehe [Sensoren & Zubehör](/de
 1. Klicke an der Kamera auf die Schaltfläche **Shortcuts** in der Werkzeugleiste (im Vollbild im Menü der Steuerleiste), um deine Shortcuts anzuzeigen, und dann auf den Stift (**Shortcuts bearbeiten**), der auf dem Video erscheint. Die Schaltfläche allein zeigt oder versteckt nur die Shortcuts, die du bereits hast.
 2. Klicke irgendwo auf das Video, um einen Shortcut zu setzen, und wähle dann eine **Kamera** oder einen **Sensor** als Ziel.
 3. Ziehe einen Shortcut, um ihn neu zu positionieren.
-4. Per Long-Press entfernst du einen Shortcut.
+4. Per Long-Press entfernst du einen Kamera-Shortcut. Ein Sensor-Shortcut geht mit **Vom Bild entfernen** in seiner großen Ansicht, oder per Long-Press, wenn sein Sensor nicht mehr existiert.
 
 <Shot src="/img/cameras/shortcuts-overlay.png" alt="Shortcuts-Overlay auf einer Kamera" />

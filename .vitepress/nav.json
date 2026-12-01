@@ -159,6 +159,13 @@
         },
         {
           "text": {
+            "en": "Customizing Home",
+            "de": "Startseite anpassen"
+          },
+          "link": "/cameras/home-customize"
+        },
+        {
+          "text": {
             "en": "Adding a camera",
             "de": "Kamera hinzufügen"
           },
@@ -205,6 +212,13 @@
             "de": "Kamera-Einstellungen"
           },
           "link": "/cameras/settings"
+        },
+        {
+          "text": {
+            "en": "Privacy mode",
+            "de": "Privatsphäre-Modus"
+          },
+          "link": "/cameras/privacy-mode"
         },
         {
           "text": {

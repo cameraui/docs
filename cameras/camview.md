@@ -70,4 +70,4 @@ Switch the grid's timeline to **Find** or press <kbd>F</kbd>. Every tile can be 
 
 ## Performance
 
-Camview streams each camera at its **low resolution** so a full grid stays smooth. A single view holds up to **26** cameras. Give your cameras a low-resolution [source](/cameras/add-camera#sources-and-roles).
+Camview starts every camera at its **low resolution** so a full grid stays smooth. The resolution in the bar applies to live view and to recordings, scrubbing through recordings stays at low. A single view holds up to **26** cameras. Give your cameras a low-resolution [source](/cameras/add-camera#sources-and-roles).
