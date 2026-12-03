@@ -14,6 +14,8 @@ Ein Ablauf läuft von links nach rechts: Ein **Trigger** startet ihn, optionale 
 
 Ein neuer Ablauf (**+** auf der Seite **Automatisierungen**) startet leer und deaktiviert.
 
+**Duplizieren** in den Einstellungen eines Nodes kopiert ihn. Am Computer kopiert Strg+C (⌘C am Mac) die ausgewählten Nodes samt Verbindungen, Strg+X schneidet sie aus, und Strg+V fügt sie am Mauszeiger ein, auch in eine andere Automation. Mit gedrückter Umschalttaste ziehst du einen Rahmen um mehrere.
+
 ## Trigger
 
 Ein Ablauf kann mehrere Trigger haben.
@@ -66,10 +68,11 @@ Ein Tippfehler fällt beim Speichern auf, **Unbekannte Variable** nennt dann die
 
 ## Optionen und Ausführen
 
-Die Toolbar enthält den Namen, **Aktiviert** und zwei Verhalten:
+Die Toolbar enthält den Namen, **Aktiviert** und drei Verhalten:
 
 - **Wiederholte Ereignisse ignorieren**, sodass ein Schwung Trigger den Ablauf einmal ausführt.
 - **Auf Abschluss warten**, sodass ein Trigger, der während eines laufenden Durchgangs kommt, verworfen wird.
+- **Bei neuem Trigger neu starten**, sodass so ein Trigger den Durchgang abbricht und ihn von vorn startet. Ein Ablauf, der ein Licht einschaltet und nach einer **Verzögerung** wieder aus, hält es so an, solange Trigger nachkommen.
 
 camera.ui deaktiviert eine Automation automatisch, wenn sie auf eine entfernte Kamera oder einen entfernten Sensor zeigt, mit einem Hinweis zum Korrigieren. In der Liste siehst du, wann jede Automation zuletzt lief, und kannst mehrere auf einmal aktivieren, deaktivieren oder löschen.
 

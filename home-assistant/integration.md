@@ -97,7 +97,7 @@ Adding, renaming, re-assigning, exposing or deleting a sensor in camera.ui updat
 
 Every camera gets a **motion** binary sensor that turns on while a detection is active.
 
-Cameras with object detection also get one binary sensor each for **person**, **vehicle** and **animal**. Each turns on when that object is detected and stays on until the whole detection ends, even if the object has left the picture by then. A detection runs as long as motion or a tracked object keeps it going, so this can take a few minutes.[^objectclass]
+Cameras with object detection also get one binary sensor each for **person**, **vehicle** and **animal**. Each is on while camera.ui tracks that object in the picture and turns off once it has left. With [Ignore stationary objects](/detection/events-and-detections#stationary-objects) on, an object that holds still for a while counts as gone too. With a camera that detects objects itself, the sensor stays on while the camera reports them. With camera.ui before 2.6.1 the sensors stay on until the whole detection ends.[^objectclass]
 
 If the connection to camera.ui drops, the entities become unavailable. Once it is back, a detection that is still running carries on without a second `start`. One that ended in the meantime ends then: motion and object sensors turn off, recognition sensors clear and `cameraui_event` fires `end`.
 

@@ -14,6 +14,8 @@ A flow runs from left to right: a **trigger** starts it, optional **conditions**
 
 A new flow (**+** on the **Automations** page) starts empty and disabled.
 
+**Duplicate** in a node's settings copies it. On a computer, Ctrl+C (⌘C on a Mac) copies the selected nodes with their connections, Ctrl+X cuts them, and Ctrl+V pastes them at the pointer, into another automation too. Hold Shift and drag to select several.
+
 ## Triggers
 
 A flow can have more than one trigger.
@@ -66,10 +68,11 @@ A misspelled name is caught on save, with **Unknown variable** naming the one it
 
 ## Options and running
 
-The toolbar holds the name, **Enabled**, and two behaviors:
+The toolbar holds the name, **Enabled**, and three behaviors:
 
 - **Ignore repeated events**, so a burst of triggers runs the flow once.
 - **Wait for completion**, so a trigger that arrives while a run is still going is dropped.
+- **Restart on new trigger**, so such a trigger stops the run and starts it from the top. A flow that turns a light on and off after a **Delay** keeps it on while triggers keep coming.
 
 camera.ui disables an automation automatically if it points at a camera or sensor you've removed, with a notice to fix it. The list shows each automation's last run and lets you enable, disable or delete several at once.
 

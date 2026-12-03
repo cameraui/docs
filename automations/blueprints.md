@@ -8,7 +8,7 @@ A **blueprint** is an automation saved as a file, so you can back it up, move it
 
 ## Exporting
 
-Open an automation and choose **Export blueprint**. camera.ui downloads a `.blueprint.json` file containing the flow's nodes and connections, but not its secrets, such as webhook keys.
+Open an automation and choose **Export blueprint**. camera.ui downloads a `.blueprint.json` file containing the flow's nodes, connections and [behaviors](/automations/#options-and-running), but not its secrets, such as webhook keys.
 
 ## Importing
 

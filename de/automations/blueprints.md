@@ -8,7 +8,7 @@ Ein **Blueprint** ist eine Automation als Datei gespeichert, sodass du sie siche
 
 ## Exportieren
 
-Öffne eine Automation und wähle **Blueprint exportieren**. camera.ui lädt eine `.blueprint.json`-Datei herunter, die die Nodes und Verbindungen des Ablaufs enthält, aber nicht seine Geheimnisse wie Webhook-Schlüssel.
+Öffne eine Automation und wähle **Blueprint exportieren**. camera.ui lädt eine `.blueprint.json`-Datei herunter, die die Nodes, Verbindungen und [Verhalten](/de/automations/#optionen-und-ausführen) des Ablaufs enthält, aber nicht seine Geheimnisse wie Webhook-Schlüssel.
 
 ## Importieren
 
