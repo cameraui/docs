@@ -46,7 +46,7 @@ view: Garden
 
 - **view.** The name of the view to show. Without it the card asks you to pick one.
 - **rearrange.** Set to `false` to hide the rearrange button, so the layout cannot be changed from the dashboard.
-- **activity_mode.** `per-camera` (default) runs each camera in its own [activity mode](/cameras/live-view#activity-mode-always-on-and-standby). `always-on`, `activity` or `standby` sets one mode for the whole view.
+- **activity_mode.** `per-camera` (default) takes the mode the view has in Camview, or each camera's own [activity mode](/cameras/live-view#activity-mode-always-on-and-standby) where the view has none. `always-on`, `activity` or `standby` sets one mode for the whole view. A tile with its own mode or on snapshots in the view keeps that.
 
 ## camera.ui Events
 

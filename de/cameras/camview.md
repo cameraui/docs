@@ -10,9 +10,22 @@ Camview zeigt mehrere Kameras gleichzeitig in einem Raster.
 
 ## Ein Layout erstellen
 
-1. Öffne **Camview** und wähle **Neue Ansicht**.
-2. Gib der Ansicht einen Namen und wähle eine Rastergröße, von einer einzelnen Kamera bis zu 26.
+1. Öffne **Camview** und wähle das Plus (**Neue Ansicht**).
+2. Gib der Ansicht einen Namen und wähle eine Rastergröße, von einer einzelnen Kamera bis zu 64 in einem 8x8-Raster.
 3. Wähle **Weiter** und fülle die Felder: Zieh Kameras aus der Liste rechts hinein, oder tippe auf einem schmalen Bildschirm auf das Plus in einem Feld.
+
+Beim Anlegen oder Bearbeiten einer Ansicht füllt **Alle Kameras hinzufügen** unter der Liste die leeren Felder mit allen Kameras, die noch nicht in der Ansicht sind. Gibt es nichts mehr hinzuzufügen, heißt derselbe Knopf **Alle Kameras entfernen** und leert die Ansicht. Auf einem schmalen Bildschirm schwebt er unten rechts. Um eine platzierte Kamera zu verschieben, zieh sie auf ein anderes Feld, auf dem Handy nachdem du sie kurz gehalten hast: Auf ein leeres Feld zieht sie um, auf eine andere Kamera tauschen die beiden den Platz. Das Minus oben links nimmt die Kamera aus der Ansicht.
+
+## Jede Kachel einstellen
+
+Beim Bearbeiten einer Ansicht stellt der Optionen-Knopf oben rechts an einer Kamera zwei Dinge für ihre Kachel ein:
+
+- **Aktivitätsmodus.** Wie die Ansicht, oder ein eigener [Aktivitätsmodus](/de/cameras/live-view#aktivitätsmodus-immer-an-und-standby), der Vorrang vor dem in der Leiste hat.
+- **Bild.** **Live**, oder ein Snapshot alle 2 Sekunden bis einmal pro Minute. Eine Snapshot-Kachel zeigt ein Standbild, das sich in diesem Takt erneuert, ihre Zeit steht neben dem Optionen-Knopf. Ein Klick zeigt die Kamera live, mit dem Modus **Aktivität** auch, wenn etwas passiert.
+
+Snapshot-Kacheln nutzen die [Snapshots](/de/cameras/home#snapshots-und-wie-sie-sich-aktualisieren) der Kamera und fragen erst nach einem neuen, wenn der letzte älter als ihre Zeit ist. Eine Kamera auf **Nur auf Anfrage** behält ihr Bild.
+
+Um viele Kacheln auf einmal einzustellen, wähle unten rechts **Kameras auswählen**, tippe die Kameras an und wähle für alle einen Aktivitätsmodus oder ein Bild, oder nimm sie aus der Ansicht.
 
 ## Das Raster anordnen
 
@@ -41,7 +54,7 @@ Eine Leiste unten im Raster steuert alle Kameras der Ansicht gemeinsam. Mit dem 
 - Den Streaming-Modus für alle wählen (Auto, WebRTC, MSE).
 - Alle stumm- oder lautschalten.
 - Die Erkennungs-Marker ein- oder ausschalten.
-- Einen Aktivitätsmodus für alle wählen (Immer An, Standby, Aktivität) oder mit **Pro Kamera** jeder Kamera ihren eigenen [Aktivitätsmodus](/de/cameras/live-view#aktivitätsmodus-immer-an-und-standby) lassen. Pro Kamera ist die Vorgabe.
+- Einen Aktivitätsmodus für alle wählen (Immer An, Standby, Aktivität) oder mit **Pro Kamera** jeder Kamera ihren eigenen [Aktivitätsmodus](/de/cameras/live-view#aktivitätsmodus-immer-an-und-standby) lassen. Pro Kamera ist die Vorgabe. Jede Ansicht merkt sich ihren Modus, eine Kachel mit eigenem Modus behält ihn.
 - Das ganze Raster im Vollbild zeigen.
 
 Bei einer vergrößerten Kachel gelten Auflösung, Streaming-Modus, Ton und Mikrofon nur für diese Kamera.
@@ -70,4 +83,4 @@ Stell die Zeitleiste des Rasters auf **Suche** oder drück <kbd>F</kbd>. Dann l�
 
 ## Leistung
 
-Camview startet jede Kamera in **niedriger Auflösung**, damit ein volles Raster flüssig bleibt. Die Auflösung in der Leiste gilt für das Live-Bild und für Aufnahmen, beim Scrubben durch Aufnahmen bleibt es bei niedriger Auflösung. Eine einzelne Ansicht fasst bis zu **26** Kameras. Gib deinen Kameras dafür eine niedrig aufgelöste [Quelle](/de/cameras/add-camera#quellen-und-rollen).
+Camview startet jede Kamera in **niedriger Auflösung**, damit ein volles Raster flüssig bleibt. Die Auflösung in der Leiste gilt für das Live-Bild und für Aufnahmen, beim Scrubben durch Aufnahmen bleibt es bei niedriger Auflösung. Eine einzelne Ansicht fasst bis zu **64** Kameras. Gib deinen Kameras dafür eine niedrig aufgelöste [Quelle](/de/cameras/add-camera#quellen-und-rollen). Bei vielen Kameras in einer Ansicht stell den Aktivitätsmodus in der Leiste auf **Aktivität** oder **Standby**: Die meisten Kacheln zeigen dann ein Standbild, bis etwas passiert oder du sie anklickst. Kacheln auf [Snapshots](#jede-kachel-einstellen) halten dieses Bild ohne Stream aktuell.

@@ -46,7 +46,7 @@ view: Garten
 
 - **view.** Der Name der Ansicht. Ohne ihn bittet die Karte dich, eine auszuwählen.
 - **rearrange.** Auf `false` setzen, um den Anordnen-Button auszublenden, damit sich das Layout vom Dashboard aus nicht ändern lässt.
-- **activity_mode.** `per-camera` (Standard) startet jede Kamera in ihrem eigenen [Aktivitätsmodus](/de/cameras/live-view#aktivitätsmodus-immer-an-und-standby). `always-on`, `activity` oder `standby` setzt einen Modus für die ganze Ansicht.
+- **activity_mode.** `per-camera` (Standard) übernimmt den Modus, den die Ansicht in Camview hat, oder ohne den den eigenen [Aktivitätsmodus](/de/cameras/live-view#aktivitätsmodus-immer-an-und-standby) jeder Kamera. `always-on`, `activity` oder `standby` setzt einen Modus für die ganze Ansicht. Eine Kachel mit eigenem Modus oder auf Snapshots in der Ansicht behält das.
 
 ## camera.ui Events
 

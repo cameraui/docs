@@ -10,9 +10,22 @@ Camview shows several cameras at once in a grid.
 
 ## Create a layout
 
-1. Open **Camview** and select **New View**.
-2. Give the view a name and pick a grid size, from a single camera up to 26.
+1. Open **Camview** and select the plus (**New View**).
+2. Give the view a name and pick a grid size, from a single camera up to 64 in an 8x8 grid.
 3. Select **Next** and fill the slots: drag cameras in from the list on the right, or on a narrow screen tap the plus in a slot.
+
+While you create or edit a view, **Add all cameras** below the list fills the empty slots with every camera that isn't in the view yet. When there is nothing left to add, the same button reads **Remove all cameras** and empties the view. On a narrow screen it floats at the bottom right. To move a placed camera, drag it onto another slot, on a phone after holding it for a moment: on an empty slot it moves there, on another camera the two swap places. The minus in a camera's top-left corner takes it out of the view.
+
+## Set up each tile
+
+While you edit a view, the options button in a camera's top-right corner sets two things for its tile:
+
+- **Activity mode.** Like the view, or its own [activity mode](/cameras/live-view#activity-mode-always-on-and-standby) that wins over the one in the bar.
+- **Picture.** **Live**, or a snapshot every 2 seconds up to once a minute. A snapshot tile shows a still picture that refreshes at that pace, and its time shows next to the options button. A click shows the camera live, with the **Activity** mode also when something happens.
+
+Snapshot tiles use the camera's own [snapshots](/cameras/home#snapshots-and-how-they-refresh) and only ask for a new one when the last is older than their time. A camera set to **Only on request** keeps its picture.
+
+To set many tiles at once, select **Select cameras** at the bottom right, tap the cameras and pick an activity mode or a picture for all of them, or remove them from the view.
 
 ## Arrange the grid
 
@@ -41,7 +54,7 @@ A bar at the bottom of the grid controls every camera in the view together. The 
 - Pick the streaming mode for all (Auto, WebRTC, MSE).
 - Mute or unmute all.
 - Turn the detection markers on or off.
-- Pick one activity mode for all (Always On, Standby, Activity), or **Per Camera** to let each camera keep its own [activity mode](/cameras/live-view#activity-mode-always-on-and-standby). Per Camera is the default.
+- Pick one activity mode for all (Always On, Standby, Activity), or **Per Camera** to let each camera keep its own [activity mode](/cameras/live-view#activity-mode-always-on-and-standby). Per Camera is the default. Each view remembers its mode, a tile with its own mode keeps it.
 - Fullscreen the whole grid.
 
 With a tile expanded, resolution, streaming mode, sound and the microphone act on that camera only.
@@ -70,4 +83,4 @@ Switch the grid's timeline to **Find** or press <kbd>F</kbd>. Every tile can be 
 
 ## Performance
 
-Camview starts every camera at its **low resolution** so a full grid stays smooth. The resolution in the bar applies to live view and to recordings, scrubbing through recordings stays at low. A single view holds up to **26** cameras. Give your cameras a low-resolution [source](/cameras/add-camera#sources-and-roles).
+Camview starts every camera at its **low resolution** so a full grid stays smooth. The resolution in the bar applies to live view and to recordings, scrubbing through recordings stays at low. A single view holds up to **64** cameras. Give your cameras a low-resolution [source](/cameras/add-camera#sources-and-roles). With many cameras in one view, set the activity mode in the bar to **Activity** or **Standby**: most tiles then show a still picture until something happens or you click them. Tiles on [snapshots](#set-up-each-tile) keep that picture current without a stream.
