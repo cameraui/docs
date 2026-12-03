@@ -36,7 +36,7 @@ You can add several servers and switch between them under **Settings → Switch 
 ## Around the app
 
 - **Home.** The latest activity up top, plus camera and storage status and today's event count. Selecting a notification opens its recording. Recent activity follows the [Recent Events filter](/cameras/home) of your account.
-- **Camview.** A live wall of your cameras. Grid or mixed layout, rearrangeable tiles, fullscreen per camera. **Fill wall** drops the borders and fills the screen, **Whole picture** letterboxes each camera in its tile instead of cropping it. Both are remembered per view.
+- **Camview.** A live wall of your cameras. Grid or mixed layout, rearrangeable tiles, fullscreen per camera. A tile glows and shows icons while its camera sees something, like the [web Camview](/cameras/camview#what-a-camera-is-seeing). **Fill wall** drops the borders and fills the screen, **Whole picture** letterboxes each camera in its tile instead of cropping it. Both are remembered per view.
 - **Events.** Your events grouped by day, with filters for persons, faces, vehicles, animals, doorbell, sensors, sounds, and motion. Selecting one plays it back from that moment. **Filter** narrows the list to cameras or rooms and to favorites, under All to events or episodes, under Sounds to single sounds, and under Vehicles to type and color. Each Apple TV keeps its own choice.
 - **Episodes.** [Episodes](/detection/episodes) show up as mosaic cards among your events and on the Home screen. Opening one plays the whole story and switches cameras by itself. Left and right jump between cameras.
 - **Talk back.** In the fullscreen player, the microphone button speaks through the camera, if the camera supports two-way audio.

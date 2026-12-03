@@ -37,11 +37,11 @@ Die Wahl wird mit der Ansicht gespeichert, folgt also deinem Konto auf jedes Ger
 
 Eine Leiste unten im Raster steuert alle Kameras der Ansicht gemeinsam. Mit dem Mikrofon in ihrer Mitte sprichst du gleichzeitig mit allen Kameras, die Gegensprechen können, ein zweiter Klick beendet es. Daneben kannst du:
 
-- Die Auflösung für alle ändern.
-- Den Streaming-Modus für alle umschalten.
+- Die Auflösung für alle wählen.
+- Den Streaming-Modus für alle wählen (Auto, WebRTC, MSE).
 - Alle stumm- oder lautschalten.
 - Die Erkennungs-Marker ein- oder ausschalten.
-- Einen Aktivitätsmodus für alle setzen (Immer An, Standby, Aktivität) oder mit **Pro Kamera** jeder Kamera ihren eigenen [Aktivitätsmodus](/de/cameras/live-view#aktivitätsmodus-immer-an-und-standby) lassen. Pro Kamera ist die Vorgabe.
+- Einen Aktivitätsmodus für alle wählen (Immer An, Standby, Aktivität) oder mit **Pro Kamera** jeder Kamera ihren eigenen [Aktivitätsmodus](/de/cameras/live-view#aktivitätsmodus-immer-an-und-standby) lassen. Pro Kamera ist die Vorgabe.
 - Das ganze Raster im Vollbild zeigen.
 
 Bei einer vergrößerten Kachel gelten Auflösung, Streaming-Modus, Ton und Mikrofon nur für diese Kamera.
@@ -50,7 +50,7 @@ Der Pfeil am rechten Ende klappt die Leiste zu einem Button in der Ecke zusammen
 
 ## Was eine Kamera gerade sieht
 
-Erkennt eine Kamera etwas, leuchtet ihre Kachel, und kleine Symbole benennen das Erkannte: Bewegung, Person, Fahrzeug, Gesicht, Kennzeichen und so weiter. **Erkennungen** in der Leiste unten schaltet beides für die ganze Ansicht ab. Die Wahl bleibt an deinem Konto gespeichert.
+Sieht eine Kamera etwas, leuchtet ihre Kachel, und kleine Symbole benennen, was im Bild ist: Bewegung, Person, Fahrzeug, Gesicht, Kennzeichen und so weiter. Das Symbol eines Objekts bleibt, solange camera.ui es noch verfolgt, Bewegung, solange der Bewegungssensor sie meldet. **Erkennungen** in der Leiste unten schaltet beides für die ganze Ansicht ab. Die Wahl bleibt an deinem Konto gespeichert.
 
 ## Eine Kamera in den Fokus holen
 

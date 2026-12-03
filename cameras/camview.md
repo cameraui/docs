@@ -37,11 +37,11 @@ The choice is saved with the view, so it follows your account to every device, a
 
 A bar at the bottom of the grid controls every camera in the view together. The microphone in its middle talks to all cameras with two-way audio at once, click it again to stop. Next to it you can:
 
-- Change the resolution for all.
-- Switch the streaming mode for all.
+- Pick the resolution for all.
+- Pick the streaming mode for all (Auto, WebRTC, MSE).
 - Mute or unmute all.
 - Turn the detection markers on or off.
-- Set one activity mode for all (Always On, Standby, Activity), or **Per Camera** to let each camera keep its own [activity mode](/cameras/live-view#activity-mode-always-on-and-standby). Per Camera is the default.
+- Pick one activity mode for all (Always On, Standby, Activity), or **Per Camera** to let each camera keep its own [activity mode](/cameras/live-view#activity-mode-always-on-and-standby). Per Camera is the default.
 - Fullscreen the whole grid.
 
 With a tile expanded, resolution, streaming mode, sound and the microphone act on that camera only.
@@ -50,7 +50,7 @@ The arrow at the right end of the bar folds it into a button in the corner. Clic
 
 ## What a camera is seeing
 
-While a camera detects something its tile glows, and small icons name what was found: motion, person, vehicle, face, plate and the rest. **Detections** in the bar at the bottom switches both off for the whole view. The choice is saved with your account.
+While a camera sees something its tile glows, and small icons name what is in the picture: motion, person, vehicle, face, plate and the rest. An object's icon stays while camera.ui still tracks it, motion while the motion sensor reports it. **Detections** in the bar at the bottom switches both off for the whole view. The choice is saved with your account.
 
 ## Focus one camera
 
