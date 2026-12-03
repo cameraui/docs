@@ -50,7 +50,7 @@ Ein transkodiertes kleines Bild bekommt das Seitenverhältnis, das in den [Kamer
 
 ## Was wo landet
 
-Ob ein Sensor überhaupt rüberkommt, entscheidet der Schalter **Sensor freigeben** auf der [Sensoren-Seite](/de/sensors/setup#die-sensoren-seite). Kamera-Hardware hat keinen Schalter, sie folgt immer ihrer Kamera. Wo ein Sensor landet, hängt an seiner [Kamera-Zuweisung](/de/sensors/setup).
+Ob ein Sensor überhaupt rüberkommt, entscheidet der Schalter **Sensor freigeben** auf der [Sensoren-Seite](/de/sensors/setup#die-sensoren-seite). Wo ein Sensor landet, hängt an seiner [Kamera-Zuweisung](/de/sensors/setup).
 
 ### Kameras
 
@@ -60,6 +60,8 @@ Eine Kamera ist immer ihr eigenes Zubehör, mit einem Bewegungssensor darauf. Di
 - **Klingel** ergänzt die Klingeltaste an der Kamera.
 - **Batterie** ergänzt Ladestand und Warnung bei niedrigem Akku.
 - **Spotlight und Sirene** werden zu Bedienelementen an der Kamera, wenn es die eigene Hardware der Kamera ist. Ein eigenständiges Licht oder eine eigenständige Sirene bleibt auf der Bridge, auch wenn du sie einer Kamera zuweist.
+
+Klingel, Batterie, Spotlight und Sirene gehören nur dazu, solange die Kamera sie nutzt, eingestellt in ihrem [Plugins-Tab](/de/sensors/setup#sensoren-für-die-kamera-wählen).
 
 ### Die Bridge
 

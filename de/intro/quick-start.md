@@ -41,7 +41,7 @@ Siehe [Aufnahmen aktivieren](/de/recording/#aufnahmen-aktivieren).
 
 ## 6. Erkennung einschalten
 
-Öffne in den Einstellungen der Kamera den Tab **Plugins** und dort die Kategorie **Erkennung**. Stelle **Bewegung** auf Rust Motion und **Objekt** auf dein KI-Backend. Die Erkennung startet sofort, Empfindlichkeit und Konfidenz findest du unter **Erkennung** in denselben Einstellungen. Siehe [Sensoren einrichten](/de/sensors/setup).
+Öffne in den Einstellungen der Kamera den Tab **Plugins** und schalte unter **Mehr** Rust Motion und dein KI-Backend ein. Wähl dann unter **Erkennung** **Bewegung** und Rust Motion und wähl dessen Sensor zweimal, bis er einen Haken hat. Genauso für **Objekt** mit deinem KI-Backend. Die Erkennung startet sofort, Empfindlichkeit und Konfidenz findest du unter **Erkennung** in denselben Einstellungen. Siehe [Sensoren einrichten](/de/sensors/setup).
 
 ## 7. Aufnahme prüfen
 

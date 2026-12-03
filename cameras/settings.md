@@ -10,7 +10,7 @@ Admins open a camera's settings drawer with the **Settings** (cog) button on the
 
 ## Overview
 
-The camera's status and device info, plus a [card](/sensors/controls#cards) for each of its sensors and accessories, detection first. Read-only sensors (contact, temperature, motion, and so on) show their current state, and you can operate the controllable ones right here, such as turning a light on, locking a door, or arming a security system.
+The camera's status and device info, plus a [card](/sensors/controls#cards) for each of its sensors and accessories, detection first. Under detection, a **Source** tag marks the sensor that starts the camera's events. Read-only sensors (contact, temperature, motion, and so on) show their current state, and you can operate the controllable ones right here, such as turning a light on, locking a door, or arming a security system.
 
 ## Sources
 
@@ -34,4 +34,4 @@ The main configuration form, grouped into sections:
 
 ## Plugins
 
-Enable plugins for this camera and choose which provides each of its [sensors and accessories](/sensors/). This is also where you turn individual sensors on or off and adjust the settings a plugin offers per camera. See [Set up sensors](/sensors/setup) for the full walkthrough.
+Enable plugins for this camera, pick the [sensors and accessories](/sensors/) it uses, and adjust the settings a plugin offers per camera. See [Set up sensors](/sensors/setup) for the full walkthrough.

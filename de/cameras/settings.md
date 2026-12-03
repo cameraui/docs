@@ -10,7 +10,7 @@ Admins öffnen den Einstellungs-Drawer einer Kamera mit der **Einstellungen**-Sc
 
 ## Übersicht
 
-Status und Geräteinfo der Kamera, plus eine [Karte](/de/sensors/controls#karten) für jeden ihrer Sensoren und jedes Zubehör, die Erkennung zuerst. Read-only-Sensoren (Kontakt, Temperatur, Bewegung usw.) zeigen ihren aktuellen Status, und die steuerbaren bedienst du direkt hier, etwa ein Licht einschalten, eine Tür verriegeln oder eine Alarmanlage scharf schalten.
+Status und Geräteinfo der Kamera, plus eine [Karte](/de/sensors/controls#karten) für jeden ihrer Sensoren und jedes Zubehör, die Erkennung zuerst. Unter Erkennung markiert ein Tag **Quelle** den Sensor, der die Ereignisse der Kamera auslöst. Read-only-Sensoren (Kontakt, Temperatur, Bewegung usw.) zeigen ihren aktuellen Status, und die steuerbaren bedienst du direkt hier, etwa ein Licht einschalten, eine Tür verriegeln oder eine Alarmanlage scharf schalten.
 
 ## Quellen
 
@@ -34,4 +34,4 @@ Das Haupt-Konfigurationsformular, gegliedert in Bereiche:
 
 ## Plugins
 
-Aktiviere Plugins für diese Kamera und wähle, welches die einzelnen [Sensoren und das Zubehör](/de/sensors/) bereitstellt. Hier schaltest du auch einzelne Sensoren an oder ab und passt die Einstellungen an, die ein Plugin pro Kamera anbietet. Die vollständige Anleitung findest du unter [Sensoren einrichten](/de/sensors/setup).
+Aktiviere Plugins für diese Kamera, wähle die [Sensoren und das Zubehör](/de/sensors/), die sie nutzt, und pass die Einstellungen an, die ein Plugin pro Kamera anbietet. Die vollständige Anleitung findest du unter [Sensoren einrichten](/de/sensors/setup).

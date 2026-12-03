@@ -41,7 +41,7 @@ See [Turning on recording](/recording/#turning-on-recording).
 
 ## 6. Turn on detection
 
-In the camera's settings, open the **Plugins** tab and the **Detection** category. Set **Motion** to Rust Motion and **Object** to your AI backend. Detection starts right away, sensitivity and confidence are under **Detection** in the same settings. See [Set up sensors](/sensors/setup).
+In the camera's settings, open the **Plugins** tab and turn on Rust Motion and your AI backend under **More**. Then, under **Detection**, pick **Motion** and Rust Motion, and select its sensor twice so it gets a check mark. Do the same for **Object** with your AI backend. Detection starts right away, sensitivity and confidence are under **Detection** in the same settings. See [Set up sensors](/sensors/setup).
 
 ## 7. Check recording
 

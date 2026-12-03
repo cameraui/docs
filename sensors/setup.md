@@ -12,7 +12,7 @@ The **Plugins** tab in a camera's [settings](/cameras/settings) is grouped into 
 
 - **Detection.** The detectors: motion, object, audio, face, face recognition, person re-ID, segmentation, license plate, and CLIP.
 - **Accessories.** Controllable accessories and state sensors, such as lights, locks, switches, sirens, and contact sensors.
-- **Core.** Single-provider sensors such as PTZ and battery.
+- **Core.** PTZ and battery. A camera uses one of each.
 - **Hub.** Smart-home and platform integrations, such as a HomeKit bridge.
 - **More.** Enable or disable whole plugins for this camera.
 
@@ -20,9 +20,15 @@ A camera added through a plugin (such as ONVIF or Reolink) also has a category f
 
 <Shot src="/img/sensors/plugins-tab.png" alt="Camera settings Plugins tab" />
 
-## Assign and enable sensors
+## Choose the sensors a camera uses
 
-Within a category, pick a **sensor type**, then choose the **plugin** that should provide it. Detection types take one provider at a time; accessories can come from several plugins. A camera's own detector that is not the provider still shows what the camera reports and can start [automations](/automations/), but events come only from the provider. Each enabled sensor appears in the **Sensors** list, where you can rename it.
+Within a category, pick a **sensor type**. The row below lists where the sensors of that type come from: the plugins turned on for this camera under **More**, and **Virtual** for [virtual sensors](/sensors/virtual). Pick one to see its sensors. Selecting a sensor shows its settings, selecting it again checks or unchecks it. A check mark means the camera uses the sensor:
+
+- **Detection.** The checked sensor is the source of events and recordings. Each type has one, checking another one replaces it. A camera's own detector without a check mark still shows what the camera reports and can start [automations](/automations/).
+- **Core.** One PTZ and one battery, checking another one replaces it.
+- **Accessories.** The checked ones show on the camera, any number of them.
+
+A sensor that comes to a camera is checked when nothing competes with it: an accessory always, a PTZ, battery or detector when it is the only one of its type. With several, the camera waits for your pick, and camera.ui never changes a pick on its own. A sensor the camera uses appears in the **Sensors** list, where you can rename it.
 
 A doorbell sensor assigned to a camera starts a camera event on every ring, without enabling it under Detection.
 
@@ -34,7 +40,7 @@ Enabled sensors show up in the camera's Overview and on the video. See [Controls
 
 ## The Sensors page
 
-The page has two lists. **Adopted sensors** holds everything camera.ui manages, plugin-provided and virtual. Sensors another plugin adds to a camera, the detectors of an AI backend say, are listed only where that plugin is enabled for their category on that camera. The filter in the search field picks the sensor types the list shows. The analysis stages of detection plugins, such as Face Recognition and CLIP, are hidden until you switch them on there. The settings button next to the search field holds **Show only enabled camera sensors** (on by default) and **Hide camera sensors**. To see everything when cleaning up, turn both off and pick **All types** in the filter.
+The page has two lists. **Adopted sensors** holds everything camera.ui manages, plugin-provided and virtual. Sensors bound to a camera, its own siren or the detectors of an AI backend say, are listed only when that camera uses them. The filter in the search field picks the sensor types the list shows. The analysis stages of detection plugins, such as Face Recognition and CLIP, are hidden until you switch them on there. The settings button next to the search field holds **Show only enabled camera sensors** (on by default) and **Hide camera sensors**. To see everything when cleaning up, turn both off and pick **All types** in the filter.
 
 Each row shows the connection state, name, **ID**, type, room, providing plugin and assigned cameras. The ID is the sensor's address in its source system (for Home Assistant, the entity id) and tells same-named sensors apart; search matches it too. It is a label, not the identity: rename the entity in Home Assistant and the sensor keeps its cameras, automations and history, only the ID changes. Sensors you created yourself have none.
 

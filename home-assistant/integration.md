@@ -97,11 +97,11 @@ Adding, renaming, re-assigning, exposing or deleting a sensor in camera.ui updat
 
 Every camera gets a **motion** binary sensor that turns on while a detection is active.
 
-Cameras with object detection also get one binary sensor each for **person**, **vehicle** and **animal**. Each turns on while that object is in view and clears when the detection ends.[^objectclass]
+Cameras with object detection also get one binary sensor each for **person**, **vehicle** and **animal**. Each turns on when that object is detected and stays on until the whole detection ends, even if the object has left the picture by then. A detection runs as long as motion or a tracked object keeps it going, so this can take a few minutes.[^objectclass]
 
 If the connection to camera.ui drops, the entities become unavailable. Once it is back, a detection that is still running carries on without a second `start`. One that ended in the meantime ends then: motion and object sensors turn off, recognition sensors clear and `cameraui_event` fires `end`.
 
-[^objectclass]: Motion and object binary sensors are registered with the `motion` device class, so they present in Home Assistant as motion sensors rather than as a per-object class.
+[^objectclass]: The motion sensor has the `motion` device class, the object sensors have `occupancy`. There is no device class per object.
 
 ### Recognition sensors
 

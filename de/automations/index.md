@@ -60,7 +60,7 @@ Schritte reichen Werte über **Variablen** weiter. Ein Knoten, der etwas produzi
 
 Geschrieben wird eine Variable als <span v-pre>`{{name}}`</span>, in jedem Textfeld. Felder, die nur einen Wert annehmen, etwa ein Sensorwert oder eine Bedingung, lassen dich die Variable stattdessen aus einer Liste wählen. Was jeder Trigger und jede Aktion bereitstellt und welche Werte möglich sind, steht unter [Variablen](/de/automations/variables).
 
-**Variable setzen** hält einen Wert für spätere Schritte fest. **Alias** an einem Knoten stellt seinen Ausgabevariablen ein Präfix voran, aus `result` zweier Plugins wird so `cam1.result` und `cam2.result` statt eines Namenskonflikts.
+**Variable setzen** hält einen Wert für spätere Schritte im selben Lauf fest. Jeder Lauf beginnt mit frischen Variablen, nichts davon geht in den nächsten über. **Alias** an einem Knoten stellt seinen Ausgabevariablen ein Präfix voran, aus `result` zweier Plugins wird so `cam1.result` und `cam2.result` statt eines Namenskonflikts.
 
 Ein Tippfehler fällt beim Speichern auf, **Unbekannte Variable** nennt dann die, die nicht aufgelöst werden konnte.
 
@@ -69,7 +69,7 @@ Ein Tippfehler fällt beim Speichern auf, **Unbekannte Variable** nennt dann die
 Die Toolbar enthält den Namen, **Aktiviert** und zwei Verhalten:
 
 - **Wiederholte Ereignisse ignorieren**, sodass ein Schwung Trigger den Ablauf einmal ausführt.
-- **Auf Abschluss warten**, sodass ein neuer Trigger wartet, bis der aktuelle Lauf fertig ist.
+- **Auf Abschluss warten**, sodass ein Trigger, der während eines laufenden Durchgangs kommt, verworfen wird.
 
 camera.ui deaktiviert eine Automation automatisch, wenn sie auf eine entfernte Kamera oder einen entfernten Sensor zeigt, mit einem Hinweis zum Korrigieren. In der Liste siehst du, wann jede Automation zuletzt lief, und kannst mehrere auf einmal aktivieren, deaktivieren oder löschen.
 

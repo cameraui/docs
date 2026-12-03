@@ -97,11 +97,11 @@ Fügst du in camera.ui einen Sensor hinzu, benennst ihn um, weist ihn neu zu, gi
 
 Jede Kamera bekommt einen **motion**-Binärsensor, der eingeschaltet ist, solange eine Erkennung aktiv ist.
 
-Kameras mit Objekterkennung bekommen zusätzlich je einen Binärsensor für **person**, **vehicle** und **animal**. Jeder ist eingeschaltet, solange das Objekt im Bild ist, und geht aus, wenn die Erkennung endet.[^objectclass]
+Kameras mit Objekterkennung bekommen zusätzlich je einen Binärsensor für **person**, **vehicle** und **animal**. Jeder geht an, sobald das Objekt erkannt wird, und bleibt an, bis die ganze Erkennung endet, auch wenn das Objekt dann schon aus dem Bild ist. Eine Erkennung läuft, solange Bewegung oder ein verfolgtes Objekt sie am Leben hält, das kann ein paar Minuten dauern.[^objectclass]
 
 Bricht die Verbindung zu camera.ui ab, werden die Entitäten nicht verfügbar. Steht sie wieder, läuft eine noch aktive Erkennung ohne zweites `start` weiter. Eine, die in der Zwischenzeit geendet hat, endet dann: Bewegungs- und Objektsensoren gehen aus, Erkennungssensoren leeren sich und `cameraui_event` feuert `end`.
 
-[^objectclass]: Bewegungs- und Objekt-Binärsensoren werden mit der Geräteklasse `motion` registriert, sie erscheinen in Home Assistant also als Bewegungssensoren und nicht als eigene Objektklasse.
+[^objectclass]: Der Bewegungssensor hat die Geräteklasse `motion`, die Objektsensoren haben `occupancy`. Eine eigene Geräteklasse pro Objekt gibt es nicht.
 
 ### Erkennungssensoren
 

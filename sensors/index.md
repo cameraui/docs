@@ -36,7 +36,7 @@ Virtual sensors need no plugin, see **[Virtual sensors](/sensors/virtual)**.
 
 ## Export to your smart home
 
-Each sensor has an **Expose sensor** toggle. Exposed sensors show up in HomeKit, Home Assistant, and MQTT, the sensors of a device as one device there; turn the toggle off to keep a sensor local to camera.ui. A camera's own PTZ and battery always go with their camera and have no toggle.
+Each sensor has an **Expose sensor** toggle. Exposed sensors show up in HomeKit, Home Assistant, and MQTT, the sensors of a device as one device there; turn the toggle off to keep a sensor local to camera.ui.
 
 ## In automations
 

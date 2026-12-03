@@ -36,7 +36,7 @@ Virtuelle Sensoren brauchen kein Plugin, siehe **[Virtuelle Sensoren](/de/sensor
 
 ## Freigabe ins Smart Home
 
-Jeder Sensor hat einen Schalter **Sensor freigeben**. Freigegebene Sensoren erscheinen in HomeKit, Home Assistant und MQTT, die Sensoren eines Geräts dort als ein Gerät; schalte ihn aus, um einen Sensor nur in camera.ui zu behalten. PTZ und Batterie einer Kamera laufen immer über ihre Kamera und haben keinen Schalter.
+Jeder Sensor hat einen Schalter **Sensor freigeben**. Freigegebene Sensoren erscheinen in HomeKit, Home Assistant und MQTT, die Sensoren eines Geräts dort als ein Gerät; schalte ihn aus, um einen Sensor nur in camera.ui zu behalten.
 
 ## In Automationen
 

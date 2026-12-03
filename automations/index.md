@@ -60,7 +60,7 @@ Steps hand values on through **variables**. A node that produces something offer
 
 Write a variable as <span v-pre>`{{name}}`</span> in any text field. Fields that only take one value, like a sensor value or a condition, let you pick the variable from a list instead of typing it. What each trigger and action provides, and which values it can take, is listed under [Variables](/automations/variables).
 
-**Set variable** stores a value for steps further down. **Alias** on a node prefixes its output variables, so `result` from two different plugins becomes `cam1.result` and `cam2.result` instead of clashing.
+**Set variable** stores a value for steps further down in the same run. Every run starts with fresh variables, nothing carries over to the next one. **Alias** on a node prefixes its output variables, so `result` from two different plugins becomes `cam1.result` and `cam2.result` instead of clashing.
 
 A misspelled name is caught on save, with **Unknown variable** naming the one it could not resolve.
 
@@ -69,7 +69,7 @@ A misspelled name is caught on save, with **Unknown variable** naming the one it
 The toolbar holds the name, **Enabled**, and two behaviors:
 
 - **Ignore repeated events**, so a burst of triggers runs the flow once.
-- **Wait for completion**, so a new trigger waits until the current run finishes.
+- **Wait for completion**, so a trigger that arrives while a run is still going is dropped.
 
 camera.ui disables an automation automatically if it points at a camera or sensor you've removed, with a notice to fix it. The list shows each automation's last run and lets you enable, disable or delete several at once.
 

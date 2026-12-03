@@ -6,7 +6,7 @@ title: PTZ & autotrack
 
 PTZ cameras (pan, tilt, zoom) can be moved from camera.ui, and with **autotrack** they follow detected objects on their own.
 
-PTZ is a [sensor](/sensors/) a plugin provides, the [ONVIF plugin](/plugins/) for example, enabled in the camera's [settings](/cameras/settings) under the **Plugins** tab. Only the moves the plugin reports (pan, tilt, zoom, presets and home) are shown.
+PTZ is a [sensor](/sensors/) a plugin provides, the camera's own plugin or the [ONVIF plugin](/plugins/) for example. With more than one, pick the one the camera uses under **Core** in its **Plugins** tab, see [Choose the sensors a camera uses](/sensors/setup#choose-the-sensors-a-camera-uses). Only the moves that sensor reports (pan, tilt, zoom, presets and home) are shown.
 
 The ONVIF plugin needs the camera's ONVIF account and its address under **URL**: the IP with the ONVIF port if it isn't 80 (`http://192.168.1.100:8000`), or `https://` for a camera that only accepts encrypted connections.
 

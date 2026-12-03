@@ -12,7 +12,7 @@ Der **Plugins**-Tab in den [Einstellungen](/de/cameras/settings) einer Kamera is
 
 - **Erkennung.** Die Detektoren: Bewegung, Objekt, Audio, Gesicht, Gesichtserkennung, Personen-Wiedererkennung, Segmentierung, Kennzeichen und CLIP.
 - **Zubehör.** Steuerbares Zubehör und Zustandssensoren, etwa Lichter, Schlösser, Schalter, Sirenen und Kontaktsensoren.
-- **Kern.** Single-Provider-Sensoren wie PTZ und Batterie.
+- **Kern.** PTZ und Batterie. Eine Kamera nutzt jeweils einen davon.
 - **Hub.** Smart-Home- und Plattform-Integrationen, etwa eine HomeKit-Bridge.
 - **Mehr.** Ganze Plugins für diese Kamera aktivieren oder deaktivieren.
 
@@ -20,9 +20,15 @@ Eine Kamera, die über ein Plugin hinzugefügt wurde (etwa ONVIF oder Reolink), 
 
 <Shot src="/img/sensors/plugins-tab.png" alt="Plugins-Tab der Kamera-Einstellungen" />
 
-## Sensoren zuweisen und aktivieren
+## Sensoren für die Kamera wählen
 
-Wähle innerhalb einer Kategorie einen **Sensor-Typ** und dann das **Plugin**, das ihn bereitstellen soll. Erkennungs-Typen nehmen jeweils einen Anbieter; Zubehör kann von mehreren Plugins kommen. Ein eigener Detektor der Kamera, der nicht der Anbieter ist, zeigt weiter, was die Kamera meldet, und kann [Automationen](/de/automations/) auslösen, Ereignisse kommen aber nur vom Anbieter. Jeder aktivierte Sensor erscheint in der **Sensoren**-Liste, wo du ihn umbenennen kannst.
+Wähle innerhalb einer Kategorie einen **Sensor-Typ**. Die Zeile darunter zeigt, woher die Sensoren dieses Typs kommen: die Plugins, die unter **Mehr** für diese Kamera an sind, und **Virtuell** für [virtuelle Sensoren](/de/sensors/virtual). Wähl eins davon, um seine Sensoren zu sehen. Wählst du einen Sensor, zeigt er seine Einstellungen, wählst du ihn nochmal, setzt oder entfernst du seinen Haken. Ein Haken heißt, die Kamera nutzt den Sensor:
+
+- **Erkennung.** Der Sensor mit Haken ist die Quelle von Ereignissen und Aufnahmen. Jeder Typ hat eine, ein Haken bei einem anderen ersetzt sie. Ein eigener Detektor der Kamera ohne Haken zeigt weiter, was die Kamera meldet, und kann [Automationen](/de/automations/) auslösen.
+- **Kern.** Ein PTZ und eine Batterie, ein Haken bei einem anderen ersetzt den bisherigen.
+- **Zubehör.** Was einen Haken hat, erscheint an der Kamera, beliebig viele.
+
+Ein Sensor, der neu an eine Kamera kommt, bekommt einen Haken, wenn ihm nichts Konkurrenz macht: Zubehör immer, PTZ, Batterie oder ein Detektor, wenn er der einzige seines Typs ist. Bei mehreren wartet die Kamera auf deine Wahl, und camera.ui ändert eine Wahl nie von sich aus. Ein Sensor, den die Kamera nutzt, erscheint in der **Sensoren**-Liste, wo du ihn umbenennen kannst.
 
 Eine Türklingel, die einer Kamera zugewiesen ist, startet bei jedem Läuten ein Kamera-Ereignis, ohne dass du sie unter Erkennung aktivieren musst.
 
@@ -34,7 +40,7 @@ Aktivierte Sensoren erscheinen in der Übersicht der Kamera und auf dem Video. S
 
 ## Die Sensoren-Seite
 
-Die Seite hat zwei Listen. **Übernommene Sensoren** hält alles, was camera.ui verwaltet, von Plugins bereitgestellte und virtuelle. Sensoren, die ein anderes Plugin einer Kamera hinzufügt, etwa die Detektoren eines KI-Backends, stehen nur dort darin, wo dieses Plugin an der Kamera in der passenden Kategorie aktiviert ist. Der Filter im Suchfeld wählt die Sensortypen, die die Liste zeigt. Die Analysestufen von Erkennungs-Plugins, etwa Gesichtserkennung und CLIP, bleiben ausgeblendet, bis du sie dort einschaltest. Der Einstellungs-Button neben dem Suchfeld enthält **Nur aktive Kamera-Sensoren zeigen** (standardmäßig an) und **Kamera-Sensoren ausblenden**. Um beim Aufräumen alles zu sehen, schalte beides aus und wähl im Filter **Alle Typen**.
+Die Seite hat zwei Listen. **Übernommene Sensoren** hält alles, was camera.ui verwaltet, von Plugins bereitgestellte und virtuelle. Sensoren, die an eine Kamera gebunden sind, etwa ihre eigene Sirene oder die Detektoren eines KI-Backends, stehen nur darin, wenn die Kamera sie nutzt. Der Filter im Suchfeld wählt die Sensortypen, die die Liste zeigt. Die Analysestufen von Erkennungs-Plugins, etwa Gesichtserkennung und CLIP, bleiben ausgeblendet, bis du sie dort einschaltest. Der Einstellungs-Button neben dem Suchfeld enthält **Nur aktive Kamera-Sensoren zeigen** (standardmäßig an) und **Kamera-Sensoren ausblenden**. Um beim Aufräumen alles zu sehen, schalte beides aus und wähl im Filter **Alle Typen**.
 
 Jede Zeile zeigt Verbindungsstatus, Name, **ID**, Typ, Raum, lieferndes Plugin und zugewiesene Kameras. Die ID ist die Adresse des Sensors in seinem Quellsystem (bei Home Assistant die Entity-ID) und unterscheidet gleichnamige Sensoren; die Suche findet sie auch. Sie ist ein Etikett, keine Identität: Benennst du die Entität in Home Assistant um, behält der Sensor Kameras, Automationen und Verlauf, nur die ID ändert sich. Selbst angelegte Sensoren haben keine.
 

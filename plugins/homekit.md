@@ -50,7 +50,7 @@ A transcoded small picture takes the aspect ratio set under **Interface** in the
 
 ## What ends up where
 
-Whether a sensor comes across at all is the **Expose sensor** toggle on the [Sensors page](/sensors/setup#the-sensors-page). Camera hardware has no toggle, it always follows its camera. Where a sensor lands depends on its [camera assignment](/sensors/setup).
+Whether a sensor comes across at all is the **Expose sensor** toggle on the [Sensors page](/sensors/setup#the-sensors-page). Where a sensor lands depends on its [camera assignment](/sensors/setup).
 
 ### Cameras
 
@@ -60,6 +60,8 @@ A camera is always its own accessory, with a motion sensor on it. camera.ui's de
 - **Doorbell** adds the doorbell button to the camera.
 - **Battery** adds the charge level and the low-battery warning.
 - **Spotlight and siren** become controls on the camera when they are the camera's own hardware. A standalone light or siren stays on the bridge, even when you assign it to a camera.
+
+Doorbell, battery, spotlight and siren are part of it only while the camera uses them, set in its [Plugins tab](/sensors/setup#choose-the-sensors-a-camera-uses).
 
 ### The bridge
 
