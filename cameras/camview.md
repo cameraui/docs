@@ -12,9 +12,20 @@ Camview shows several cameras at once in a grid.
 
 1. Open **Camview** and select the plus (**New View**).
 2. Give the view a name and pick a grid size, from a single camera up to 64 in an 8x8 grid.
-3. Select **Next** and fill the slots: drag cameras in from the list on the right, or on a narrow screen tap the plus in a slot.
+3. Select **Next** and fill the empty places as described below.
 
-While you create or edit a view, **Add all cameras** below the list fills the empty slots with every camera that isn't in the view yet. When there is nothing left to add, the same button reads **Remove all cameras** and empties the view. On a narrow screen it floats at the bottom right. To move a placed camera, drag it onto another slot, on a phone after holding it for a moment: on an empty slot it moves there, on another camera the two swap places. The minus in a camera's top-left corner takes it out of the view.
+## Edit a view
+
+The pencil in the top bar edits the open view in place. The tiles stay where they are and show a still picture, empty places show as dashed outlines, and on a wide screen the camera list slides in on the right. **Save** keeps your changes, **Cancel** drops them.
+
+- **Add cameras.** Drag a camera from the list onto an empty place. **Add all cameras** below the list fills every empty place, and when there is nothing left to add it reads **Remove all cameras**. On a narrow screen tap the plus in an empty place, both buttons and a plus for a single camera float at the bottom right.
+- **Move and swap.** Drag a tile onto another place, on a phone or tablet after holding it for a moment. A dashed outline shows where it lands, and the tile in the way moves over to your tile's place. On an empty place the camera moves there, on another camera the two swap places and each takes the other's size.
+- **Free spots.** On a computer you can also drop a camera on a free spot of the grid. A placed camera moves there with its size, one from the list gets a new place.
+- **Resize.** On a computer, drag a tile by its bottom-right corner. Tiles in the way move down to make room.
+- **Remove and add places.** The minus in a camera's corner takes it out of the view and leaves an empty place. The cross removes an empty place, **Add place** at the bottom right adds one at the first free spot, below the grid when it is full.
+- **Auto-arrange** in the top bar removes the empty places and packs the tiles together. **Fit aspect ratios** removes them as well and sizes each tile to its camera's aspect ratio.
+
+On phones the cameras sit in one column, so moving changes their order, and resizing and fitting aspect ratios aren't there. A view itself is saved to your account. Its arrangement is kept in the browser you made it in, and phones and computers keep their own.
 
 ## Set up each tile
 
@@ -27,18 +38,20 @@ Snapshot tiles use the camera's own [snapshots](/cameras/home#snapshots-and-how-
 
 To set many tiles at once, select **Select cameras** at the bottom right, tap the cameras and pick an activity mode or a picture for all of them, or remove them from the view.
 
-## Arrange the grid
+## Several cameras in one tile
 
-Turn on **Rearrange** to drag tiles around. On a computer you can also resize a tile by its bottom-right corner, with two helpers:
+A tile can hold a group of cameras and shows one of them at a time. While you edit a view, **Cameras in this tile** in the tile's options adds or removes cameras, one that has a tile of its own is greyed out there. The minus in the corner takes the whole group out of the view.
 
-- **Auto-arrange** packs the tiles together with no gaps.
-- **Fit aspect ratios** sizes each tile to its camera's configured aspect ratio.
+Dots at the top of the tile show which camera is on. A click on a dot or a swipe across the tile switches. With more than one camera the options add:
 
-On phones the cameras sit in one column, so Rearrange only changes their order, and resizing and the rearrange helpers aren't available there. A view itself is saved to your account. The arrangement is kept in the browser you made it in, and phones and computers keep their own.
+- **Switch cameras.** By hand, or every 10 seconds, 30 seconds or minute.
+- **Jump to a camera.** On motion or on a detection the tile shows that camera and stays on it while it sees something.
+
+A group stays on its camera while you talk, play back recordings or have it enlarged or in fullscreen. The timeline shows the recordings of every camera in the group, playback runs for the one on show.
 
 ## Fit the picture to the card
 
-In **Rearrange**, the **Picture in the card** button offers four choices:
+The **Picture in the card** button in the top bar offers four choices:
 
 - **Keep aspect ratio** (default) and **Fit inside** show the whole picture, with black bars where the shapes differ.
 - **Crop to fit** fills the card and cuts off the edges.
@@ -67,7 +80,7 @@ While a camera sees something its tile glows, and small icons name what is in th
 
 ## Focus one camera
 
-Click a tile to expand it to the full view, click it again to go back to the grid. A sleeping tile (moon icon) only wakes on that click, the next one expands or collapses it. A view with a single tile stays as it is.
+Click a tile to expand it to the full view, click it again to go back to the grid. A sleeping tile (moon icon) only wakes on that click, the next one expands or collapses it. On a touch screen the first tap shows the tile's controls, the next one expands it. A view with a single tile stays as it is.
 
 The fullscreen button in a tile's control bar shows that camera alone. There the dots in the control bar also offer **Shortcuts** and a **Timeline** for this camera. If you play back recordings there, the other cameras pick up the same point in time when you leave fullscreen.
 
@@ -83,4 +96,4 @@ Switch the grid's timeline to **Find** or press <kbd>F</kbd>. Every tile can be 
 
 ## Performance
 
-Camview starts every camera at its **low resolution** so a full grid stays smooth. The resolution in the bar applies to live view and to recordings, scrubbing through recordings stays at low. A single view holds up to **64** cameras. Give your cameras a low-resolution [source](/cameras/add-camera#sources-and-roles). With many cameras in one view, set the activity mode in the bar to **Activity** or **Standby**: most tiles then show a still picture until something happens or you click them. Tiles on [snapshots](#set-up-each-tile) keep that picture current without a stream.
+Camview starts every camera at its **low resolution** so a full grid stays smooth. The resolution in the bar applies to live view and to recordings, scrubbing through recordings stays at low. A single view holds up to **64** cameras. Give your cameras a low-resolution [source](/cameras/add-camera#sources-and-roles). With many cameras in one view, set the activity mode in the bar to **Activity** or **Standby**: most tiles then show a still picture until something happens or you click them. Tiles on [snapshots](#set-up-each-tile) keep that picture current without a stream. A tile with [several cameras](#several-cameras-in-one-tile) streams only the one it shows.

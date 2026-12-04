@@ -12,9 +12,20 @@ Camview zeigt mehrere Kameras gleichzeitig in einem Raster.
 
 1. Öffne **Camview** und wähle das Plus (**Neue Ansicht**).
 2. Gib der Ansicht einen Namen und wähle eine Rastergröße, von einer einzelnen Kamera bis zu 64 in einem 8x8-Raster.
-3. Wähle **Weiter** und fülle die Felder: Zieh Kameras aus der Liste rechts hinein, oder tippe auf einem schmalen Bildschirm auf das Plus in einem Feld.
+3. Wähle **Weiter** und fülle die leeren Plätze, wie unten beschrieben.
 
-Beim Anlegen oder Bearbeiten einer Ansicht füllt **Alle Kameras hinzufügen** unter der Liste die leeren Felder mit allen Kameras, die noch nicht in der Ansicht sind. Gibt es nichts mehr hinzuzufügen, heißt derselbe Knopf **Alle Kameras entfernen** und leert die Ansicht. Auf einem schmalen Bildschirm schwebt er unten rechts. Um eine platzierte Kamera zu verschieben, zieh sie auf ein anderes Feld, auf dem Handy nachdem du sie kurz gehalten hast: Auf ein leeres Feld zieht sie um, auf eine andere Kamera tauschen die beiden den Platz. Das Minus oben links nimmt die Kamera aus der Ansicht.
+## Eine Ansicht bearbeiten
+
+Der Stift in der oberen Leiste bearbeitet die offene Ansicht direkt an Ort und Stelle. Die Kacheln bleiben, wo sie sind, und zeigen ein Standbild, leere Plätze erscheinen als gestrichelte Umrisse, und auf einem breiten Bildschirm fährt rechts die Kameraliste herein. **Speichern** übernimmt deine Änderungen, **Abbrechen** verwirft sie.
+
+- **Kameras hinzufügen.** Zieh eine Kamera aus der Liste auf einen leeren Platz. **Alle Kameras hinzufügen** unter der Liste füllt jeden leeren Platz, und gibt es nichts mehr hinzuzufügen, heißt der Knopf **Alle Kameras entfernen**. Auf einem schmalen Bildschirm tippst du auf das Plus in einem leeren Platz, beide Knöpfe und ein Plus für eine einzelne Kamera schweben dort unten rechts.
+- **Verschieben und tauschen.** Zieh eine Kachel auf einen anderen Platz, auf Handy und Tablet nachdem du sie kurz gehalten hast. Ein gestrichelter Rahmen zeigt, wo sie landet, und die Kachel dort rückt auf den Platz deiner Kachel. Auf einem leeren Platz zieht die Kamera um, auf einer anderen Kamera tauschen die beiden Platz und Größe.
+- **Freie Stellen.** Am Computer kannst du eine Kamera auch auf eine freie Stelle im Raster ziehen. Eine platzierte Kamera zieht mit ihrer Größe dorthin, eine aus der Liste bekommt einen neuen Platz.
+- **Größe ändern.** Am Computer ziehst du eine Kachel an ihrer unteren rechten Ecke. Kacheln im Weg rutschen nach unten und machen Platz.
+- **Plätze entfernen und hinzufügen.** Das Minus in der Ecke einer Kamera nimmt sie aus der Ansicht und lässt einen leeren Platz zurück. Das Kreuz entfernt einen leeren Platz, **Platz hinzufügen** unten rechts legt einen an der ersten freien Stelle an, bei vollem Raster darunter.
+- **Automatisch anordnen** in der oberen Leiste entfernt die leeren Plätze und schiebt die Kacheln lückenlos zusammen. **Seitenverhältnisse anpassen** entfernt sie ebenfalls und bringt jede Kachel auf das Seitenverhältnis ihrer Kamera.
+
+Auf dem Handy liegen die Kameras in einer Spalte, dort ändert Verschieben die Reihenfolge, und Größe ändern und Seitenverhältnisse anpassen gibt es nicht. Die Ansicht selbst wird in deinem Konto gespeichert. Ihre Anordnung bleibt in dem Browser, in dem du sie erstellt hast, und Handy und Computer behalten jeweils ihre eigene.
 
 ## Jede Kachel einstellen
 
@@ -27,18 +38,20 @@ Snapshot-Kacheln nutzen die [Snapshots](/de/cameras/home#snapshots-und-wie-sie-s
 
 Um viele Kacheln auf einmal einzustellen, wähle unten rechts **Kameras auswählen**, tippe die Kameras an und wähle für alle einen Aktivitätsmodus oder ein Bild, oder nimm sie aus der Ansicht.
 
-## Das Raster anordnen
+## Mehrere Kameras in einer Kachel
 
-Aktiviere **Anordnen**, um Kacheln zu verschieben. Am Computer kannst du eine Kachel zusätzlich an der unteren rechten Ecke in der Größe ändern, mit zwei Helfern:
+Eine Kachel kann eine Gruppe von Kameras enthalten und zeigt jeweils eine davon. Beim Bearbeiten einer Ansicht fügt **Kameras in dieser Kachel** in den Optionen der Kachel Kameras hinzu oder nimmt sie heraus, eine Kamera mit eigener Kachel ist dort ausgegraut. Das Minus in der Ecke nimmt die ganze Gruppe aus der Ansicht.
 
-- **Automatisch anordnen** packt die Kacheln lückenlos zusammen.
-- **Seitenverhältnisse anpassen** bringt jede Kachel auf das konfigurierte Seitenverhältnis ihrer Kamera.
+Punkte oben in der Kachel zeigen, welche Kamera gerade läuft. Ein Klick auf einen Punkt oder ein Wischen über die Kachel wechselt. Mit mehr als einer Kamera kommen in den Optionen dazu:
 
-Auf dem Handy liegen die Kameras in einer Spalte, dort ändert **Anordnen** nur die Reihenfolge; Größe ändern und die Anordnen-Helfer gibt es dort nicht. Die Ansicht selbst wird in deinem Konto gespeichert. Die Anordnung bleibt in dem Browser, in dem du sie erstellt hast, und Handy und Computer behalten jeweils ihre eigene.
+- **Kameras wechseln.** Von Hand, oder alle 10 Sekunden, 30 Sekunden oder jede Minute.
+- **Zu einer Kamera springen.** Bei Bewegung oder bei einer Erkennung zeigt die Kachel diese Kamera und bleibt bei ihr, solange sie etwas sieht.
+
+Beim Gegensprechen, bei der Wiedergabe von Aufnahmen und vergrößert oder im Vollbild bleibt eine Gruppe bei ihrer Kamera. Die Timeline zeigt die Aufnahmen aller Kameras der Gruppe, abgespielt wird die gezeigte.
 
 ## Das Bild an die Karte anpassen
 
-Im Modus **Anordnen** bietet der Button **Bild in der Karte** vier Möglichkeiten:
+Der Button **Bild in der Karte** in der oberen Leiste bietet vier Möglichkeiten:
 
 - **Seitenverhältnis behalten** (Standard) und **Einpassen** zeigen das ganze Bild, mit schwarzen Balken, wo die Formen nicht passen.
 - **Zuschneiden** füllt die Karte und schneidet die Ränder ab.
@@ -67,7 +80,7 @@ Sieht eine Kamera etwas, leuchtet ihre Kachel, und kleine Symbole benennen, was 
 
 ## Eine Kamera in den Fokus holen
 
-Klicke auf eine Kachel, um sie auf die ganze Ansicht zu vergrößern, und klicke erneut, um zurück zum Raster zu kommen. Eine schlafende Kachel (Mond-Symbol) wacht bei diesem Klick nur auf, erst der nächste vergrößert oder verkleinert sie. Eine Ansicht mit nur einer Kachel bleibt, wie sie ist.
+Klicke auf eine Kachel, um sie auf die ganze Ansicht zu vergrößern, und klicke erneut, um zurück zum Raster zu kommen. Eine schlafende Kachel (Mond-Symbol) wacht bei diesem Klick nur auf, erst der nächste vergrößert oder verkleinert sie. Auf einem Touchscreen zeigt der erste Tipp die Steuerung der Kachel, erst der nächste vergrößert sie. Eine Ansicht mit nur einer Kachel bleibt, wie sie ist.
 
 Der Vollbild-Button in der Steuerleiste einer Kachel zeigt diese Kamera allein. Dort bieten die Punkte in der Steuerleiste zusätzlich **Shortcuts** und eine **Zeitleiste** für diese Kamera. Spielst du dort Aufnahmen ab, übernehmen die anderen Kameras beim Verlassen des Vollbilds denselben Zeitpunkt.
 
@@ -83,4 +96,4 @@ Stell die Zeitleiste des Rasters auf **Suche** oder drück <kbd>F</kbd>. Dann l�
 
 ## Leistung
 
-Camview startet jede Kamera in **niedriger Auflösung**, damit ein volles Raster flüssig bleibt. Die Auflösung in der Leiste gilt für das Live-Bild und für Aufnahmen, beim Scrubben durch Aufnahmen bleibt es bei niedriger Auflösung. Eine einzelne Ansicht fasst bis zu **64** Kameras. Gib deinen Kameras dafür eine niedrig aufgelöste [Quelle](/de/cameras/add-camera#quellen-und-rollen). Bei vielen Kameras in einer Ansicht stell den Aktivitätsmodus in der Leiste auf **Aktivität** oder **Standby**: Die meisten Kacheln zeigen dann ein Standbild, bis etwas passiert oder du sie anklickst. Kacheln auf [Snapshots](#jede-kachel-einstellen) halten dieses Bild ohne Stream aktuell.
+Camview startet jede Kamera in **niedriger Auflösung**, damit ein volles Raster flüssig bleibt. Die Auflösung in der Leiste gilt für das Live-Bild und für Aufnahmen, beim Scrubben durch Aufnahmen bleibt es bei niedriger Auflösung. Eine einzelne Ansicht fasst bis zu **64** Kameras. Gib deinen Kameras dafür eine niedrig aufgelöste [Quelle](/de/cameras/add-camera#quellen-und-rollen). Bei vielen Kameras in einer Ansicht stell den Aktivitätsmodus in der Leiste auf **Aktivität** oder **Standby**: Die meisten Kacheln zeigen dann ein Standbild, bis etwas passiert oder du sie anklickst. Kacheln auf [Snapshots](#jede-kachel-einstellen) halten dieses Bild ohne Stream aktuell. Eine Kachel mit [mehreren Kameras](#mehrere-kameras-in-einer-kachel) streamt nur die gezeigte.
