@@ -22,7 +22,7 @@ CoreML, OpenVINO, ONNX, and NCNN provide object, face, and license-plate detecti
 
 ## Models and confidence
 
-In a backend's plugin settings you choose a **model** for each task (object, face, license plate, segmentation, CLIP). Larger models are more accurate but heavier. camera.ui downloads the models it needs automatically.
+In a backend's plugin settings you choose a **model** for each task (object, face, license plate, segmentation, CLIP). **Default** is the model the backend recommends. A camera follows this choice as long as its detector is set to **Global**. To give one camera its own model, pick it in the detector's settings, see [Set up sensors](/sensors/setup#configure-settings). Larger models are more accurate but heavier. camera.ui downloads the models it needs automatically.
 
 Confidence is not set here but per camera in [Settings → Detection](/cameras/settings), for object, face and plate detection alike, and a change takes effect right away. Objects have one value per type, each between 0.3 and 1: **Person Confidence**, **Vehicle Confidence** and **Animal Confidence**.
 

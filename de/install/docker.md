@@ -106,7 +106,7 @@ Beide Dateien zusammen starten (hier Intel):
 docker compose -f docker-compose.yml -f docker-compose.intel.yml up -d
 ```
 
-Die NVIDIA-Flavors benötigen zusätzlich das [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html) auf dem Host. `nvidia` bringt CUDA 13 mit und braucht einen NVIDIA-Treiber ab 580, das deckt auch RTX-50xx-Karten ab. `nvidia-cuda12` bleibt für ältere Treiber bei CUDA 12 und gehört zum ONNX-Legacy-Plugin. `nvidia-tensorrt` bringt zusätzlich die TensorRT-Runtime mit (rund 2 GB) für den tensorrt-Provider des ONNX-Plugins. Fertige compose-Dateien für jeden Flavor liegen im Repository [`cameraui/docker`](https://github.com/cameraui/docker).
+Die NVIDIA-Flavors benötigen zusätzlich das [NVIDIA Container Toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html) auf dem Host. `nvidia` bringt CUDA 13 mit und braucht einen NVIDIA-Treiber ab 580, das deckt auch RTX-50xx-Karten ab. `nvidia-cuda12` bleibt für ältere Treiber bei CUDA 12 und gehört zum ONNX-Legacy-Plugin. `nvidia-tensorrt` bringt zusätzlich die TensorRT-Runtime mit (rund 2 GB) für den Provider **TensorRT** des ONNX-Plugins. Fertige compose-Dateien für jeden Flavor liegen im Repository [`cameraui/docker`](https://github.com/cameraui/docker).
 
 Host-Treiber, Device-Passthrough für KI-Beschleuniger (Coral, Hailo, Intel NPU) und die Prüfung: [Hardware-Beschleunigung](/de/install/hardware-acceleration).
 
