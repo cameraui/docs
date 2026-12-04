@@ -20,12 +20,14 @@ The iOS and Android apps are viewers for live view, recordings and notifications
 
 The login page has two ways in: your camera.ui account, or **Connect directly** with the server's address. Push needs the account.
 
+On Android 17 and newer the app asks at start for access to **Nearby devices**, which covers your local network. Without it, the app can't reach your server at home directly and connects only over the server's external address, such as a Cloudflare tunnel or your own domain. You can turn it on later in Android's app settings under **Permissions**.
+
 ### With your camera.ui account
 
 Sign in with your camera.ui account (Google, Apple, or email) and your paired servers appear. The app picks the route itself:
 
 - **At home.** On the server's network it connects directly, so live view starts faster. It trusts the server's certificate for local addresses automatically.
-- **Away.** Off the network, it goes through **camera.ui Cloud**.
+- **Away.** Off the network, it connects to the server's external address, which it gets from **camera.ui Cloud**.
 
 On the server side this needs:
 

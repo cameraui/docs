@@ -20,12 +20,14 @@ Die Apps für iOS und Android sind Viewer für Live-Ansicht, Aufnahmen und Benac
 
 Die Anmeldeseite bietet zwei Wege: dein camera.ui-Konto oder **Direkt verbinden** mit der Adresse des Servers. Push braucht das Konto.
 
+Ab Android 17 fragt die App beim Start nach Zugriff auf **Geräte in der Nähe**, darunter fällt dein lokales Netzwerk. Ohne ihn erreicht die App deinen Server zu Hause nicht direkt und verbindet sich nur über seine Adresse von außen, etwa einen Cloudflare-Tunnel oder deine eigene Domain. Einschalten kannst du ihn später in den App-Einstellungen von Android unter **Berechtigungen**.
+
 ### Mit deinem camera.ui-Konto
 
 Melde dich mit deinem camera.ui-Konto an (Google, Apple oder E-Mail), und deine gekoppelten Server erscheinen. Den Weg wählt die App selbst:
 
 - **Zu Hause.** Im Netzwerk des Servers verbindet sie sich direkt, Live-Ansicht startet also schneller. Dem Zertifikat des Servers für lokale Adressen vertraut sie automatisch.
-- **Unterwegs.** Außerhalb des Netzwerks geht es über **camera.ui Cloud**.
+- **Unterwegs.** Außerhalb des Netzwerks verbindet sie sich mit der Adresse des Servers von außen, die sie von **camera.ui Cloud** bekommt.
 
 Serverseitig braucht das:
 
