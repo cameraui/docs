@@ -14,7 +14,7 @@ Alles auf **Zuhause** und den Raumseiten ist ein Widget. Die Widget-Liste ordnet
 - **Kameras.** Eine Kamerakarte.
 - **Aktionen.** **Erkennung pausieren**, **Aufnahme pausieren**, **Mitteilungen stumm** und **Privatsphäre-Modus** für alle Kameras oder die des Raums, dazu eine Karte mit allen zusammen. Jede bietet ihre Dauern an, und Aufnahme pausieren braucht langes Drücken. Benutzer ohne Admin-Rechte bekommen nur **Mitteilungen stumm**.
 - **Grundriss.** Eine Karte pro Etage des [Grundrisses](/de/cameras/floor-plan) mit ihren Räumen, Lichtern und Aktivität. Nur auf **Zuhause**.
-- **Gruppen.** Die Geräte eines Raums, etwa ein Türsensor mit Kontakt und Temperatur. Lass einen Sensor auf einen anderen fallen, um eine eigene Gruppe zu bilden.
+- **Gruppen.** Die Geräte eines Raums, etwa ein Türsensor mit Kontakt und Temperatur. Für eine eigene Gruppe hältst du einen Sensor über einen anderen, bis der markiert ist, dann lässt du los.
 - **Szenen** und **Geräte.** Einzelne Sensoren als [Karten](/de/sensors/controls#karten). Benutzer ohne Admin-Rechte sehen sie ohne Bedienelemente.
 
 Auf **Zuhause** fragen Hinweise, Ereignisse und Aktionen, welchen Raum sie abdecken. Auf einer Raumseite decken sie diesen Raum ab.
@@ -25,7 +25,7 @@ Auf **Zuhause** fragen Hinweise, Ereignisse und Aktionen, welchen Raum sie abdec
 
 ## Eine Seite bearbeiten
 
-**Seite bearbeiten** entsperrt die Seite. Zieh ein Widget, um es zu verschieben, und seinen Griff in der Ecke, um die Größe zu ändern, jedes Widget hält sich an die Größen, die es kann. Das Plus öffnet **Widgets**: zieh eines an seinen Platz oder klick es an, dann kommt es ans Ende, am Handy erst halten, dann ziehen. Das Minus entfernt ein Widget, **Anordnen** schließt die Lücken. **Fertig** speichert, das X verwirft deine Änderungen. Auf der Seite Kameras ordnest und entfernst du nur Karten, eine entfernte Kamera holst du aus der Widget-Liste zurück.
+**Seite bearbeiten** entsperrt die Seite. Hältst du ein Widget einen Moment, passiert dasselbe und du hast es gleich am Finger, außer bei Steuerungen, die du hältst oder ziehst, etwa einem Schloss oder einem Dimmer. Zieh ein Widget, um es zu verschieben, und seinen Griff in der Ecke, um die Größe zu ändern, jedes Widget hält sich an die Größen, die es kann. Die anderen machen beim Ziehen Platz. Über einem Widget, mit dem es eine Gruppe bilden kann, tauschen beide erst, wenn du über dessen Mitte hinaus bist. Das Plus öffnet **Widgets**: zieh eines an seinen Platz oder klick es an, dann kommt es ans Ende, am Handy erst halten, dann ziehen. Das Minus entfernt ein Widget, **Anordnen** schließt die Lücken. **Fertig** speichert, das X verwirft deine Änderungen. Auf der Seite Kameras ordnest und entfernst du nur Karten, eine entfernte Kamera holst du aus der Widget-Liste zurück.
 
 Im Tab **Seite** stehen außerdem **Seite leeren**, das alles entfernt, während später Hinzugekommenes trotzdem erscheint, und **Seite zurücksetzen**, das zurückholt, was die Seite von selbst füllt.
 

@@ -18,6 +18,8 @@ title: Live-Ansicht
 - **Qualität** wechselt die Quellen-Auflösung (**Hohe**, **Mittlere** oder **Niedrige Auflösung**).
 - **Kamera öffnen** öffnet die volle Kameraseite mit Aufnahmen und Zeitleiste.
 
+Auf einem Touchscreen zeigt ein Tipp die Steuerung, sie verschwindet wieder ein paar Sekunden nach deiner letzten Berührung.
+
 Beim Durchsehen von Aufnahmen bietet der Player außerdem Zurückspulen, Vorspulen und Wiedergabegeschwindigkeit. Siehe [Timeline & Wiedergabe](/de/recording/timeline-playback).
 
 ## Erkennungsboxen
@@ -82,7 +84,7 @@ Symbole oben rechts im Player zeigen, wie es um den Stream steht. Fahr mit der M
 
 ## Die Kameraseite
 
-**Kamera öffnen** (oder eine Kamera aus der Liste wählen) öffnet ihre volle Seite: den Live-Player, einen **Aufnahmen**-Tab, eine Liste zum Wechseln zwischen **Kameras**, **Freigaben** für Admins und ein **Zeitleiste**-Panel zum Durchspringen des Materials. Der Player nimmt höchstens die halbe Höhe, ein breites Bild weniger, die Tabs bekommen den Rest. Mit dem Griff zwischen Player und Tabs verteilst du die Höhe zwischen beiden, der Browser merkt sich die Aufteilung, ein Doppelklick auf den Griff setzt sie zurück. Das **Einstellungen**-Zahnrad (Admins) öffnet den [Kamera-Einstellungen](/de/cameras/settings)-Drawer, in dem Quellen, Zonen, PTZ, Erkennung und mehr einer Kamera leben.
+**Kamera öffnen** (oder eine Kamera aus der Liste wählen) öffnet ihre volle Seite: den Live-Player, einen **Aufnahmen**-Tab, eine Liste zum Wechseln zwischen **Kameras**, **Freigaben** für Admins und ein **Zeitleiste**-Panel zum Durchspringen des Materials. Der Player nimmt höchstens die halbe Höhe, ein breites Bild weniger, die Tabs bekommen den Rest. Mit dem Griff zwischen Player und Tabs verteilst du die Höhe zwischen beiden, der Browser merkt sich die Aufteilung, ein Doppelklick auf den Griff setzt sie zurück. Am Handy ziehst du den Player nach unten, um zurückzugehen. Das **Einstellungen**-Zahnrad (Admins) öffnet den [Kamera-Einstellungen](/de/cameras/settings)-Drawer, in dem Quellen, Zonen, PTZ, Erkennung und mehr einer Kamera leben.
 
 Der **Aufnahmen**-Tab listet die Ereignisse der Kamera wie die Seite [Aufnahmen](/de/recording/browsing): Objekte, Sensoren und Alarmgeräusche, bei einer Kamera ohne Objekterkennung auch Bewegung. Der Filter-Button unten rechts grenzt die Liste ein, nach Text, Tag, Konfidenz, Label, den Sensoren und Geräuschen der Kamera sowie Farbe und Typ von Fahrzeugen. Ist ein Label, Sensor oder Geräusch gewählt, zeigt die Liste genau das, etwa **Bewegung**. Jede Kamera behält ihre Auswahl an deinem Konto, Text und Tag werden nicht gespeichert. Der Button darüber schaltet den Zonenfilter ein: Markiere Bereiche im Kamerabild, die Zeitleiste filtert nach derselben Zone.
 

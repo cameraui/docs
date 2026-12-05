@@ -18,6 +18,8 @@ Open any camera to watch it live.
 - **Quality** switches the source resolution (**High**, **Mid**, or **Low Resolution**).
 - **Open camera** opens the full camera page with recordings and the timeline.
 
+On a touch screen a tap shows the controls, they hide again a few seconds after your last touch.
+
 When you review recordings, the player also offers rewind, fast-forward, and playback speed. See [Timeline & playback](/recording/timeline-playback).
 
 ## Detection boxes
@@ -82,7 +84,7 @@ Symbols at the top right of the player tell you about the stream. Hover or tap o
 
 ## The camera page
 
-**Open camera** (or selecting a camera from the list) opens its full page: the live player, a **Recordings** tab, a list to switch between **Cameras**, **Shares** for admins, and a **Timeline** panel for jumping through footage. The player takes up to half the height, a wide picture less, and the tabs get the rest. Drag the handle between the player and the tabs to give either more height; the browser keeps that split, a double-click on the handle resets it. The **Settings** cog (admins) opens the [camera settings](/cameras/settings) drawer, where a camera's sources, zones, PTZ, detection, and more live.
+**Open camera** (or selecting a camera from the list) opens its full page: the live player, a **Recordings** tab, a list to switch between **Cameras**, **Shares** for admins, and a **Timeline** panel for jumping through footage. The player takes up to half the height, a wide picture less, and the tabs get the rest. Drag the handle between the player and the tabs to give either more height; the browser keeps that split, a double-click on the handle resets it. On a phone, pull the player down to go back. The **Settings** cog (admins) opens the [camera settings](/cameras/settings) drawer, where a camera's sources, zones, PTZ, detection, and more live.
 
 The **Recordings** tab lists the camera's events like the [Recordings](/recording/browsing) page: objects, sensors and alarm sounds, and motion too on a camera without object detection. The filter button at its bottom right narrows the list by text, day, confidence, label, the camera's sensors and sounds, and vehicle color and type. With a label, sensor or sound picked, the list shows exactly that, **Motion** for example. Each camera keeps its pick with your account, text and day are not saved. The button above it turns on the zone filter: mark areas on the camera picture, the timeline filters by the same zone.
 

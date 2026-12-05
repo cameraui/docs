@@ -14,7 +14,7 @@ Everything on Home and the room pages is a widget. The widget list groups them:
 - **Cameras.** A camera card.
 - **Actions.** **Pause detection**, **Pause recording**, **Mute notifications** and **Privacy mode** for all cameras or those of the room, and one card with all of them. Each offers its durations, and pausing recording takes a press and hold. Users without admin rights get only **Mute notifications**.
 - **Floor plan.** One card per [floor plan](/cameras/floor-plan) level with its rooms, lights and activity. Only on Home.
-- **Groups.** The devices of a room, a door sensor with its contact and temperature say. Drop a sensor onto another to make a group of your own.
+- **Groups.** The devices of a room, a door sensor with its contact and temperature say. To make a group of your own, hold a sensor over another until it is marked, then let go.
 - **Scenes** and **Devices.** Single sensors as [cards](/sensors/controls#cards). Users without admin rights see them without controls.
 
 On Home, notices, events and actions ask which room they cover. On a room page they cover that room.
@@ -25,7 +25,7 @@ On Home, notices, events and actions ask which room they cover. On a room page t
 
 ## Editing a page
 
-**Edit page** unlocks the page. Drag a widget to move it and its corner handle to resize it, each widget keeps to the sizes it supports. The plus opens **Widgets**: drag one into place or click it to add it at the end, on a phone hold it, then drag. The minus removes a widget, **Arrange** closes the gaps. **Done** saves, the X discards your changes. On the Cameras page you only reorder and remove cards, a removed camera comes back from the widget list.
+**Edit page** unlocks the page. Holding a widget for a moment does the same and picks it up right away, except on controls you hold or drag, like a lock or a dimmer. Drag a widget to move it and its corner handle to resize it, each widget keeps to the sizes it supports. The others make room while you drag. Over a widget it can be grouped with, the two swap once you are past its middle. The plus opens **Widgets**: drag one into place or click it to add it at the end, on a phone hold it, then drag. The minus removes a widget, **Arrange** closes the gaps. **Done** saves, the X discards your changes. On the Cameras page you only reorder and remove cards, a removed camera comes back from the widget list.
 
 The **Page** tab also has **Clear page**, which removes everything while things added later still come, and **Reset page**, which brings back what the page fills by itself.
 
