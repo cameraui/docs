@@ -19,7 +19,7 @@ The Cameras page lists devices that have been **discovered**, ready for you to a
 
 A plugin also tells camera.ui whether a camera runs on battery, streams through a cloud or is a doorbell, and the dialog starts from that.
 
-The eye icon hides a device; **Show hidden devices** brings it back.
+**Hide** in a device's menu hides it, **Show hidden devices** brings it back. The dots at the bottom right select in both lists, to remove several adopted cameras or hide several discovered devices at once.
 
 <Shot src="/img/cameras/discovered-devices.png" alt="Cameras page with discovered devices" />
 <Shot src="/img/cameras/connect-dialog.png" alt="Connect dialog with username and password" />

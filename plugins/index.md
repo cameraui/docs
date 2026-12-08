@@ -31,7 +31,7 @@ The gear button next to the search bar holds two settings, both off by default:
 - **Beta versions.** Shows pre-release versions in the version picker and offers beta releases as updates.
 - **Allow plugin build scripts.** Lets plugins run install scripts and native builds while installing or updating. Only turn this on for plugins you trust.
 
-The button next to the plus switches to a compact **table view** with status, version and actions per row; your choice is remembered.
+The button next to the gear at the top switches to a compact **table view** with status, version and actions per row; your choice is remembered.
 
 Installs, updates and uninstalls run through a server-side queue, two at a time. Every open browser sees the queue, whoever started it.
 
@@ -39,7 +39,7 @@ Each plugin runs in its own process, so a crashing plugin doesn't take down the 
 
 ### Managing several at once
 
-The select button works in both views: update, enable, disable or uninstall several plugins in one step.
+The dots at the bottom right work in both views: update, enable, disable or uninstall several plugins in one step.
 
 ## Installing a plugin
 

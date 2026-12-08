@@ -16,7 +16,7 @@ Once a camera has [sensors set up](/sensors/setup), you can see their state and 
 
 ## Cards
 
-A card shows a sensor's state, and a tap does the main thing: switch a light, run a scene, start a robot. The card's icon opens the full view with what the card has no room for, such as color, modes, presets and the recent history. Read-only sensors and doorbells open the full view on a tap. Point at the history in the full view, or tap it on a phone, to see the value at that time.
+A card shows a sensor's state, and a tap does the main thing: switch a light, run a scene, start a robot. The card's icon opens the full view with what the card has no room for, such as color, modes, presets and the recent history. Read-only sensors and doorbells open the full view on a tap. On Home, a right-click on a card opens **Details** for the full view and **History**. Point at the history in the full view, or tap it on a phone, to see the value at that time.
 
 Swipe across a card to set a level where the device has one: brightness, position, speed, a target temperature or humidity, the volume of a media player. The full width of the card covers the whole range.
 

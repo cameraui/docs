@@ -31,7 +31,7 @@ Der Zahnrad-Button neben der Suchleiste enthält zwei Einstellungen, beide stand
 - **Beta-Versionen.** Zeigt Vorabversionen in der Versionsauswahl und bietet Beta-Releases als Updates an.
 - **Plugin-Build-Skripte erlauben.** Lässt Plugins beim Installieren oder Aktualisieren Install-Skripte und native Builds ausführen. Nur für Plugins aktivieren, denen du vertraust.
 
-Der Button neben dem Plus wechselt zu einer kompakten **Tabellenansicht** mit Status, Version und Aktionen pro Zeile; deine Wahl bleibt erhalten.
+Der Button neben dem Zahnrad oben wechselt zu einer kompakten **Tabellenansicht** mit Status, Version und Aktionen pro Zeile; deine Wahl bleibt erhalten.
 
 Installationen, Updates und Deinstallationen laufen über eine Warteschlange auf dem Server, zwei gleichzeitig. Jeder offene Browser sieht die Warteschlange, egal wer sie gestartet hat.
 
@@ -39,7 +39,7 @@ Jedes Plugin läuft in einem eigenen Prozess, ein abstürzendes Plugin reißt al
 
 ### Mehrere auf einmal verwalten
 
-Der Auswahl-Button funktioniert in beiden Ansichten: mehrere Plugins in einem Schritt aktualisieren, aktivieren, deaktivieren oder deinstallieren.
+Die Punkte unten rechts funktionieren in beiden Ansichten: mehrere Plugins in einem Schritt aktualisieren, aktivieren, deaktivieren oder deinstallieren.
 
 ## Ein Plugin installieren
 

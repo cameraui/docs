@@ -50,7 +50,7 @@ A [device](/sensors/#devices) shows as one row with its sensor count, the arrow 
 
 The same sensor on several cameras, like the face or plate sensor of a detection plugin or the siren of a camera plugin, is one row with the number of cameras. Click it to list the cameras, then click a camera for that sensor's settings. The dot shows the worst state among them.
 
-**Discovered** lists what plugins found, with name, ID, type, room and plugin. Nothing is adopted on its own: a plugin like Home Assistant offers everything it understands and leaves the choice to you. Adopting one sensor asks for its name, room, cameras and whether it is exposed, adopting a device for its name, room and exposure. The room from the plugin is already picked, and a room camera.ui doesn't have yet is created when you add it. Sensors adopted many at once via the select button skip these settings and take their room from the plugin. Adopted sensors move into the list above. A device found by a plugin is one row: adopting it adopts all its sensors, the arrow lists them to adopt one at a time, and in select mode single sensors can be unticked. The eye button hides a sensor you don't want, selection mode hides several at once, **Show hidden sensors** brings them back. Hidden sensors belong to your account. **Rescan** asks the plugins again; the list also refreshes by itself while the page is open.
+**Discovered** lists what plugins found, with name, ID, type, room and plugin. Nothing is adopted on its own: a plugin like Home Assistant offers everything it understands and leaves the choice to you. Adopting one sensor asks for its name, room, cameras and whether it is exposed, adopting a device for its name, room and exposure. The room from the plugin is already picked, and a room camera.ui doesn't have yet is created when you add it. Sensors adopted many at once skip these settings and take their room from the plugin. Adopted sensors move into the list above. A device found by a plugin is one row: adopting it adopts all its sensors, the arrow lists them to adopt one at a time, and in select mode single sensors can be unticked. **Hide** in a row's menu hides a sensor you don't want, **Show hidden sensors** brings it back. Hidden sensors belong to your account. The dots at the bottom right select in both lists, to adopt or hide several discovered sensors at once, or to delete or group adopted ones. **Rescan** asks the plugins again; the list also refreshes by itself while the page is open.
 
 <Shot src="/img/sensors/sensors-page.png" alt="Sensors page listing all sensors" />
 
@@ -64,7 +64,7 @@ Click a row to edit the sensor:
 
 A virtual sensor also has its capabilities and its device here, see [Virtual sensors](/sensors/virtual). Controllable sensors can also be operated right in this dialog.
 
-Row actions:
+In a row's menu:
 
 - **History.** The sensor's recorded changes of the last 24 hours, the last 7 days or all of them, as a chart: a line for each reading, a colored band for each state. Point at the chart, or drag a finger along it, to read every value at that moment. The list button shows the changes one by one.
 - **Delete sensor.** Any adopted or virtual sensor, connected or not. Only a camera's own hardware sensors cannot be deleted while their camera is connected, they would come back with it.[^delete]

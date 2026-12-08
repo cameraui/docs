@@ -67,7 +67,7 @@ Set your own value when the recordings share a disk with other data, otherwise t
 
 ## Footage from removed cameras
 
-When you remove a camera, **Delete recordings and events too** in the confirmation deletes its recordings and all its events, favorites included. Without it, or when you unassign the NVR from a camera, its recordings stay on disk. They still count towards **Max Storage** and are aged out and cleaned up like an active camera's. The **Camera Storage** table below keeps listing them, a removed camera as **Removed camera**, and **Delete recordings** in its row deletes them.
+When you remove a camera, **Delete recordings and events too** in the confirmation deletes its recordings and all its events, favorites included. Without it, or when you unassign the NVR from a camera, its recordings stay on disk. They still count towards **Max Storage** and are aged out and cleaned up like an active camera's. The **Camera Storage** table below keeps listing them, a removed camera as **Removed camera**, and **Delete recordings** in the menu of its row deletes them.
 
 To keep that footage, put an empty file named `.cameraui-keep` into the camera's folder in your recordings directory. camera.ui then leaves the folder alone: not counted, not aged out, not touched when space runs low.[^keepmarker]
 
@@ -81,7 +81,7 @@ To keep that footage, put an empty file named `.cameraui-keep` into the camera's
 
 The dot in front of each camera shows its recording state: green while it records, blue while a camera in Event or Ad-hoc mode waits for the next event, orange when your plan has no [camera slot](/recording/#camera-slots) left for it, yellow while its recording is paused, by you, by privacy mode or because the camera is disabled, grey when recording is off. Red means it should record and doesn't: the camera or all its recorded streams are unreachable, or recording has paused.
 
-Once recording is off for a camera, **Delete recordings** at the end of its row removes its recordings. Turn on **Delete events too** to remove all its events as well, favorites included, otherwise they stay without footage. What is recorded after you confirm stays.
+Once recording is off for a camera, **Delete recordings** in the menu of its row removes its recordings. Turn on **Delete events too** to remove all its events as well, favorites included, otherwise they stay without footage. What is recorded after you confirm stays.
 
 A warning that the storage volume is small means it has little room for recordings, so they rotate out quickly. Usually the larger disk you meant to use isn't mounted, so check the storage path. Separate warnings appear when free space drops below 8% and once recording has paused for lack of space.
 

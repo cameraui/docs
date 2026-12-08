@@ -16,7 +16,7 @@ Sobald eine Kamera [eingerichtete Sensoren](/de/sensors/setup) hat, siehst du ih
 
 ## Karten
 
-Eine Karte zeigt den Zustand eines Sensors, und ein Tipp erledigt das Wichtigste: ein Licht schalten, eine Szene ausführen, einen Roboter starten. Das Symbol der Karte öffnet die große Ansicht mit allem, wofür die Karte keinen Platz hat, etwa Farbe, Modi, Vorlagen und den Verlauf der letzten Zeit. Read-only-Sensoren und Türklingeln öffnen die große Ansicht schon per Tipp. Zeig in der großen Ansicht auf den Verlauf, oder tipp am Handy darauf, um den Wert zu dem Zeitpunkt zu sehen.
+Eine Karte zeigt den Zustand eines Sensors, und ein Tipp erledigt das Wichtigste: ein Licht schalten, eine Szene ausführen, einen Roboter starten. Das Symbol der Karte öffnet die große Ansicht mit allem, wofür die Karte keinen Platz hat, etwa Farbe, Modi, Vorlagen und den Verlauf der letzten Zeit. Read-only-Sensoren und Türklingeln öffnen die große Ansicht schon per Tipp. Auf Home öffnet ein Rechtsklick auf eine Karte **Details** für die große Ansicht und **Verlauf**. Zeig in der großen Ansicht auf den Verlauf, oder tipp am Handy darauf, um den Wert zu dem Zeitpunkt zu sehen.
 
 Wisch über eine Karte, um einen Wert einzustellen, wo das Gerät einen hat: Helligkeit, Position, Geschwindigkeit, eine Zieltemperatur oder Zielfeuchte, die Lautstärke eines Mediaplayers. Die volle Breite der Karte deckt den ganzen Bereich ab.
 

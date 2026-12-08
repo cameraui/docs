@@ -19,7 +19,7 @@ Die Kameras-Seite listet Geräte, die **entdeckt** wurden und bereit zum Hinzuf�
 
 Ein Plugin teilt camera.ui außerdem mit, ob eine Kamera mit Akku läuft, über eine Cloud streamt oder eine Klingel ist, und der Dialog startet damit.
 
-Das Augen-Symbol blendet ein Gerät aus, **Ausgeblendete Geräte anzeigen** holt es zurück.
+**Ausblenden** im Menü eines Geräts blendet es aus, **Ausgeblendete Geräte anzeigen** holt es zurück. Die Punkte unten rechts wählen in beiden Listen aus, um mehrere hinzugefügte Kameras auf einmal zu entfernen oder mehrere entdeckte Geräte auszublenden.
 
 <Shot src="/img/cameras/discovered-devices.png" alt="Kameras-Seite mit entdeckten Geräten" />
 <Shot src="/img/cameras/connect-dialog.png" alt="Verbinden-Dialog mit Benutzername und Passwort" />

@@ -45,19 +45,21 @@ Faces that don't match anyone enrolled collect under **Unknown Faces**, grouped 
 - **Assign a group** to a person to enroll everyone in it at once, or assign a single face.
 - **Discard** groups or faces you don't care about, or clear all ungrouped faces.
 
+Each face, group and person card also has these actions in its menu.
+
 ## Correcting a recognition
 
 When an event names the wrong person, open that face picture on its recording card, pick **Correct person** in the dots menu and assign the right name, or **Mark as unknown**. Only this face changes: other faces in the recording keep their names, even when they carry the same one. The crop is added to that person so recognition gets it right next time, unless it shows no clear face: then only the name changes. The dialog says so beforehand, and warns when the crop is only partly visible or already filed under someone else. Admins only.
 
 ## Deleting a person
 
-**Delete Person** removes their pictures and takes their name out of everything recorded so far. Their faces in events turn unknown and no face search finds them anymore, descriptions and episodes say "Person" instead of the name. This runs in the background and goes on after a restart. Events and footage stay. Someone enrolled under the same name later starts clean.
+**Delete Person**, in the person's window or in the menu of their card, removes their pictures and takes their name out of everything recorded so far. Their faces in events turn unknown and no face search finds them anymore, descriptions and episodes say "Person" instead of the name. This runs in the background and goes on after a restart. Events and footage stay. Someone enrolled under the same name later starts clean.
 
 ## Ignoring a face
 
 Ignore a face you never want to see again (a passing stranger, the mail carrier) and camera.ui stops collecting it.
 
-- **Ignore a face or a whole group.** Unknown faces and groups each have an ignore button; selection mode ignores several at once.
+- **Ignore a face or a whole group.** Unknown faces have an ignore button, a group has **Ignore group** in its menu; selection mode ignores several at once.
 - **New sightings are dropped.** Once someone is ignored, their later shots don't come back as unknown faces.
 - **Ignored faces sit in their own list.** They collect under **Ignored Faces** at the bottom of the Unknown Faces section.
 - **Restore to undo.** **Restore** puts an ignored face back among the unknown faces. New sightings of that person come back once none of their other pictures is still ignored.
@@ -83,7 +85,7 @@ To try a model, open the AI backend's page and its **Face Recognition** tab: dro
 
 ## Rescanning
 
-After enrolling someone new, select **Rescan existing events** to re-check past recordings and tag them with the newly known face.
+After enrolling someone new, select **Rescan existing events**, the arrow button at the top right, to re-check past recordings and tag them with the newly known face.
 
 ## Next steps
 

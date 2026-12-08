@@ -25,7 +25,7 @@ Auf **Zuhause** fragen Hinweise, Ereignisse und Aktionen, welchen Raum sie abdec
 
 ## Eine Seite bearbeiten
 
-**Seite bearbeiten** entsperrt die Seite. Hältst du ein Widget einen Moment, passiert dasselbe und du hast es gleich am Finger, außer bei Steuerungen, die du hältst oder ziehst, etwa einem Schloss oder einem Dimmer. Zieh ein Widget, um es zu verschieben, und seinen Griff in der Ecke, um die Größe zu ändern, jedes Widget hält sich an die Größen, die es kann. Ziehst du es auf ein anderes Widget, nimmt es dessen Platz ein. In einer Reihe rücken die dazwischen weiter, wie in einer Liste, aus einer anderen Reihe rutscht das andere nach unten. Über einem Widget, mit dem es eine Gruppe bilden kann, nimmt es den Platz erst ein, wenn du über dessen Mitte hinaus bist. Das Plus öffnet **Widgets**: zieh eines an seinen Platz oder klick es an, dann kommt es ans Ende, am Handy erst halten, dann ziehen. Das Minus entfernt ein Widget, **Anordnen** schließt die Lücken. **Fertig** speichert, das X verwirft deine Änderungen. Auf der Seite Kameras ordnest und entfernst du nur Karten, eine entfernte Kamera holst du aus der Widget-Liste zurück.
+Der Stift unten rechts (**Seite bearbeiten**) entsperrt die Seite. Hältst du ein Widget einen Moment, passiert dasselbe und du hast es gleich am Finger, außer bei Steuerungen, die du hältst oder ziehst, etwa einem Schloss oder einem Dimmer. Zieh ein Widget, um es zu verschieben, und seinen Griff in der Ecke, um die Größe zu ändern, jedes Widget hält sich an die Größen, die es kann. Ziehst du es auf ein anderes Widget, nimmt es dessen Platz ein. In einer Reihe rücken die dazwischen weiter, wie in einer Liste, aus einer anderen Reihe rutscht das andere nach unten. Über einem Widget, mit dem es eine Gruppe bilden kann, nimmt es den Platz erst ein, wenn du über dessen Mitte hinaus bist. Das Plus öffnet **Widgets**: zieh eines an seinen Platz oder klick es an, dann kommt es ans Ende, am Handy erst halten, dann ziehen. Das Minus entfernt ein Widget, **Anordnen** schließt die Lücken. **Fertig** in der Leiste unten speichert, das Kreuz links daneben (**Verwerfen**) verwirft deine Änderungen. Auf der Seite Kameras ordnest und entfernst du nur Karten, eine entfernte Kamera holst du aus der Widget-Liste zurück.
 
 Im Tab **Seite** stehen außerdem **Seite leeren**, das alles entfernt, während später Hinzugekommenes trotzdem erscheint, und **Seite zurücksetzen**, das zurückholt, was die Seite von selbst füllt.
 
@@ -33,11 +33,11 @@ Im Tab **Seite** stehen außerdem **Seite leeren**, das alles entfernt, während
 
 ## Profile
 
-Ein Profil ist ein ganzer Satz Seiten. **Standard** gilt, wenn kein anderes Profil passt. Ein neues Profil beginnt leer oder als Kopie, und **Automatisch zeigen** gibt ihm eine Regel: Hoch- oder Querformat, ein Bereich für Breite oder Höhe. **Dieses Fenster übernehmen** trägt die Größe des aktuellen Fensters ein. Der Profil-Button wählt **Automatisch**, das den Regeln folgt, oder behält ein Profil auf diesem Gerät.
+Ein Profil ist ein ganzer Satz Seiten. **Standard** gilt, wenn kein anderes Profil passt. Ein neues Profil beginnt leer oder als Kopie, und **Automatisch zeigen** gibt ihm eine Regel: Hoch- oder Querformat, ein Bereich für Breite oder Höhe. **Dieses Fenster übernehmen** trägt die Größe des aktuellen Fensters ein. Der Profil-Button, am Handy unten rechts, wählt **Automatisch**, das den Regeln folgt, oder behält ein Profil auf diesem Gerät.
 
 ## Kioskmodus
 
-Der Vollbild-Button schaltet den **Kioskmodus** ein: die Startseite ohne die Menüs und Leisten der App und ohne Bearbeiten, gedacht für ein Tablet an der Wand. Das Gerät behält ihn, bis du ihn mit demselben Button beendest. `https://<server>/home?kiosk=1` schaltet ihn beim Öffnen ein, `?kiosk=0` aus. In der iOS- und Android-App verschwindet auch die Statusleiste.
+Der Vollbild-Button schaltet den **Kioskmodus** ein, am Handy sitzt er unten rechts: die Startseite ohne die Menüs und Leisten der App und ohne Bearbeiten, gedacht für ein Tablet an der Wand. Das Gerät behält ihn, bis du ihn mit dem Button unten rechts beendest. `https://<server>/home?kiosk=1` schaltet ihn beim Öffnen ein, `?kiosk=0` aus. In der iOS- und Android-App verschwindet auch die Statusleiste.
 
 ## Nächste Schritte
 

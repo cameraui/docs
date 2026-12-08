@@ -10,20 +10,22 @@ Camview zeigt mehrere Kameras gleichzeitig in einem Raster.
 
 ## Ein Layout erstellen
 
-1. Öffne **Camview** und wähle das Plus (**Neue Ansicht**).
+1. Öffne **Camview**, öffne oben links das Ansichtsmenü und wähle **Neue Ansicht**. Vor deiner ersten Ansicht gibt es das Menü noch nicht, dann startet sie das Plus unten rechts.
 2. Gib der Ansicht einen Namen und wähle eine Rastergröße, von einer einzelnen Kamera bis zu 64 in einem 8x8-Raster.
 3. Wähle **Weiter** und fülle die leeren Plätze, wie unten beschrieben.
 
+Im Ansichtsmenü wechselst du auch zwischen deinen Ansichten, **Ansicht löschen** dort entfernt die offene.
+
 ## Eine Ansicht bearbeiten
 
-Der Stift in der oberen Leiste bearbeitet die offene Ansicht direkt an Ort und Stelle. Die Kacheln bleiben, wo sie sind, und zeigen ein Standbild, leere Plätze erscheinen als gestrichelte Umrisse, und auf einem breiten Bildschirm fährt rechts die Kameraliste herein. **Speichern** übernimmt deine Änderungen, **Abbrechen** verwirft sie.
+Der Stift unten rechts bearbeitet die offene Ansicht direkt an Ort und Stelle. Hältst du eine Kachel kurz gedrückt, mit dem Finger oder der Maus, beginnt das Bearbeiten ebenfalls und du kannst die Kachel gleich ziehen. Die Kacheln bleiben, wo sie sind, und zeigen ein Standbild, leere Plätze erscheinen als gestrichelte Umrisse. Das Plus unten rechts öffnet und schließt die Kameraliste, auf dem Handy kommt sie von unten. Der Haken (**Fertig**) in der Leiste unten übernimmt deine Änderungen, das Kreuz links daneben (**Verwerfen**) verwirft sie.
 
-- **Kameras hinzufügen.** Zieh eine Kamera aus der Liste auf einen leeren Platz. **Alle Kameras hinzufügen** unter der Liste füllt jeden leeren Platz, und gibt es nichts mehr hinzuzufügen, heißt der Knopf **Alle Kameras entfernen**. Auf einem schmalen Bildschirm tippst du auf das Plus in einem leeren Platz, beide Knöpfe und ein Plus für eine einzelne Kamera schweben dort unten rechts.
+- **Kameras hinzufügen.** Zieh eine Kamera aus der Liste auf einen leeren Platz, oder klick sie an, dann kommt sie auf den nächsten freien Platz. Auf einer Kamera abgelegt, ersetzt sie deren Kachel. Das Plus in einem leeren Platz wählt eine Kamera für diesen Platz. Unter **Ansicht** in der Liste füllt **Alle Kameras hinzufügen** jeden leeren Platz, daneben stehen **Alle Kameras entfernen** und **Rastergröße ändern**.
 - **Verschieben und tauschen.** Zieh eine Kachel auf einen anderen Platz, auf Handy und Tablet nachdem du sie kurz gehalten hast. Ein gestrichelter Rahmen zeigt, wo sie landet, und die Kachel dort rückt auf den Platz deiner Kachel. Auf einem leeren Platz zieht die Kamera um, auf einer anderen Kamera tauschen die beiden Platz und Größe.
 - **Freie Stellen.** Am Computer kannst du eine Kamera auch auf eine freie Stelle im Raster ziehen. Eine platzierte Kamera zieht mit ihrer Größe dorthin, eine aus der Liste bekommt einen neuen Platz.
 - **Größe ändern.** Am Computer ziehst du eine Kachel an ihrer unteren rechten Ecke. Kacheln im Weg rutschen nach unten und machen Platz.
-- **Plätze entfernen und hinzufügen.** Das Minus in der Ecke einer Kamera nimmt sie aus der Ansicht und lässt einen leeren Platz zurück. Das Kreuz entfernt einen leeren Platz, **Platz hinzufügen** unten rechts legt einen an der ersten freien Stelle an, bei vollem Raster darunter.
-- **Automatisch anordnen** in der oberen Leiste entfernt die leeren Plätze und schiebt die Kacheln lückenlos zusammen. **Seitenverhältnisse anpassen** entfernt sie ebenfalls und bringt jede Kachel auf das Seitenverhältnis ihrer Kamera.
+- **Plätze entfernen und hinzufügen.** Das Minus in der Ecke einer Kamera nimmt sie aus der Ansicht und lässt einen leeren Platz zurück. Das Kreuz entfernt einen leeren Platz. **Leerer Platz** oben in der Kameraliste legt einen an der ersten freien Stelle an, bei vollem Raster darunter. Am Computer kannst du ihn auch auf eine freie Stelle im Raster ziehen.
+- **Automatisch anordnen** unten rechts entfernt die leeren Plätze und schiebt die Kacheln lückenlos zusammen. **Seitenverhältnisse anpassen** unter **Ansicht** in der Liste entfernt sie ebenfalls und bringt jede Kachel auf das Seitenverhältnis ihrer Kamera.
 
 Auf dem Handy liegen die Kameras in einer Spalte, dort ändert Verschieben die Reihenfolge, und Größe ändern und Seitenverhältnisse anpassen gibt es nicht. Die Ansicht selbst wird in deinem Konto gespeichert. Ihre Anordnung bleibt in dem Browser, in dem du sie erstellt hast, und Handy und Computer behalten jeweils ihre eigene.
 
@@ -36,7 +38,7 @@ Beim Bearbeiten einer Ansicht stellt der Optionen-Knopf oben rechts an einer Kam
 
 Snapshot-Kacheln nutzen die [Snapshots](/de/cameras/home#snapshots-und-wie-sie-sich-aktualisieren) der Kamera und fragen erst nach einem neuen, wenn der letzte älter als ihre Zeit ist. Eine Kamera auf **Nur auf Anfrage** behält ihr Bild.
 
-Um viele Kacheln auf einmal einzustellen, wähle unten rechts **Kameras auswählen**, tippe die Kameras an und wähle für alle einen Aktivitätsmodus oder ein Bild, oder nimm sie aus der Ansicht.
+Um viele Kacheln auf einmal einzustellen, tippe auf die Punkte über dem Stift, dann auf die Kameras, und wähle für alle einen Aktivitätsmodus oder ein Bild, oder nimm sie aus der Ansicht. Die Ansicht speichert sofort.
 
 ## Mehrere Kameras in einer Kachel
 
@@ -72,7 +74,7 @@ Eine Leiste unten im Raster steuert alle Kameras der Ansicht gemeinsam. Mit dem 
 
 Bei einer vergrößerten Kachel gelten Auflösung, Streaming-Modus, Ton und Mikrofon nur für diese Kamera.
 
-Der Pfeil am rechten Ende klappt die Leiste zu einem Button in der Ecke zusammen. Ein Klick auf den Button holt die Leiste zurück. Im Vollbild ist die Leiste zunächst ausgeblendet, der Button neben dem Beenden-Button blendet sie ein und aus. Der Timeline-Button daneben holt die Timeline unter das Raster.
+**Steuerung einblenden** oben in der Kopfleiste blendet die Leiste ein und aus, anfangs ist sie ausgeblendet. Am Handy machen die schwebenden Knöpfe ihr Platz. Im Vollbild bleibt die Leiste, wie sie war, dort blendet der Button neben dem Beenden-Button sie ein und aus. Der Timeline-Button daneben holt die Timeline unter das Raster.
 
 ## Was eine Kamera gerade sieht
 
@@ -92,7 +94,7 @@ Mit nur einer Kamera in der Ansicht oder einer vergrößerten Kachel hat die Tim
 
 ## Objekte im Raster suchen
 
-Stell die Zeitleiste des Rasters auf **Suche** oder drück <kbd>F</kbd>. Dann lässt sich auf jeder Kachel wählen, jede wird für sich festgehalten, während die anderen weiterlaufen, und die Treffer aller Auswahlen bilden eine Liste. Die Kachel einer Kamera ohne Objekterkennung zeigt **Keine Objekterkennung**. Scrubben holt jede festgehaltene Kachel an den neuen Moment. Eine Kachel im Vollbild hat **Suche** in ihrer eigenen Zeitleiste, ein Treffer einer anderen Kamera öffnet diese Kamera. Siehe [Objekt suchen](/de/detection/find-object#ein-objekt-wählen).
+**Objekt suchen** in der oberen Leiste öffnet die Zeitleiste des Rasters auf **Suche**, genauso wie die Zeitleiste selbst auf **Suche** zu stellen oder <kbd>F</kbd> zu drücken. Der Knopf leuchtet, solange die Suche offen ist. Ein weiterer Klick beendet die Suche: Die Kacheln laufen weiter und die Zeitleiste ist wieder so wie vorher. Dann lässt sich auf jeder Kachel wählen, jede wird für sich festgehalten, während die anderen weiterlaufen, und die Treffer aller Auswahlen bilden eine Liste. Die Kachel einer Kamera ohne Objekterkennung zeigt **Keine Objekterkennung**. Scrubben holt jede festgehaltene Kachel an den neuen Moment. Eine Kachel im Vollbild hat **Suche** in ihrer eigenen Zeitleiste, ein Treffer einer anderen Kamera öffnet diese Kamera. Siehe [Objekt suchen](/de/detection/find-object#ein-objekt-wählen).
 
 ## Leistung
 

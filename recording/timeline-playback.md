@@ -13,7 +13,7 @@ Each camera's **timeline** scrubs through its recorded footage, with marks where
 - **Scrub** along the timeline. Scrubbing uses the low-resolution stream.
 - **Play and pause**, skip 30 seconds back or forward, and change the **speed** between 0.25x and 8x. When the connection or the device cannot keep a high speed, playback switches to the low-resolution recording until you slow down again.
 - **Find an object.** Admins only. Open **Find**, tap a person or a vehicle in the picture, and get the moments that show it. See [Find an object](/detection/find-object).
-- **Event marks** show a thumbnail. Click one, or a full event bar, to play from where it began.
+- **Event marks** show a thumbnail. Click one, or a full event bar, to play from where it began. On a computer, hovering a thumbnail plays a larger preview next to it, with its time span. On a phone or tablet, hold it: the preview plays above **Jump to event**.
 - **Motion, sounds, sensors and line crossings** within an event show as small dots, each where it began. Dots too close together for the zoom become one with a count next to its icon. Hover a dot to see what it was and when, click it to jump there.
 - **Rings and alarms.** A doorbell press, siren, security system, contact event or alarm sound shows as a full event bar with its own icon and a snapshot, even when the camera saw nothing. A ring during a running motion event appears right away, not after the motion ends.
 - **Filter, Export and Delete recordings** sit behind the arrow button in a corner of the timeline. A dot on the arrow means a filter is on, **Reset filters** at the top of the filter puts it back to the defaults.
@@ -43,7 +43,7 @@ When an outage has phases (the high stream goes first, the rest follows, one com
 
 ## Timeline, detections and find
 
-The panel switches between its views: **Timeline**, **Detections** and, for admins with the NVR plugin, **Find** for the [object search](/detection/find-object), with the number of matches next to it. **Detections** lists what was detected: day, time, duration, a preview image and icons for the detected types. Click an entry to jump to it. Playback runs from one entry to the next, and a detection shorter than 5 seconds plays for 5 seconds.
+The panel switches between its views: **Timeline**, **Detections** and, for admins with the NVR plugin, **Find** for the [object search](/detection/find-object), with the number of matches next to it. **Detections** lists what was detected: day, time, duration, a preview image and icons for the detected types. Click an entry to jump to it, hover it to play its preview in place, or hold it on a phone or tablet like a timeline thumbnail. Playback runs from one entry to the next, and a detection shorter than 5 seconds plays for 5 seconds.
 
 Above the vertical timeline the views are a switch, in the strip below the picture icons in its top row. A narrow strip shows only the icon of the current view, tap it for the others. On a phone, dots at the bottom of the timeline show the view, tap one or swipe sideways.
 

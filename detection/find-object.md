@@ -11,7 +11,7 @@ Open **Find** in the timeline, tap a person or a vehicle in the picture, and cam
 While the **Find** view of the [timeline](/recording/timeline-playback#timeline-detections-and-find) is open, every picture can be picked. A tap or a click freezes the picture at that frame, pauses the player and picks the object at that spot with the detection assigned to the camera. Outlines then mark every person and vehicle in the frozen picture, and each further tap adds a pick.
 
 - **Find this object** in the player's control bar (in the dots menu on a small player) or <kbd>F</kbd> opens and closes the view. In [Camview](/cameras/camview#find-objects-across-the-grid) <kbd>F</kbd> also opens the grid's timeline.
-- **Press and hold** a picture, with a finger or the mouse, to freeze it and pick from any view, then Find opens.
+- **Press and hold** a picture, with a finger or the mouse, to freeze it and pick from any view, then Find opens. In Camview holding a tile edits the view, there **Find an object** in the top bar opens Find.
 
 A frozen picture plays on with **Continue** at its top, play, going live, a match you open, <kbd>Esc</kbd> or **End search**. The picks stay unless you end the search. Scrubbing the timeline moves a frozen picture to the new moment, so you can pick a better frame of someone who looked away.
 

@@ -22,7 +22,7 @@ The **Console** (in the menu, available to every user) shows the log of the app 
 
 It only collects entries while logging is on. The record button at the bottom right starts and stops it, debug-level entries included.
 
-The **Levels** menu filters by Debug, Log, Info, Warning and Error. **Export / share** saves the output as a text file.
+The **Levels** menu filters by Debug, Log, Info, Warning and Error. The dots above the record button hold **Refresh**, **Copy**, **Export / share** and **Clear**. **Export / share** saves the output as a text file.
 
 For problems with the app, the Console export is the useful thing to attach. For problems with the server, the Logs download.
 

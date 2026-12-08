@@ -13,7 +13,7 @@ Mit der **Zeitleiste** einer Kamera scrubbst du durch ihr aufgenommenes Material
 - **Scrubbe** entlang der Timeline. Zum Scrubben dient der niedrig aufgelöste Stream.
 - **Wiedergabe und Pause**, 30 Sekunden zurück oder vor springen und die **Geschwindigkeit** zwischen 0.25x und 8x ändern. Schafft die Verbindung oder das Gerät eine hohe Geschwindigkeit nicht, wechselt die Wiedergabe auf die Aufnahme in niedriger Auflösung, bis du wieder langsamer stellst.
 - **Objekt suchen.** Nur für Admins. **Suche** öffnen, im Bild auf eine Person oder ein Fahrzeug tippen und die Momente sehen, die es zeigen. Siehe [Objekt suchen](/de/detection/find-object).
-- **Ereignis-Markierungen** zeigen ein Vorschaubild. Ein Klick darauf oder auf eine volle Ereignis-Leiste spielt ab ihrem Beginn.
+- **Ereignis-Markierungen** zeigen ein Vorschaubild. Ein Klick darauf oder auf eine volle Ereignis-Leiste spielt ab ihrem Beginn. Am Computer spielt beim Darüberfahren eine größere Vorschau daneben, mit der Zeitspanne. Am Handy oder Tablet hältst du es gedrückt: Die Vorschau läuft über **Zum Ereignis springen**.
 - **Bewegung, Geräusche, Sensoren und Linienübertritte** innerhalb eines Ereignisses erscheinen als kleine Punkte, jeder dort, wo er begann. Liegen Punkte für die Zoomstufe zu dicht, werden sie zu einem mit der Anzahl neben seinem Icon. Fahr über einen Punkt, um zu sehen, was es war und wann, ein Klick springt dorthin.
 - **Klingeln und Alarme.** Ein Türklingel-Druck, eine Sirene, eine Alarmanlage, ein Kontakt-Ereignis oder ein Alarmgeräusch erscheint als volle Ereignis-Leiste mit eigenem Icon und Vorschaubild, auch wenn die Kamera nichts gesehen hat. Ein Klingeln während eines laufenden Bewegungs-Ereignisses erscheint sofort, nicht erst wenn die Bewegung endet.
 - **Filter, Export und Aufnahmen löschen** liegen hinter dem Pfeil-Button in einer Ecke der Timeline. Ein Punkt am Pfeil zeigt, dass ein Filter aktiv ist, **Filter zurücksetzen** oben im Filter stellt die Standardwerte wieder her.
@@ -43,7 +43,7 @@ Hat ein Ausfall Phasen (erst geht der High-Stream, dann der Rest, dann kommt ein
 
 ## Zeitleiste, Erkennungen und Suche
 
-Das Panel wechselt zwischen seinen Ansichten: **Zeitleiste**, **Erkennungen** und, für Admins mit dem NVR-Plugin, **Suche** für die [Objektsuche](/de/detection/find-object), mit der Zahl der Treffer daneben. **Erkennungen** listet, was erkannt wurde: Tag, Uhrzeit, Dauer, ein Vorschaubild und Icons für die erkannten Typen. Ein Klick auf einen Eintrag springt dorthin. Die Wiedergabe läuft von Eintrag zu Eintrag, eine Erkennung unter 5 Sekunden läuft 5 Sekunden lang.
+Das Panel wechselt zwischen seinen Ansichten: **Zeitleiste**, **Erkennungen** und, für Admins mit dem NVR-Plugin, **Suche** für die [Objektsuche](/de/detection/find-object), mit der Zahl der Treffer daneben. **Erkennungen** listet, was erkannt wurde: Tag, Uhrzeit, Dauer, ein Vorschaubild und Icons für die erkannten Typen. Ein Klick auf einen Eintrag springt dorthin, beim Darüberfahren spielt seine Vorschau direkt im Eintrag, am Handy oder Tablet hältst du ihn gedrückt wie ein Vorschaubild der Zeitleiste. Die Wiedergabe läuft von Eintrag zu Eintrag, eine Erkennung unter 5 Sekunden läuft 5 Sekunden lang.
 
 Über der senkrechten Zeitleiste sind die Ansichten ein Umschalter, im Streifen unter dem Bild Icons in seiner oberen Zeile. Ein schmaler Streifen zeigt nur das Icon der aktuellen Ansicht, ein Tipp darauf zeigt die anderen. Auf dem Handy zeigen Punkte unten in der Zeitleiste die Ansicht, tippe auf einen oder wische seitwärts.
 

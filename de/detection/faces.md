@@ -45,19 +45,21 @@ Gesichter, die zu keiner angelegten Person passen, sammeln sich unter **Unbekann
 - **Weise eine Gruppe** einer Person zu, um alle darin auf einmal anzulegen, oder weise ein einzelnes Gesicht zu.
 - **Verwirf** Gruppen oder Gesichter, die dich nicht interessieren, oder leere alle ungruppierten Gesichter.
 
+Jedes Gesicht, jede Gruppe und jede Personen-Karte hat diese Aktionen auch in ihrem Menü.
+
 ## Eine Erkennung korrigieren
 
 Nennt ein Ereignis die falsche Person, öffne dieses Gesichtsbild auf seiner Aufnahme-Karte, wähl im Punkte-Menü **Person korrigieren** und vergib den richtigen Namen, oder **Als unbekannt markieren**. Nur dieses Gesicht ändert sich: Andere Gesichter der Aufnahme behalten ihren Namen, auch wenn sie denselben tragen. Der Ausschnitt wandert zu dieser Person, damit die Erkennung es beim nächsten Mal richtig macht, außer er zeigt kein klares Gesicht: Dann ändert sich nur der Name. Der Dialog sagt das vorher und warnt, wenn der Ausschnitt nur teilweise sichtbar oder schon bei jemand anderem hinterlegt ist. Nur für Admins.
 
 ## Eine Person löschen
 
-**Person löschen** entfernt ihre Bilder und nimmt ihren Namen aus allem, was bis dahin aufgenommen wurde. Ihre Gesichter in Ereignissen werden unbekannt und keine Gesichtssuche findet sie mehr, Beschreibungen und Episoden sagen "Person" statt des Namens. Das läuft im Hintergrund und geht nach einem Neustart weiter. Ereignisse und Aufnahmen bleiben. Wer später unter demselben Namen angelegt wird, fängt sauber an.
+**Person löschen**, im Fenster der Person oder im Menü ihrer Karte, entfernt ihre Bilder und nimmt ihren Namen aus allem, was bis dahin aufgenommen wurde. Ihre Gesichter in Ereignissen werden unbekannt und keine Gesichtssuche findet sie mehr, Beschreibungen und Episoden sagen "Person" statt des Namens. Das läuft im Hintergrund und geht nach einem Neustart weiter. Ereignisse und Aufnahmen bleiben. Wer später unter demselben Namen angelegt wird, fängt sauber an.
 
 ## Ein Gesicht ignorieren
 
 Ignorierst du ein Gesicht, das du nie wieder sehen willst (ein vorbeigehender Fremder, der Postbote), sammelt camera.ui es nicht mehr.
 
-- **Ein Gesicht oder eine ganze Gruppe ignorieren.** Unbekannte Gesichter und Gruppen haben je einen Ignorieren-Button; im Auswahlmodus ignorierst du mehrere auf einmal.
+- **Ein Gesicht oder eine ganze Gruppe ignorieren.** Unbekannte Gesichter haben einen Ignorieren-Button, eine Gruppe hat **Gruppe ignorieren** in ihrem Menü; im Auswahlmodus ignorierst du mehrere auf einmal.
 - **Neue Sichtungen werden verworfen.** Ist jemand ignoriert, tauchen spätere Aufnahmen nicht wieder als unbekannte Gesichter auf.
 - **Ignorierte Gesichter liegen in einer eigenen Liste.** Sie sammeln sich unter **Ignorierte Gesichter** am Ende des Bereichs Unbekannte Gesichter.
 - **Wiederherstellen zum Rückgängigmachen.** **Wiederherstellen** legt ein ignoriertes Gesicht zurück zu den unbekannten Gesichtern. Neue Sichtungen der Person kommen wieder, sobald kein anderes Bild von ihr mehr ignoriert ist.
@@ -83,7 +85,7 @@ Zum Ausprobieren eines Modells öffne die Seite des KI-Backends und dort den Rei
 
 ## Erneut scannen
 
-Nachdem du jemanden neu angelegt hast, wähle **Bestehende Events erneut scannen**, um vergangene Aufnahmen erneut zu prüfen und mit dem neu bekannten Gesicht zu markieren.
+Nachdem du jemanden neu angelegt hast, wähle **Bestehende Events erneut scannen**, den Pfeil-Button oben rechts, um vergangene Aufnahmen erneut zu prüfen und mit dem neu bekannten Gesicht zu markieren.
 
 ## Nächste Schritte
 

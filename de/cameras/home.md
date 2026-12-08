@@ -20,7 +20,7 @@ Mit der Startseite öffnet camera.ui. Die Leiste oben enthält ihre Seiten: **Ka
 
 Ein Tipp auf das Bild öffnet die Kamera. Play startet den Livestream auf der Karte, die dann Lautsprecher, Sprechen und Vollbild dazunimmt. Eine deaktivierte Kamera oder eine im [Privatsphäre-Modus](/de/cameras/privacy-mode) zeigt das statt ihres Bildes.
 
-Für Admins öffnen die drei Punkte die Aktionen der Kamera: Einstellungen, Protokoll, Erkennung pausieren, Privatsphäre-Modus, Aufnahme pausieren (mit NVR-Plugin und eingeschalteter Aufnahme) und die Kamera deaktivieren. Pausen von hier haben kein Ende, die [Aktions-Widgets](/de/cameras/home-customize#widgets) bieten Dauern an.
+Für Admins öffnen die drei Punkte oder am Computer ein Rechtsklick die Aktionen der Kamera: Einstellungen, Protokoll, Erkennung pausieren, Privatsphäre-Modus, Aufnahme pausieren (mit NVR-Plugin und eingeschalteter Aufnahme) und die Kamera deaktivieren. Pausen von hier haben kein Ende, die [Aktions-Widgets](/de/cameras/home-customize#widgets) bieten Dauern an.
 
 Eine Karte kann mehrere Kameras zeigen, ausgewählt beim Bearbeiten unter **Kamera-Optionen**. Wische oder ziehe zur Seite, um zu wechseln. **Kameras wechseln** wechselt nach Zeit, **Zu einer Kamera springen** holt die mit Bewegung oder einer Erkennung nach vorn.
 

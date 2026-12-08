@@ -12,21 +12,21 @@ Er ist live: Eine Kamera leuchtet auf, während sie etwas sieht, Sensoren zeigen
 
 ## Zeichnen
 
-Fang mit einer **Ebene** an, eine pro Stockwerk. Sie liegen hinter dem Button oben links.
+Der Stift unten rechts startet das Zeichnen. Fang mit einer **Ebene** an, eine pro Stockwerk. Sie liegen hinter dem Button oben links.
 
-Dann ziehst du Teile aus der Palette auf die Fläche. Am Telefon öffnet der Plus-Button dieselbe Palette.
+Dann ziehst du Teile aus der Palette auf die Fläche. Das Plus unten rechts blendet sie aus und ein, am Telefon öffnet es die Palette.
 
 - **Räume.** Zieh **Neuer Raum** hinein und schieb das Rechteck zurecht. Ein Raum um die Ecke, etwa ein L-förmiger Hof, wird aus mehreren Rechtecken gezeichnet: Zeichne das zweite und setze sein **Gehört zu** auf das erste, dann zählen beide als ein Raum.
 - **Art.** Ein Raum ist **Innen**, **Außen, auf dem Grundstück** oder **Außenwelt**. Das Letzte ist Straße, Gehweg, Nachbargrundstück: Wer von dort kommt, wurde vorher nirgends gesehen, camera.ui sucht dann keine frühere Sichtung. Zeichne das Tor oder den Vorweg dorthin, wo man hereinkommt.
 - **Verbindungen.** Räume, die sich nur eine Wand teilen, sind nicht verbunden. Setz eine **Tür**, einen **Offenen Durchgang** oder eine **Treppe** auf die gemeinsame Wand, schieb sie auf der Wand entlang und zieh an den Punkten die Breite. Zwischen zwei Ebenen ist die Verbindung immer eine Treppe.
 - **Kameras.** Zieh eine Kamera in den Raum, den sie beobachtet, und stell rechts **Blickrichtung**, **Blickwinkel** und **Reichweite** ein. Der Kegel auf dem Plan folgt, und der Raum, in den du sie ziehst, wird ihr Raum in den [Kamera-Einstellungen](/de/cameras/settings). Eine Kamera ohne Raum trägt nichts zum räumlichen Kontext bei.
 - **Sensoren.** Genauso. Ein Kontakt oder ein Schloss, das genau eine Tür meldet, bekommt **Gehört zu Durchgang**, damit sein Zustand als diese Tür gelesen wird und nicht als etwas im Raum. Die eigenen Sensoren einer Kamera, ihr Licht oder ihre Sirene etwa, bleiben im Raum ihrer Kamera und ziehen mit ihr um.
-- **Norden.** Zieh den Kompass, bis er zur Wirklichkeit passt.
+- **Norden.** Zieh den Kompass oben links, bis er zur Wirklichkeit passt.
 - **Notiz.** Räume, Kameras, Sensoren und Verbindungen nehmen je eine freie Notiz für das, was die Zeichnung nicht zeigt. Die KI liest sie mit, wenn sie ein Ereignis beschreibt.
 
 Zentimetergenauigkeit bringt nichts. Räume in ungefähr der richtigen Größe an ungefähr der richtigen Stelle, mit Kameras in die richtige Richtung, reichen.
 
-Änderungen bleiben erst mit **Speichern** erhalten. Hinter dem Punkte-Button liegen Rückgängig, Wiederholen, **Ebene leeren** und **Änderungen verwerfen**. Der Schloss-Button sperrt den Plan, damit beim Verschieben der Ansicht nichts aus Versehen mitwandert.
+Der Haken (**Fertig**) übernimmt deine Änderungen und beendet das Zeichnen, das Kreuz links in der Leiste (**Verwerfen**) verwirft sie. Rückgängig, Wiederholen und **Ebene leeren** sitzen oben rechts im Plan. Der Schloss-Button, beim Zeichnen da, sperrt den Plan, damit beim Verschieben der Ansicht nichts aus Versehen mitwandert.
 
 ## Lesen
 

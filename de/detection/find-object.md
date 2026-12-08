@@ -11,7 +11,7 @@ title: Objekt suchen
 Solange die Ansicht **Suche** der [Zeitleiste](/de/recording/timeline-playback#zeitleiste-erkennungen-und-suche) offen ist, lässt sich in jedem Bild wählen. Ein Tipp oder Klick hält das Bild genau bei diesem Frame fest, pausiert den Player und wählt das Objekt an dieser Stelle mit der Erkennung, die der Kamera zugewiesen ist. Danach markieren Umrisse jede Person und jedes Fahrzeug im festgehaltenen Bild, und jeder weitere Tipp fügt eine Auswahl hinzu.
 
 - **Objekt suchen** in der Steuerleiste des Players (bei einem kleinen Player im Punkte-Menü) oder <kbd>F</kbd> öffnet und schließt die Ansicht. In [Camview](/de/cameras/camview#objekte-im-raster-suchen) öffnet <kbd>F</kbd> auch die Zeitleiste des Rasters.
-- **Halte ein Bild gedrückt**, mit dem Finger oder der Maus, um es aus jeder Ansicht heraus festzuhalten und zu wählen, danach öffnet sich die Suche.
+- **Halte ein Bild gedrückt**, mit dem Finger oder der Maus, um es aus jeder Ansicht heraus festzuhalten und zu wählen, danach öffnet sich die Suche. In Camview bearbeitet Halten die Ansicht, dort öffnet **Objekt suchen** in der oberen Leiste die Suche.
 
 Ein festgehaltenes Bild läuft weiter bei **Weiter** oben im Bild, bei Abspielen, Live, einem geöffneten Treffer, <kbd>Esc</kbd> oder **Suche beenden**. Die Auswahlen bleiben, bis du die Suche beendest. Scrubben in der Zeitleiste holt ein festgehaltenes Bild an den neuen Moment, so lässt sich ein besseres Bild von jemandem wählen, der weggeschaut hat.
 

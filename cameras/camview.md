@@ -10,20 +10,22 @@ Camview shows several cameras at once in a grid.
 
 ## Create a layout
 
-1. Open **Camview** and select the plus (**New View**).
+1. Open **Camview**, open the view menu at the top left and select **New View**. Before your first view there is no menu yet, the plus at the bottom right starts it.
 2. Give the view a name and pick a grid size, from a single camera up to 64 in an 8x8 grid.
 3. Select **Next** and fill the empty places as described below.
 
+The view menu also switches between your views, **Delete view** there removes the open one.
+
 ## Edit a view
 
-The pencil in the top bar edits the open view in place. The tiles stay where they are and show a still picture, empty places show as dashed outlines, and on a wide screen the camera list slides in on the right. **Save** keeps your changes, **Cancel** drops them.
+The pencil at the bottom right edits the open view in place. Holding a tile for a moment, with a finger or the mouse, starts editing too and you can drag the tile right away. The tiles stay where they are and show a still picture, empty places show as dashed outlines. The plus at the bottom right opens and closes the camera list, on a phone it comes up from the bottom. The check (**Done**) in the bar at the bottom keeps your changes, the cross on its left (**Discard**) drops them.
 
-- **Add cameras.** Drag a camera from the list onto an empty place. **Add all cameras** below the list fills every empty place, and when there is nothing left to add it reads **Remove all cameras**. On a narrow screen tap the plus in an empty place, both buttons and a plus for a single camera float at the bottom right.
+- **Add cameras.** Drag a camera from the list onto an empty place, or click it to put it in the next free place. Dropped on a camera, it takes that tile's place. The plus in an empty place picks a camera for that place. Under **View** in the list, **Add all cameras** fills every empty place, next to **Remove all cameras** and **Change grid size**.
 - **Move and swap.** Drag a tile onto another place, on a phone or tablet after holding it for a moment. A dashed outline shows where it lands, and the tile in the way moves over to your tile's place. On an empty place the camera moves there, on another camera the two swap places and each takes the other's size.
 - **Free spots.** On a computer you can also drop a camera on a free spot of the grid. A placed camera moves there with its size, one from the list gets a new place.
 - **Resize.** On a computer, drag a tile by its bottom-right corner. Tiles in the way move down to make room.
-- **Remove and add places.** The minus in a camera's corner takes it out of the view and leaves an empty place. The cross removes an empty place, **Add place** at the bottom right adds one at the first free spot, below the grid when it is full.
-- **Auto-arrange** in the top bar removes the empty places and packs the tiles together. **Fit aspect ratios** removes them as well and sizes each tile to its camera's aspect ratio.
+- **Remove and add places.** The minus in a camera's corner takes it out of the view and leaves an empty place. The cross removes an empty place. **Empty place** at the top of the camera list adds one at the first free spot, below the grid when it is full. On a computer you can also drag it onto a free spot in the grid.
+- **Auto-arrange** at the bottom right removes the empty places and packs the tiles together. **Fit aspect ratios** under **View** in the list removes them as well and sizes each tile to its camera's aspect ratio.
 
 On phones the cameras sit in one column, so moving changes their order, and resizing and fitting aspect ratios aren't there. A view itself is saved to your account. Its arrangement is kept in the browser you made it in, and phones and computers keep their own.
 
@@ -36,7 +38,7 @@ While you edit a view, the options button in a camera's top-right corner sets tw
 
 Snapshot tiles use the camera's own [snapshots](/cameras/home#snapshots-and-how-they-refresh) and only ask for a new one when the last is older than their time. A camera set to **Only on request** keeps its picture.
 
-To set many tiles at once, select **Select cameras** at the bottom right, tap the cameras and pick an activity mode or a picture for all of them, or remove them from the view.
+To set many tiles at once, tap the dots above the pencil, then the cameras, and pick an activity mode or a picture for all of them, or remove them from the view. The view saves right away.
 
 ## Several cameras in one tile
 
@@ -72,7 +74,7 @@ A bar at the bottom of the grid controls every camera in the view together. The 
 
 With a tile expanded, resolution, streaming mode, sound and the microphone act on that camera only.
 
-The arrow at the right end of the bar folds it into a button in the corner. Click that button to bring the bar back. In fullscreen the bar starts hidden, the button next to the exit button shows and hides it. The timeline button there brings the timeline in below the grid.
+**Show controls** in the top bar shows and hides the bar, which starts hidden. On a phone the floating buttons make room for it. In fullscreen the bar stays as it was, the button next to the exit button shows and hides it there. The timeline button there brings the timeline in below the grid.
 
 ## What a camera is seeing
 
@@ -92,7 +94,7 @@ With a single camera in the view, or one tile expanded, the timeline also has **
 
 ## Find objects across the grid
 
-Switch the grid's timeline to **Find** or press <kbd>F</kbd>. Every tile can be picked then, each one freezes on its own while the others keep playing, and the matches of all picks form one list. The tile of a camera without object detection says **No object detection**. A scrub moves every frozen tile to the new moment. A tile in fullscreen has **Find** in its own timeline, a match of another camera opens that camera. See [Find an object](/detection/find-object#picking-an-object).
+**Find an object** in the top bar opens the grid's timeline on **Find**, the same as switching the timeline to **Find** or pressing <kbd>F</kbd>. The button stays lit while Find is open. Another click ends the search: the tiles play on and the timeline is back as it was before. Every tile can be picked then, each one freezes on its own while the others keep playing, and the matches of all picks form one list. The tile of a camera without object detection says **No object detection**. A scrub moves every frozen tile to the new moment. A tile in fullscreen has **Find** in its own timeline, a match of another camera opens that camera. See [Find an object](/detection/find-object#picking-an-object).
 
 ## Performance
 

@@ -12,9 +12,9 @@ Automationen verbinden, was an deinen Kameras passiert, mit Aktionen: Ziehe **No
 
 Ein Ablauf läuft von links nach rechts: Ein **Trigger** startet ihn, optionale **Bedingungen** entscheiden, ob es weitergeht, und **Aktionen** tun etwas. **Hilfsmittel** helfen, Daten zwischen den Schritten weiterzugeben.
 
-Ein neuer Ablauf (**+** auf der Seite **Automatisierungen**) startet leer und deaktiviert.
+Ein neuer Ablauf (**+** auf der Seite **Automatisierungen**) startet leer und deaktiviert. Ein gespeicherter öffnet sich zum Ansehen: der Stift startet das Bearbeiten, **Speichern** übernimmt die Änderungen und das Kreuz verwirft sie. **Aktiviert**, **Ausführen** und **Blueprint exportieren** gehen ohne Bearbeiten.
 
-**Duplizieren** in den Einstellungen eines Nodes kopiert ihn. Am Computer kopiert Strg+C (⌘C am Mac) die ausgewählten Nodes samt Verbindungen, Strg+X schneidet sie aus, und Strg+V fügt sie am Mauszeiger ein, auch in eine andere Automation. Mit gedrückter Umschalttaste ziehst du einen Rahmen um mehrere.
+**Duplizieren** in den Einstellungen eines Nodes kopiert ihn. Am Computer kopiert Strg+C (⌘C am Mac) die ausgewählten Nodes samt Verbindungen, Strg+X schneidet sie aus, und Strg+V fügt sie am Mauszeiger ein, auch in eine andere Automation. Mit gedrückter Umschalttaste ziehst du einen Rahmen um mehrere. Rückgängig, Wiederholen und **Leeren** sitzen oben rechts auf der Arbeitsfläche, Strg+Z (⌘Z) macht ebenfalls rückgängig.
 
 ## Trigger
 
@@ -68,7 +68,7 @@ Ein Tippfehler fällt beim Speichern auf, **Unbekannte Variable** nennt dann die
 
 ## Optionen und Ausführen
 
-Die Toolbar enthält den Namen, **Aktiviert** und drei Verhalten:
+Beim Bearbeiten enthält die Toolbar den Namen, **Aktiviert** und drei Verhalten:
 
 - **Wiederholte Ereignisse ignorieren**, sodass ein Schwung Trigger den Ablauf einmal ausführt.
 - **Auf Abschluss warten**, sodass ein Trigger, der während eines laufenden Durchgangs kommt, verworfen wird.

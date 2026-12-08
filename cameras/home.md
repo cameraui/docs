@@ -20,7 +20,7 @@ Home is where camera.ui opens. The bar at the top holds its pages: **Cameras**, 
 
 A tap on the picture opens the camera. Play starts the live stream on the card, which then adds the speaker, talk and fullscreen. A disabled camera or one in [privacy mode](/cameras/privacy-mode) shows that instead of its picture.
 
-For admins, the three dots open the camera's actions: settings, log, pausing detection, privacy mode, pausing recording (with an NVR plugin and recording on) and disabling the camera. Pauses set here have no end, the [action widgets](/cameras/home-customize#widgets) offer durations.
+For admins, the three dots or a right-click on a computer open the camera's actions: settings, log, pausing detection, privacy mode, pausing recording (with an NVR plugin and recording on) and disabling the camera. Pauses set here have no end, the [action widgets](/cameras/home-customize#widgets) offer durations.
 
 A card can hold several cameras, picked under **Camera options** while you edit. Swipe or drag sideways to switch. **Switch cameras** changes on a timer, **Jump to a camera** brings up the one with motion or a detection.
 

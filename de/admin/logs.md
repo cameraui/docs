@@ -22,7 +22,7 @@ Die **Konsole** (im Menü, für jeden Benutzer verfügbar) zeigt das Log der App
 
 Sie sammelt Einträge nur, solange das Logging läuft. Der Aufnahme-Button unten rechts startet und stoppt es, Debug-Einträge eingeschlossen.
 
-Das Menü **Level** filtert nach Debug, Log, Info, Warnung und Fehler. **Exportieren / teilen** speichert die Ausgabe als Textdatei.
+Das Menü **Level** filtert nach Debug, Log, Info, Warnung und Fehler. Hinter den Punkten über dem Aufnahme-Button liegen **Aktualisieren**, **Kopieren**, **Exportieren / Teilen** und **Leeren**. **Exportieren / Teilen** speichert die Ausgabe als Textdatei.
 
 Bei Problemen mit der App hilft der Konsolen-Export, bei Problemen mit dem Server der Logs-Download.
 

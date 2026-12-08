@@ -12,9 +12,9 @@ Automations connect what happens at your cameras to actions: drag **nodes** onto
 
 A flow runs from left to right: a **trigger** starts it, optional **conditions** decide whether it continues, and **actions** do something. **Utilities** help pass data between steps.
 
-A new flow (**+** on the **Automations** page) starts empty and disabled.
+A new flow (**+** on the **Automations** page) starts empty and disabled. A saved one opens for viewing: the pencil starts editing, **Save** keeps the changes and the cross drops them. **Enabled**, **Run** and **Export blueprint** work without editing.
 
-**Duplicate** in a node's settings copies it. On a computer, Ctrl+C (⌘C on a Mac) copies the selected nodes with their connections, Ctrl+X cuts them, and Ctrl+V pastes them at the pointer, into another automation too. Hold Shift and drag to select several.
+**Duplicate** in a node's settings copies it. On a computer, Ctrl+C (⌘C on a Mac) copies the selected nodes with their connections, Ctrl+X cuts them, and Ctrl+V pastes them at the pointer, into another automation too. Hold Shift and drag to select several. Undo, redo and **Clear** sit at the top right of the canvas, Ctrl+Z (⌘Z) undoes as well.
 
 ## Triggers
 
@@ -68,7 +68,7 @@ A misspelled name is caught on save, with **Unknown variable** naming the one it
 
 ## Options and running
 
-The toolbar holds the name, **Enabled**, and three behaviors:
+While editing, the toolbar holds the name, **Enabled**, and three behaviors:
 
 - **Ignore repeated events**, so a burst of triggers runs the flow once.
 - **Wait for completion**, so a trigger that arrives while a run is still going is dropped.
