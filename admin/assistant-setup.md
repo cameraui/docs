@@ -57,7 +57,7 @@ The **Behavior** card bounds a run:
 - **Model turns per question.** How often the model may call tools and think again before it has to answer. Default 8.
 - **Tool calls per question.** A hard stop against a model stuck in a loop. Default 25.
 - **Context budget.** How much of a long conversation the model sees. An Ollama model without its own context window gets a window of this size plus headroom for the instructions and the answer, at most 32,768 tokens. Ollama reserves memory for the whole window, so lower the budget on small hardware, or enter a larger window in the model dialog if the machine has the memory. Without a window Ollama would use its 4k default and cut off the instructions, and the assistant would then claim it cannot look at your cameras.
-- **Conversations kept per user** and **Pictures kept per conversation.** What the history takes on disk. Older ones go first. Defaults 50 and 24.
+- **Conversations kept per user** and **Pictures kept per conversation.** What the history takes on disk. Older ones go first, pinned conversations stay and don't count. Defaults 50 and 24.
 - **Additional instructions.** Appended to the built-in instructions, for house rules and camera hints, for example which camera points at the street.
 - **Remember facts about users.** Lets the assistant keep facts like names across conversations. On by default, and every user sees and clears their own list in the chat. A model with a window under 16k tokens only remembers what you ask it to remember, nothing it picks up on its own.
 

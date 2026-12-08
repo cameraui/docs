@@ -30,7 +30,7 @@ A recording card, a camera's toolbar and an alert in the [notification list](/no
 
 Hover a message for its actions. A question can be edited and sent again, which discards everything after it. An answer can be regenerated, copied, or deleted together with its question. **Branch from here** copies the conversation up to that point into a new one. A stopped answer, or one cut off at the model's length limit, offers **Continue**. An answer the provider blocked leaves a note instead. You can type the next message while an answer is still running; it waits below the text box and goes out when the answer is done.
 
-In the list of conversations, hold one or right-click it to rename or delete it.
+In the list of conversations, hold one or right-click it to pin, rename or delete it. Pinned conversations stay at the top under **Pinned** and are never removed to make room for new ones.
 
 The sliders button in the text box opens the settings of this conversation. **Instructions** apply to every answer in it, "answer in one sentence" for example, and keep working in long conversations where early messages drop out of what the model sees. **Tools** lists the tool groups (camera.ui, the documentation, web search, one per plugin); a removed group is hidden from the model in this conversation. With more than one model the panel also picks the **Model**, and the conversation keeps it instead of the default. A combination of model, tool groups and instructions can be saved as a **profile**; profiles belong to your account.
 

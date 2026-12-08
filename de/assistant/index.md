@@ -30,7 +30,7 @@ Eine Aufnahme-Karte, die Leiste einer Kamera und ein Alarm in der [Benachrichtig
 
 Fahr über eine Nachricht für ihre Aktionen. Eine Frage lässt sich bearbeiten und neu senden, was alles danach verwirft. Eine Antwort lässt sich neu erzeugen, kopieren oder zusammen mit ihrer Frage löschen. **Ab hier abzweigen** kopiert das Gespräch bis zu dieser Stelle in ein neues. Eine gestoppte oder an der Längengrenze des Modells abgeschnittene Antwort bietet **Weiter**. Blockiert der Anbieter eine Antwort, steht dort ein Hinweis. Du kannst die nächste Nachricht tippen, während eine Antwort noch läuft; sie wartet unter dem Textfeld und geht raus, sobald die Antwort fertig ist.
 
-In der Liste der Gespräche hältst du eines gedrückt oder klickst es mit rechts an, um es umzubenennen oder zu löschen.
+In der Liste der Gespräche hältst du eines gedrückt oder klickst es mit rechts an, um es anzuheften, umzubenennen oder zu löschen. Angeheftete Gespräche stehen oben unter **Angeheftet** und werden nie entfernt, um Platz für neue zu machen.
 
 Der Schieberegler-Button im Textfeld öffnet die Einstellungen dieses Gesprächs. **Anweisungen** gelten für jede Antwort darin, etwa „antworte in einem Satz", und wirken auch in langen Gesprächen weiter, in denen frühe Nachrichten aus dem Blickfeld des Modells fallen. **Werkzeuge** listet die Gruppen (camera.ui, die Dokumentation, die Websuche, eine pro Plugin); eine herausgenommene Gruppe sieht das Modell in diesem Gespräch nicht. Bei mehr als einem Modell wählt das Panel auch das **Modell**, und das Gespräch behält es statt des Standards. Eine Kombination aus Modell, Werkzeuggruppen und Anweisungen lässt sich als **Profil** speichern; Profile gehören deinem Konto.
 
