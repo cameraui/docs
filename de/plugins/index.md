@@ -20,7 +20,7 @@ Das meiste, was camera.ui über die Live-Ansicht hinaus kann, kommt aus Plugins:
 - Es **aktivieren oder deaktivieren** und seinen Prozess **starten, stoppen oder neu starten**.
 - Es **aktualisieren**: Der Update-Button startet sofort, ein erneuter Klick während des Laufs zeigt die Live-Ausgabe der Installation. Für Release Notes oder eine **bestimmte Version** nimm das Karten-Menü.
 - Seine **Einstellungen öffnen** oder seine **Logs** ansehen.
-- Es **deinstallieren**, optional samt gespeicherter Daten.
+- Es **deinstallieren**, optional samt gespeicherter Daten. Mit den Daten gehen auch die Sensoren des Plugins samt Verlauf, ohne sie kommen sie bei einer neuen Installation zurück.
 
 Aufnahmen sind die Ausnahme: Wenn du die gespeicherten Daten eines Aufnahme-Plugins löschst, bleibt das Videomaterial erhalten.
 

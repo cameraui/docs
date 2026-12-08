@@ -20,7 +20,7 @@ Most of what camera.ui does beyond live view comes from plugins: the [AI backend
 - **Enable or disable** it, and **start, stop, or restart** its process.
 - **Update** it: the update button starts right away, click it again while it runs for the live install output. For release notes or a **specific version**, use the card menu.
 - **Open its settings**, or view its **logs**.
-- **Uninstall** it, optionally removing its stored data.
+- **Uninstall** it, optionally removing its stored data. Removing the data also deletes the plugin's sensors with their history, without it they come back when you install the plugin again.
 
 Recordings are the exception: if you delete a recording plugin's stored data, its footage is kept.
 
