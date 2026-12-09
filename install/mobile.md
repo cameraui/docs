@@ -54,6 +54,10 @@ An app signed in with your camera.ui account receives push notifications for eve
 
 **App lock with Face ID / Fingerprint** under **Account** in the app's server list asks for biometrics (or the device passcode as fallback) at every start, and again after a few minutes in the background. A brief switch away doesn't re-prompt. It is independent of biometric login.
 
+## Going back
+
+On the iPhone, a swipe from the left edge goes back wherever the top bar shows a back arrow. This also works in camera.ui added to the home screen.
+
 ## Updates
 
 The apps update through the App Store and Google Play (on iOS during the beta: TestFlight), plus over-the-air updates to the interface. See [Updating](/install/updating).

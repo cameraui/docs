@@ -54,6 +54,10 @@ Eine mit deinem camera.ui-Konto angemeldete App erhält Push-Benachrichtigungen 
 
 Die **App-Sperre mit Face ID / Fingerabdruck** unter **Konto** in der Serverliste der App verlangt bei jedem Start eine biometrische Prüfung (ersatzweise den Geräte-Passcode), und erneut nach ein paar Minuten im Hintergrund. Kurzes Wegwechseln fragt nicht neu. Sie ist unabhängig von der biometrischen Anmeldung.
 
+## Zurück wischen
+
+Auf dem iPhone kommst du mit einem Wisch vom linken Rand zurück, überall wo oben ein Zurück-Pfeil steht. Das geht auch, wenn du camera.ui zum Home-Bildschirm hinzugefügt hast.
+
 ## Updates
 
 Die Apps aktualisieren sich über den App Store und Google Play (auf iOS während der Beta: TestFlight), dazu kommen Over-the-Air-Updates der Oberfläche. Siehe [Aktualisieren](/de/install/updating).
