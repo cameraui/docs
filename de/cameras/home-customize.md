@@ -19,6 +19,8 @@ Alles auf **Zuhause** und den Raumseiten ist ein Widget. Die Widget-Liste ordnet
 
 Auf **Zuhause** fragen Hinweise, Ereignisse und Aktionen, welchen Raum sie abdecken. Auf einer Raumseite decken sie diesen Raum ab.
 
+Der Name auf einer Aktions- oder Gruppenkarte öffnet ihre Details. Am Computer öffnet ein Rechtsklick ein Menü mit **Details**, auf einer Aktionskarte auch mit dem Fortsetzen, solange etwas pausiert ist.
+
 ## Kategorien
 
 **Kategorien zeigen** im Tab **Seite** blendet die Leiste mit Licht, Klima, Sicherheit, Schlössern, Toren und Fenstern, Medien und Kameras ein. In einem Raum enthält sie nur dessen Dinge, auf **Zuhause** und **Kameras** alles. Auf der Seite Kameras ist sie aus, bis du sie einschaltest.

@@ -19,6 +19,8 @@ Everything on Home and the room pages is a widget. The widget list groups them:
 
 On Home, notices, events and actions ask which room they cover. On a room page they cover that room.
 
+The name on an action or group card opens its details. On a computer a right-click opens a menu with **Details**, on an action card also with resuming while something is paused.
+
 ## Categories
 
 **Show categories** in the **Page** tab adds the bar with lights, climate, security, locks, doors and windows, media and cameras. In a room it holds only that room's things, on Home and Cameras everything. On the Cameras page it is off until you switch it on.
