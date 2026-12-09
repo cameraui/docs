@@ -22,7 +22,7 @@ CoreML, OpenVINO, ONNX und NCNN liefern Objekt-, Gesichts- und Kennzeichen-Erken
 
 ## Modelle und Confidence
 
-In den Plugin-Settings eines Backends wählst du ein **Modell** pro Aufgabe (Objekt, Gesicht, Kennzeichen, Segmentierung, CLIP). **Default** ist das Modell, das das Backend empfiehlt. Eine Kamera folgt dieser Wahl, solange ihr Detektor auf **Global** steht. Soll eine Kamera ein eigenes Modell nutzen, wählst du es in den Einstellungen des Detektors, siehe [Sensoren einrichten](/de/sensors/setup#einstellungen-konfigurieren). Größere Modelle sind genauer, aber schwerer. camera.ui lädt die benötigten Modelle automatisch herunter.
+In den Plugin-Settings eines Backends wählst du ein **Modell** pro Aufgabe (Objekt, Gesicht, Kennzeichen, Segmentierung, CLIP). **Default** ist das Modell, das das Backend empfiehlt. Eine Kamera folgt dieser Wahl, solange ihr Detektor auf **Global** steht. Soll eine Kamera ein eigenes Modell nutzen, wählst du es in den Einstellungen des Detektors, siehe [Sensoren einrichten](/de/sensors/setup#einstellungen-konfigurieren). Größere Modelle sind genauer, aber schwerer. camera.ui lädt die benötigten Modelle automatisch herunter. Ein Backend lädt ein Modell nur, solange eine Kamera den Detektor [nutzt](/de/sensors/setup#sensoren-für-die-kamera-wählen), der es braucht, und gibt den Speicher frei, sobald keine Kamera ihn mehr nutzt.
 
 Die Konfidenz wird nicht hier gesetzt, sondern pro Kamera unter [Einstellungen → Erkennung](/de/cameras/settings), für Objekt-, Gesichts- und Kennzeichen-Erkennung gleichermaßen, und eine Änderung greift sofort. Objekte haben einen Wert pro Typ, je zwischen 0,3 und 1: **Personen-Konfidenz**, **Fahrzeug-Konfidenz** und **Tier-Konfidenz**.
 
