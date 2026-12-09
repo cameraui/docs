@@ -29,7 +29,7 @@ click: popup
 
 - **entity.** Pflicht. Eine camera.ui-Kamera-Entität.
 - **mode.** `snapshot` (Standard) zeigt die Kachel mit ihrem sich auffrischenden Bild, `live` startet den Player im [Aktivitätsmodus](/de/cameras/live-view#aktivitätsmodus-immer-an-und-standby) der Kamera.
-- **click.** Was ein Klick tut: `popup` (Standard) öffnet den camera.ui-Dialog, `ha` springt zur Kamera im Seitenleisten-Panel, `none` tut nichts. Auf einem Touchscreen zeigt bei `popup` der erste Tipp die Steuerung, erst der nächste öffnet den Dialog.
+- **click.** Was ein Klick tut: `popup` (Standard) öffnet den camera.ui-Dialog, `ha` springt zur Kamera im Seitenleisten-Panel, `none` tut nichts. Auf einem Touchscreen zeigt bei `popup` und `ha` der erste Tipp die Steuerung, erst der nächste öffnet den Dialog oder das Panel.
 - **title.** Überschreibt den Namen auf der Karte.
 - **fit.** `contain` (Standard) zeigt das ganze Bild, `cover` füllt die Karte und schneidet ab.
 - **controls** und **toolbar.** Schalten die Player-Steuerung oder die Leiste darüber ab.

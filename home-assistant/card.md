@@ -29,7 +29,7 @@ click: popup
 
 - **entity.** Required. A camera.ui camera entity.
 - **mode.** `snapshot` (default) shows the tile with its refreshing picture, `live` runs the player in the camera's [activity mode](/cameras/live-view#activity-mode-always-on-and-standby).
-- **click.** What a click does: `popup` (default) opens the camera.ui dialog, `ha` jumps to the camera in the sidebar panel, `none` does nothing. On a touch screen the first tap with `popup` shows the controls, the next one opens the dialog.
+- **click.** What a click does: `popup` (default) opens the camera.ui dialog, `ha` jumps to the camera in the sidebar panel, `none` does nothing. On a touch screen the first tap with `popup` or `ha` shows the controls, the next one opens the dialog or the panel.
 - **title.** Overrides the name shown on the card.
 - **fit.** `contain` (default) shows the whole picture, `cover` fills the card and crops.
 - **controls** and **toolbar.** Turn the player controls or the toolbar above them off.

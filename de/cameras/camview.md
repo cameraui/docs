@@ -84,6 +84,8 @@ Sieht eine Kamera etwas, leuchtet ihre Kachel, und kleine Symbole benennen, was 
 
 Klicke auf eine Kachel, um sie auf die ganze Ansicht zu vergrößern, und klicke erneut, um zurück zum Raster zu kommen. Eine schlafende Kachel (Mond-Symbol) wacht bei diesem Klick nur auf, erst der nächste vergrößert oder verkleinert sie. Auf einem Touchscreen zeigt der erste Tipp die Steuerung der Kachel, erst der nächste vergrößert sie. Eine Ansicht mit nur einer Kachel bleibt, wie sie ist.
 
+Auf dem Handy stehen die Kacheln in einer Spalte und sind schon so breit wie der Bildschirm. Dort öffnet der zweite Tipp deshalb die Kameraseite, mit Zeitleiste, Zoom und Steuerung. Quer gehalten zeigt das Handy das Raster, und eine Kachel vergrößert sich wie oben beschrieben.
+
 Der Vollbild-Button in der Steuerleiste einer Kachel zeigt diese Kamera allein. Dort bieten die Punkte in der Steuerleiste zusätzlich **Shortcuts** und eine **Zeitleiste** für diese Kamera. Spielst du dort Aufnahmen ab, übernehmen die anderen Kameras beim Verlassen des Vollbilds denselben Zeitpunkt.
 
 ## Wiedergabe über das ganze Raster
