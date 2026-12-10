@@ -85,7 +85,7 @@ To try a model, open the AI backend's page and its **Face Recognition** tab: dro
 
 ## Rescanning
 
-After enrolling someone new, select **Rescan existing events**, the arrow button at the top right, to re-check past recordings and tag them with the newly known face.
+After enrolling someone new, select **Rescan existing events**, the arrow button at the top right, on a computer at the bottom right, to re-check past recordings and tag them with the newly known face.
 
 ## Next steps
 

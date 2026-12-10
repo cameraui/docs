@@ -85,7 +85,7 @@ Zum Ausprobieren eines Modells öffne die Seite des KI-Backends und dort den Rei
 
 ## Erneut scannen
 
-Nachdem du jemanden neu angelegt hast, wähle **Bestehende Events erneut scannen**, den Pfeil-Button oben rechts, um vergangene Aufnahmen erneut zu prüfen und mit dem neu bekannten Gesicht zu markieren.
+Nachdem du jemanden neu angelegt hast, wähle **Bestehende Events erneut scannen**, den Pfeil-Button oben rechts, am Computer unten rechts, um vergangene Aufnahmen erneut zu prüfen und mit dem neu bekannten Gesicht zu markieren.
 
 ## Nächste Schritte
 
