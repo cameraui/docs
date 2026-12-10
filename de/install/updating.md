@@ -60,4 +60,4 @@ Um den **Server** zu aktualisieren, nutze die **Updates**-Seite oder führe `cam
 
 ## Die Mobile-Apps aktualisieren
 
-Die [Mobile-Apps](/de/install/mobile) aktualisieren sich über den App Store und Google Play (auf iOS während der Beta: TestFlight) und erhalten zusätzlich Over-the-Air-Updates der Oberfläche. Ein solches Update spielt die App ein, wenn du auf den Update-Hinweis tippst oder sie das nächste Mal in den Hintergrund geht.
+Die [Mobile-Apps](/de/install/mobile) aktualisieren sich über den App Store und Google Play (auf iOS während der Beta: TestFlight) und erhalten zusätzlich Over-the-Air-Updates der Oberfläche. Ein solches Update spielt die App ein, wenn du auf den Update-Hinweis tippst oder sie das nächste Mal in den Hintergrund geht. Manche Updates der Oberfläche brauchen eine neuere App-Version. Bis du sie aus dem Store installierst, behält die App ihre jetzige Oberfläche.

@@ -60,4 +60,4 @@ To update the **server**, use the **Updates** page, or run `cameraui update-serv
 
 ## Updating the mobile apps
 
-The [mobile apps](/install/mobile) update through the App Store and Google Play (on iOS during the beta: TestFlight), and also receive over-the-air updates to the interface. The app installs such an update when you tap the update notice, or the next time it goes to the background.
+The [mobile apps](/install/mobile) update through the App Store and Google Play (on iOS during the beta: TestFlight), and also receive over-the-air updates to the interface. The app installs such an update when you tap the update notice, or the next time it goes to the background. Some interface updates need a newer app version. Until you install it from the store, the app keeps its current interface.
