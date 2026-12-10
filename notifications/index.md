@@ -14,7 +14,7 @@ title: Notifications
 
 The bell shows the newest alerts, **Show all** opens the full list. What the bell lists and counts is set under **Bell** in your [notification settings](#your-notification-settings). Opening an alert marks it read, and a push without a target of its own opens the alert in the list.
 
-The list keeps the last 100 alerts per camera, per plugin, per automation and for camera.ui itself. Alerts from the same camera a few minutes apart fold into one row. Search covers the texts, camera and source names, and the filter narrows the list to **Unread**, **Warnings and errors**, **Cameras**, **Plugins**, **System** or **Automations**. With **Cameras** or **Plugins**, a second button next to the filter narrows the list to one camera or plugin. A system notification or plugin you switch off in your [notification settings](#your-notification-settings) stays out of the list too. On a phone or tablet, swipe an alert left to delete it, or right to mark it read or unread, in the bell too.
+The list keeps the last 100 alerts per camera, per plugin, per automation, per sensor and for camera.ui itself. Alerts from the same camera a few minutes apart fold into one row. Search covers the texts, camera and source names, and the filter narrows the list to **Unread**, **Warnings and errors**, **Cameras**, **Plugins**, **System**, **Automations** or **Sensors**. With **Cameras** or **Plugins**, a second button next to the filter narrows the list to one camera or plugin. A system notification or plugin you switch off in your [notification settings](#your-notification-settings) stays out of the list too. On a phone or tablet, swipe an alert left to delete it, or right to mark it read or unread, in the bell too.
 
 - **Plugin warnings and errors.** When a plugin logs warnings or errors, admins get an entry per plugin or camera that collects them, with how often each message came and when. Once the plugin has been quiet for a while or has restarted, the next warning starts a new entry. **Open log** opens the log of that plugin or camera at the last message and highlights the warnings and errors of that second. If the log no longer reaches back that far, a note says where it starts.
 - **Alerts in a loop.** A plugin or automation that sends far more alerts than usual is held back for a short while, and one entry says how many were held back.
@@ -53,9 +53,10 @@ Alerts are end-to-end encrypted before they leave your server. camera.ui Cloud, 
 - **This device.** On a phone, shows whether it gets push. **Sync this device** sets it up again after you removed it from the device list. In the desktop app, this switches native notifications on or off for that computer alone.
 - **Live View on Events.** Desktop app only, its own card. See [Live view on the desktop](#live-view-on-the-desktop).
 - **Quiet hours.** Silence non-critical alerts during a daily window. Critical alerts still come through, and the in-app list stays current.
-- **Bell.** What the bell lists and counts: **Warnings and errors**, **Cameras**, **Plugins**, **System** and **Automations**, each with its own switch. Warnings and errors follow only their own switch, wherever they come from. What you switch off still reaches your devices and stays in the full list.
+- **Bell.** What the bell lists and counts: **Warnings and errors**, **Cameras**, **Plugins**, **System**, **Automations** and **Sensors**, each with its own switch. Warnings and errors follow only their own switch, wherever they come from. What you switch off still reaches your devices and stays in the full list.
 - **System notifications.** Alerts about camera.ui itself: server and app updates, plugin updates, an update that failed, a plugin crashing or recovering, a worker with cameras or plugins that is offline for two minutes and comes back, remote access that is down for ten minutes and comes back,[^remote] and a [scheduled backup](/admin/backup#scheduled-backups) that failed. Each one has its own switch.[^admin]
 - **Plugin notifications.** Alerts that plugins send, such as a camera going offline or storage filling up. Each plugin has its own switch. Tapping a camera offline or online alert opens that camera's log, where the reason for the outage is usually shown. The NVR's storage, license and cloud sign-in alerts open **Settings → Recordings**.
+- **Sensor notifications.** Which sensors notify you on their own, see [Sensor notifications](#sensor-notifications).
 - **Devices.** The phones and other targets your alerts go to. Rename one, pause it with its switch, or remove it to unregister it for good. Admins also see the devices of the other accounts and the targets of the whole installation, such as the notify targets of Home Assistant. Those follow the admins' settings.
 
 Alerts arrive in the [instance language](/admin/system#instance-language), the same for every account.
@@ -96,6 +97,17 @@ With [AI descriptions](/detection/genai-descriptions) on, the alert carries what
 - **Per Event.** The descriptions collect and one push goes out after the scene has been quiet for a while. Tapping it opens the beginning of the event.
 
 An alert that is already on your lock screen is updated quietly when something better arrives, a recognized name or a sharper picture, without buzzing again.
+
+## Sensor notifications
+
+Alarm sensors, locks and doorbells notify you without a camera. The **Sensor Notifications** card in your [notification settings](#your-notification-settings) lists every sensor that can, each with its own switch.
+
+- **On from the start.** Smoke, carbon monoxide, gas, heat and water sensors, alarm systems, locks and doorbells. Everything else, such as contacts, motion sensors or garage doors, stays off until you switch it on.
+- **What notifies.** An alarm sensor that goes off, a triggered alarm system and a doorbell ring, as [critical alerts](#critical-alerts). A lock when it locks, unlocks or jams. A sensor's first report after it was added does not notify, and the same state notifies at most once a minute, alarms every time.
+- **Through a camera.** A sensor that triggers a camera whose **Notify for sensors** includes its type notifies through that camera, with a picture (see [What each camera alerts you about](#what-each-camera-alerts-you-about)). Its row names the camera and has no switch. A camera's own motion detection is not listed, it alerts through the camera.
+- **Conditions.** For "only at night" or "only when nobody is home", use an [automation](/automations/). **Create automation** in the sensor's settings on the [Sensors page](/sensors/setup#the-sensors-page) starts one with the sensor filled in.
+
+The alert carries the sensor's name and room, and tapping it opens the sensor's history.
 
 ## Critical alerts
 

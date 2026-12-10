@@ -61,6 +61,7 @@ Click a row to edit the sensor:
 - **Room.** Where the sensor is. A sensor from Home Assistant brings its area along, and placing it on the [floor plan](/cameras/floor-plan) sets the room too. A camera's own sensors are in their camera's room.
 - **Assigned cameras.** Pick any number of cameras. The sensor shows up on those cameras and can trigger their detection. Camera hardware is fixed to its camera and can't be re-assigned.
 - **Expose sensor.** Whether the sensor shows up in HomeKit, Home Assistant, and MQTT.
+- **Notifications.** For sensors that can [notify on their own](/notifications/#sensor-notifications). **Notification settings** opens your choice of sensors, **Create automation** a new automation with the sensor as trigger.
 
 A virtual sensor also has its capabilities and its device here, see [Virtual sensors](/sensors/virtual). Controllable sensors can also be operated right in this dialog.
 

@@ -14,7 +14,7 @@ title: Benachrichtigungen
 
 Die Glocke zeigt die neuesten Alarme, **Alle anzeigen** öffnet die ganze Liste. Was die Glocke auflistet und zählt, legst du unter **Glocke** in deinen [Benachrichtigungseinstellungen](#deine-benachrichtigungs-einstellungen) fest. Wenn du einen Alarm öffnest, gilt er als gelesen, und ein Push ohne eigenes Ziel öffnet den Alarm in der Liste.
 
-Die Liste behält die letzten 100 Alarme pro Kamera, pro Plugin, pro Automation und für camera.ui selbst. Alarme derselben Kamera, die wenige Minuten auseinanderliegen, werden zu einer Zeile zusammengefasst. Die Suche umfasst die Texte, Kamera- und Quellnamen, der Filter schränkt die Liste auf **Ungelesen**, **Warnungen und Fehler**, **Kameras**, **Plugins**, **System** oder **Automationen** ein. Bei **Kameras** oder **Plugins** schränkt ein zweiter Knopf neben dem Filter die Liste auf eine Kamera oder ein Plugin ein. Eine System-Benachrichtigung oder ein Plugin, das du in deinen [Benachrichtigungseinstellungen](#deine-benachrichtigungs-einstellungen) ausschaltest, bleibt auch der Liste fern. Am Handy oder Tablet wischst du einen Alarm nach links, um ihn zu löschen, oder nach rechts, um ihn als gelesen oder ungelesen zu markieren, auch in der Glocke.
+Die Liste behält die letzten 100 Alarme pro Kamera, pro Plugin, pro Automation, pro Sensor und für camera.ui selbst. Alarme derselben Kamera, die wenige Minuten auseinanderliegen, werden zu einer Zeile zusammengefasst. Die Suche umfasst die Texte, Kamera- und Quellnamen, der Filter schränkt die Liste auf **Ungelesen**, **Warnungen und Fehler**, **Kameras**, **Plugins**, **System**, **Automationen** oder **Sensoren** ein. Bei **Kameras** oder **Plugins** schränkt ein zweiter Knopf neben dem Filter die Liste auf eine Kamera oder ein Plugin ein. Eine System-Benachrichtigung oder ein Plugin, das du in deinen [Benachrichtigungseinstellungen](#deine-benachrichtigungs-einstellungen) ausschaltest, bleibt auch der Liste fern. Am Handy oder Tablet wischst du einen Alarm nach links, um ihn zu löschen, oder nach rechts, um ihn als gelesen oder ungelesen zu markieren, auch in der Glocke.
 
 - **Warnungen und Fehler von Plugins.** Schreibt ein Plugin Warnungen oder Fehler ins Log, bekommen Admins pro Plugin oder Kamera einen Eintrag, der sie sammelt, mit Anzahl und Zeitpunkt jeder Meldung. War das Plugin eine Weile ruhig oder wurde es neu gestartet, beginnt die nächste Warnung einen neuen Eintrag. **Log öffnen** öffnet das Log dieses Plugins oder dieser Kamera bei der letzten Meldung und hebt die Warnungen und Fehler dieser Sekunde hervor. Reicht das Log nicht mehr so weit zurück, sagt ein Hinweis, wo es beginnt.
 - **Alarme in einer Schleife.** Ein Plugin oder eine Automation, die weit mehr Alarme als üblich sendet, wird kurz zurückgehalten, und ein Eintrag sagt, wie viele zurückgehalten wurden.
@@ -53,9 +53,10 @@ Alarme werden Ende-zu-Ende-verschlüsselt, bevor sie deinen Server verlassen. ca
 - **Dieses Gerät.** Zeigt auf dem Handy, ob es Push bekommt. **Dieses Gerät synchronisieren** richtet es wieder ein, nachdem du es aus der Geräteliste entfernt hast. In der Desktop-App schaltest du hier die nativen Benachrichtigungen für diesen einen Computer an oder aus.
 - **Live-Bild bei Ereignissen.** Nur in der Desktop-App, eine eigene Karte. Siehe [Live-Bild am Computer](#live-bild-am-computer).
 - **Ruhezeiten.** Nicht-kritische Alarme in einem täglichen Zeitfenster stummschalten. Kritische Alarme kommen trotzdem durch, und die In-App-Liste bleibt aktuell.
-- **Glocke.** Was die Glocke auflistet und zählt: **Warnungen und Fehler**, **Kameras**, **Plugins**, **System** und **Automationen**, jeweils mit eigenem Schalter. Warnungen und Fehler richten sich nur nach ihrem eigenen Schalter, egal woher sie kommen. Was du ausschaltest, kommt weiter auf deinen Geräten an und bleibt in der ganzen Liste.
+- **Glocke.** Was die Glocke auflistet und zählt: **Warnungen und Fehler**, **Kameras**, **Plugins**, **System**, **Automationen** und **Sensoren**, jeweils mit eigenem Schalter. Warnungen und Fehler richten sich nur nach ihrem eigenen Schalter, egal woher sie kommen. Was du ausschaltest, kommt weiter auf deinen Geräten an und bleibt in der ganzen Liste.
 - **System-Benachrichtigungen.** Hinweise zu camera.ui selbst: Server- und App-Updates, Plugin-Updates, ein gescheitertes Update, ein Plugin, das abstürzt oder sich wieder fängt, ein Worker mit Kameras oder Plugins, der zwei Minuten offline ist und wiederkommt, ein Fernzugriff, der zehn Minuten ausfällt und wiederkommt,[^remote] und ein gescheitertes [geplantes Backup](/de/admin/backup#geplante-backups). Jeder Eintrag hat einen eigenen Schalter.[^admin]
 - **Plugin-Benachrichtigungen.** Hinweise, die Plugins senden, etwa wenn eine Kamera offline geht oder der Speicher volläuft. Jedes Plugin hat einen eigenen Schalter. Tippst du auf einen Kamera-offline- oder -online-Alarm, öffnet sich das Log dieser Kamera, wo der Grund für den Ausfall meist zu sehen ist. Speicher-, Lizenz- und Cloud-Anmelde-Hinweise des NVR öffnen **Einstellungen → Aufnahmen**.
+- **Sensor-Benachrichtigungen.** Welche Sensoren dich selbst benachrichtigen, siehe [Sensor-Benachrichtigungen](#sensor-benachrichtigungen).
 - **Geräte.** Die Handys und anderen Ziele, an die deine Alarme gehen. Benenne eines um, pausiere es mit seinem Schalter oder entferne es ganz. Admins sehen auch die Geräte der anderen Konten und die Ziele der ganzen Installation, etwa die Notify-Ziele von Home Assistant. Diese richten sich nach den Einstellungen der Admins.
 
 Alarme kommen in der [Instanzsprache](/de/admin/system#instanzsprache), für alle Konten gleich.
@@ -96,6 +97,17 @@ Mit aktivierten [KI-Beschreibungen](/de/detection/genai-descriptions) trägt der
 - **Per Event.** Die Beschreibungen sammeln sich und ein Push geht raus, nachdem die Szene eine Weile ruhig war. Tippen öffnet den Beginn des Ereignisses.
 
 Ein Alarm, der schon auf dem Sperrbildschirm liegt, wird leise aktualisiert, wenn etwas Besseres kommt, ein erkannter Name oder ein schärferes Bild, ohne erneut zu summen.
+
+## Sensor-Benachrichtigungen
+
+Alarmsensoren, Schlösser und Klingeln benachrichtigen dich auch ohne Kamera. Die Karte **Sensor-Benachrichtigungen** in deinen [Benachrichtigungs-Einstellungen](#deine-benachrichtigungs-einstellungen) listet jeden Sensor, der das kann, jeden mit eigenem Schalter.
+
+- **Von Anfang an an.** Rauch-, Kohlenmonoxid-, Gas-, Hitze- und Wassermelder, Alarmanlagen, Schlösser und Klingeln. Alles andere, etwa Kontakte, Bewegungsmelder oder Garagentore, bleibt aus, bis du es einschaltest.
+- **Was meldet.** Ein Alarmsensor, der auslöst, eine ausgelöste Alarmanlage und ein Klingeln, als [kritische Alarme](#kritische-alarme). Ein Schloss, wenn es ab- oder aufschließt oder klemmt. Die erste Meldung eines Sensors nach dem Hinzufügen benachrichtigt nicht, und derselbe Zustand meldet höchstens einmal pro Minute, Alarme jedes Mal.
+- **Über eine Kamera.** Ein Sensor, der eine Kamera auslöst, deren **Bei Sensoren melden** seinen Typ enthält, meldet über diese Kamera, mit Bild (siehe [Worüber jede Kamera dich alarmiert](#worüber-jede-kamera-dich-alarmiert)). Seine Zeile nennt die Kamera und hat keinen Schalter. Die eigene Bewegungserkennung einer Kamera steht nicht in der Liste, sie meldet über die Kamera.
+- **Bedingungen.** Für „nur nachts“ oder „nur wenn niemand zu Hause ist“ nimm eine [Automation](/de/automations/). **Automation erstellen** in den Einstellungen des Sensors auf der [Sensoren-Seite](/de/sensors/setup#die-sensoren-seite) legt eine an, in der der Sensor schon eingetragen ist.
+
+Der Alarm trägt Namen und Raum des Sensors, ein Tipp darauf öffnet den Verlauf des Sensors.
 
 ## Kritische Alarme
 
