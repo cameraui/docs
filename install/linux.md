@@ -80,7 +80,7 @@ Video acceleration is [automatic](/install/hardware-acceleration), but on bare m
 
 - **Intel GPU:** `sudo apt install intel-media-va-driver-non-free` (VA-API/QSV). For OpenVINO or OpenCL inference on the GPU, also install the OpenCL runtime: `sudo apt install ocl-icd-libopencl1 intel-opencl-icd`
 - **AMD GPU:** `sudo apt install mesa-va-drivers`
-- **NVIDIA:** the regular driver (e.g. `sudo ubuntu-drivers install`); the Container Toolkit is Docker-only, you don't need it here. CUDA detection with the ONNX plugin additionally needs the CUDA 13 libraries and cuDNN 9 on the system (from [NVIDIA's apt repo](https://developer.nvidia.com/cuda-downloads): `sudo apt install cuda-libraries-13-2 cudnn9-cuda-13`); the ONNX Legacy plugin wants CUDA 12 instead. The Docker images ship these, bare metal does not
+- **NVIDIA:** the regular driver (e.g. `sudo ubuntu-drivers install`); the Container Toolkit is Docker-only, you don't need it here. CUDA detection with the ONNX plugin additionally needs the CUDA 13 libraries and cuDNN 9 on the system (from [NVIDIA's apt repo](https://developer.nvidia.com/cuda-downloads): `sudo apt install cuda-libraries-13-2 cudnn9-cuda-13`); the ONNX Legacy plugin wants CUDA 12 instead. On GPUs before Turing (GTX 10xx and older) keep cuDNN at 9.10, newer versions no longer run on them: `sudo apt install cuda-libraries-12-6 libcudnn9-cuda-12=9.10.2.21-1`. The Docker images ship these, bare metal does not
 - **Coral Edge TPU:** the `libedgetpu` runtime plus (for PCIe/M.2) the gasket kernel driver, see the [Coral section](/install/hardware-acceleration#coral-edge-tpu)
 - **Hailo:** the kernel driver, see the [Hailo section](/install/hardware-acceleration#hailo-8-hailo-8l)
 
