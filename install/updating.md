@@ -4,7 +4,7 @@ camera.ui has two parts that update: the **server** and the **app** you installe
 
 ## The Updates page
 
-**Updates** in the navigation collects everything that can be updated, in three sections: **Server**, **Plugins** and **Workers**. A row with a newer version opens that version's release notes, **Check for updates** at the bottom right looks again. Admins only.
+**Updates** in the navigation collects everything that can be updated, in three sections: **Server**, **Plugins** and **Workers**. A click on a row opens its page: the server opens **Settings → System**, a plugin its plugin page, a worker the **Workers** page. The note icon in each row shows the release notes, **Check for updates** at the bottom right looks again. Admins only.
 
 **Update all** installs workers first, then plugins, and the server last, because installing the server restarts it. If a worker fails, the server is skipped, since a worker left on the old version cannot connect to the new one, and the plugins stopped for the server step start again. A failed item can be retried on its own. Only one run happens at a time, so the button waits while a plugin or worker update you started by hand is running.
 

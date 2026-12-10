@@ -31,7 +31,7 @@ Für Admins verfügbar:
 
 Das Menü hat weitere Admin-Werkzeuge:
 
-- **Metrics** dazu, wie es dem Server und jeder Kamera geht, in drei Tabs: **Übersicht** mit den System- und Prozess-Tabellen, **Kameras** mit dem, was Erkennung pro Kamera kostet, und **Speicher** mit der Aufschlüsselung der Platte. Siehe [Was Erkennung kostet](/de/detection/ai-backends#was-erkennung-kostet).
+- **Metrics** dazu, wie es dem Server und jeder Kamera geht, in drei Tabs: **Übersicht** mit den System- und Prozess-Tabellen, **Kameras** mit dem, was Erkennung pro Kamera kostet, und **Speicher** mit der Aufschlüsselung der Platte. Ein Klick auf eine Prozesszeile oder **Verlauf** in ihrem Menü zeigt CPU und Speicher der letzten 30 Minuten als Graph. Siehe [Was Erkennung kostet](/de/detection/ai-backends#was-erkennung-kostet).
 - **[Updates](/de/install/updating#die-updates-seite)** für Server, Plugins und Worker in einer Liste.
 - **[Automationen](/de/automations/)** zum Verbinden von Ereignissen mit Aktionen.
 - **[Logs](/de/admin/logs)** und ein **Terminal** zur Fehlersuche.

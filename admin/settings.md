@@ -31,7 +31,7 @@ Available to admins:
 
 The menu has more admin tools:
 
-- **Metrics** for how the server and each camera are doing, in three tabs: **Overview** with the system and process tables, **Cameras** with what detection costs per camera, and **Storage** with the disk breakdown. See [What detection costs](/detection/ai-backends#what-detection-costs).
+- **Metrics** for how the server and each camera are doing, in three tabs: **Overview** with the system and process tables, **Cameras** with what detection costs per camera, and **Storage** with the disk breakdown. A click on a process row, or **History** in its menu, shows its CPU and memory over the last 30 minutes as a graph. See [What detection costs](/detection/ai-backends#what-detection-costs).
 - **[Updates](/install/updating#the-updates-page)** for the server, the plugins and the workers in one list.
 - **[Automations](/automations/)** for connecting events to actions.
 - **[Logs](/admin/logs)** and a **terminal** for troubleshooting.
