@@ -8,13 +8,13 @@ title: Export & Download
 
 <Shot src="/img/recording/export-trim.png" alt="Einen Clip auf der Timeline zuschneiden" />
 
-Zieh auf der [Timeline](/de/recording/timeline-playback) die Trim-Griffe auf Anfang und Ende und exportiere eine **MP4**. Der Clip wird in der Qualität gespeichert, die du gerade siehst, eine niedrigere Qualität gibt also eine kleinere Datei. Eine Auswahl über mehr als 24 Stunden wird wie im Dialog unten exportiert, als eine MP4 pro Tag in einem ZIP.
+Zieh auf der [Timeline](/de/recording/timeline-playback) die Trim-Griffe auf Anfang und Ende und exportiere eine **MP4**. Die Download-Schaltfläche fragt nach **Beste Qualität** oder **Kleinste Dateien** und zeigt die Größe von beiden. Kleinste Dateien nimmt den niedrigsten Stream, den die Kamera aufzeichnet. Zeichnet sie nur einen auf, startet der Download sofort. Eine Auswahl über mehr als 24 Stunden wird wie im Dialog unten exportiert, als eine MP4 pro Tag in einem ZIP.
 
 ## Mehrere Aufnahmen exportieren
 
 <Shot src="/img/recording/export-recordings.png" alt="Der Dialog „Aufnahmen exportieren“" />
 
-Die Download-Schaltfläche in der Ansicht **Aufnahmen** öffnet **Aufnahmen exportieren**: eine oder mehrere Kameras, ein Zeitbereich über mehrere Tage, eine Qualität (Beste Qualität oder Kleinste Dateien) und optional ein Zeitraffer-Intervall. Du bekommst pro Kamera und Tag eine MP4 (erster und letzter Tag auf den gewählten Zeitraum begrenzt, die Tage dazwischen komplett) und vorab eine Größenschätzung. Mehrere Dateien kommen als ein ZIP, eine einzelne direkt als MP4. Die Qualitätswahl des Dialogs ist unabhängig davon, was du gerade siehst.
+Die Download-Schaltfläche in der Ansicht **Aufnahmen** öffnet **Aufnahmen exportieren**: eine oder mehrere Kameras, ein Zeitbereich über mehrere Tage, eine Qualität (Beste Qualität oder Kleinste Dateien) und optional ein Zeitraffer-Intervall. Du bekommst pro Kamera und Tag eine MP4 (erster und letzter Tag auf den gewählten Zeitraum begrenzt, die Tage dazwischen komplett) und vorab eine Größenschätzung. Mehrere Dateien kommen als ein ZIP, eine einzelne direkt als MP4.
 
 Beide Exporte wandeln die Aufnahmen einer MJPEG-Kamera nach H.264 um. Das dauert länger, und die Dateien bleiben deutlich unter der Größenschätzung des Dialogs.
 

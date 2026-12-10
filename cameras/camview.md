@@ -92,7 +92,7 @@ The fullscreen button in a tile's control bar shows that camera alone. There the
 
 Open the timeline to scrub through recordings for the whole view at the same time, with playback kept in sync across every camera. See [Timeline & playback](/recording/timeline-playback).
 
-With a single camera in the view, or one tile expanded, the timeline also has **Export** for that camera, as on the camera page. The clip is saved in the highest recorded quality. See [Export & download](/recording/export).
+With a single camera in the view, or one tile expanded, the timeline also has **Export** for that camera, as on the camera page. See [Export & download](/recording/export).
 
 ## Find objects across the grid
 

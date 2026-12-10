@@ -92,7 +92,7 @@ Der Vollbild-Button in der Steuerleiste einer Kachel zeigt diese Kamera allein. 
 
 Öffne die Timeline, um die Aufnahmen der ganzen Ansicht gleichzeitig zu durchsuchen, mit über alle Kameras synchroner Wiedergabe. Siehe [Timeline & Wiedergabe](/de/recording/timeline-playback).
 
-Mit nur einer Kamera in der Ansicht oder einer vergrößerten Kachel hat die Timeline auch **Export** für diese Kamera, wie auf der Kameraseite. Der Clip wird in der höchsten aufgezeichneten Qualität gespeichert. Siehe [Export & Download](/de/recording/export).
+Mit nur einer Kamera in der Ansicht oder einer vergrößerten Kachel hat die Timeline auch **Export** für diese Kamera, wie auf der Kameraseite. Siehe [Export & Download](/de/recording/export).
 
 ## Objekte im Raster suchen
 
