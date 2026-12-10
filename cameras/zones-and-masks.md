@@ -16,7 +16,7 @@ Reolink AI, Eufy, ONVIF events and plugins that report detections tell camera.ui
 - **Alert zones** shrink to a type selection. "Vehicles in the driveway" is not possible for such a camera, "vehicles" is.
 - **Lines** never apply, a crossing needs tracking and there is nothing to track.
 
-Two ways out. Let camera.ui detect for the camera: pick an [AI backend](/detection/ai-backends) as its object sensor instead of the camera's own detection, if your hardware carries the extra stream. Or keep the camera as the sensor and add an [object assist](/detection/ai-backends#object-assist) plugin, which finds the reported object in the frame. Either way the detection has a box from then on and every zone works as described here. Cameras that do send coordinates are not affected.
+Two ways out. Let camera.ui detect for the camera: pick an [AI backend](/detection/ai-backends) as its object sensor instead of the camera's own detection, if your hardware carries the extra stream. Or keep the camera as the sensor and add an [object assist](/detection/ai-backends#object-assist) plugin, which finds the reported object in the frame. Either way the detection has a box from then on and every zone works as described here. With object assist, an alert zone decides once the assist has found the object. A notification set to [Immediate](/notifications/#what-each-camera-alerts-you-about) can go out before that, even from outside the zone. Cameras that do send coordinates are not affected.
 :::
 
 ## Opening the editor

@@ -67,7 +67,7 @@ Während des Laufs pausiert die Erkennung an jeder Kamera, auch an denen, die du
 
 Manche Kameras erkennen Objekte selbst, melden aber nur, dass sie etwas gesehen haben, nicht wo im Bild. Viele Reolink-Modelle arbeiten so. Damit hat die Gesichts- und Kennzeichenerkennung nichts zum Heranzoomen und findet selten etwas.
 
-Wähle unter dem **Plugins**-Tab der Kamera unter **Objekt** ein **Objekt-Assistenz**-Plugin. Es ist ein zweiter Detektor, der die Person oder das Fahrzeug im Bild lokalisiert, damit Gesichts- und Kennzeichenerkennung einen passenden Ausschnitt bekommen. Siehe [Sensoren einrichten](/de/sensors/setup).
+Wähle unter dem **Plugins**-Tab der Kamera unter **Objekt** ein **Objekt-Assistenz**-Plugin. Es ist ein zweiter Detektor, der die Person oder das Fahrzeug im Bild lokalisiert, damit Gesichts- und Kennzeichenerkennung einen passenden Ausschnitt bekommen. Findet er beim ersten Mal nichts, oft weil das Objekt gerade erst ins Bild kommt, schaut er noch ein paar Mal nach, solange die Kamera meldet, sofort sobald sich etwas bewegt. Siehe [Sensoren einrichten](/de/sensors/setup).
 
 ## Kamera-Erkennung als zweite Meinung
 

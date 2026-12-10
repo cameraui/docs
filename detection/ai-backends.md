@@ -67,7 +67,7 @@ Detection pauses on every camera while the run is going, including the ones you 
 
 Some cameras detect objects on their own but report only that they saw something, not where in the frame it is. Many Reolink models work this way. That leaves face and license-plate recognition nothing to zoom in on, so they rarely find anything.
 
-Under the camera's **Plugins** tab, pick an **Object Assist** plugin below **Object**. It is a second detector that locates the person or vehicle in the frame, so face and plate recognition get a proper crop to work on. See [Set up sensors](/sensors/setup).
+Under the camera's **Plugins** tab, pick an **Object Assist** plugin below **Object**. It is a second detector that locates the person or vehicle in the frame, so face and plate recognition get a proper crop to work on. When it finds nothing on the first try, often because the subject has barely entered the picture, it looks again a few times while the camera keeps reporting, right away once something moves. See [Set up sensors](/sensors/setup).
 
 ## Camera detection as a second opinion
 
