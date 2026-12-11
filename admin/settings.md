@@ -11,7 +11,7 @@ Most configuration lives under **Settings** in the menu. Some settings are perso
 Available to everyone signed in:
 
 - **Account.** Your profile, password, two-factor authentication, and active sessions. See [Security](/admin/security).
-- **Appearance.** Theme, language, and interface options, including whether the settings pages form their own sidebar group and which groups can collapse.
+- **Appearance.** Theme, language, and interface options, including whether the settings pages form their own sidebar group, which groups can collapse, and on a phone which pages the bottom bar shows.
 - **Notifications.** How and when this device alerts you. See [Notifications](/notifications/).
 
 ## Administrator settings

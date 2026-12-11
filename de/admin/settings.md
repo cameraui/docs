@@ -11,7 +11,7 @@ Die meiste Konfiguration liegt unter **Einstellungen** im Menü. Manche Einstell
 Für jeden verfügbar, der angemeldet ist:
 
 - **Konto.** Dein Profil, Passwort, Zwei-Faktor-Authentifizierung und aktive Sitzungen. Siehe [Sicherheit](/de/admin/security).
-- **Erscheinungsbild.** Thema, Sprache und Oberflächen-Optionen, inklusive ob die Settings-Seiten eine eigene Gruppe in der Seitenleiste bilden und welche Gruppen sich einklappen lassen.
+- **Erscheinungsbild.** Thema, Sprache und Oberflächen-Optionen, inklusive ob die Settings-Seiten eine eigene Gruppe in der Seitenleiste bilden, welche Gruppen sich einklappen lassen und am Handy, welche Seiten die Leiste unten zeigt.
 - **Benachrichtigungen.** Wie und wann dieses Gerät dich alarmiert. Siehe [Benachrichtigungen](/de/notifications/).
 
 ## Administrator-Einstellungen

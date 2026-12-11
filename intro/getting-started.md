@@ -72,6 +72,8 @@ The **pencil** at the top of the sidebar starts edit mode: drag pages to another
 
 In **Settings → Appearance** you can also add the settings pages to the sidebar as their own group, and choose which groups can collapse.
 
+On a phone, the bar at the bottom shows Home, Cameras, Camview, Recordings and the menu. Under **Settings → Appearance → Navigation** you pick other pages for the first four buttons. The menu stays on the right and lists every page.
+
 Lists, grids and tables work the same on every page. Hold an entry on a phone or tablet, or right-click it on a computer, to open its menu. The dots of an entry open it too, on a phone from the bottom of the screen. Holding a recording or episode card also plays a larger preview above the menu, and an assistant conversation shows its last answer there. A sensor or camera in a table shows its tile or a snapshot with the menu, on a computer with the right-click too, and below it what the row holds. Every other table shows just those values, handy when the table is wider than the screen. A click on a column title sorts the table, and a camera or plugin name in a table opens its page. **Select** in that menu, a Ctrl-click (⌘-click on a Mac) or the dots at the bottom right start a selection. A bar at the bottom then shows the count and what you can do with the selected entries, the other buttons step aside until it closes. Esc ends it, Ctrl+A (⌘A) selects all and Delete deletes. While you edit a page in place, such as Home, Camview, the floor plan or an automation, the check (**Done**) saves and the cross on the left of the bar (**Discard**) drops your changes.
 
 ## Next steps
