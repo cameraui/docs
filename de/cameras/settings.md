@@ -10,7 +10,7 @@ Admins öffnen den Einstellungs-Drawer einer Kamera mit der **Einstellungen**-Sc
 
 ## Übersicht
 
-Status und Geräteinfo der Kamera, plus eine [Karte](/de/sensors/controls#karten) für jeden ihrer Sensoren und jedes Zubehör, die Erkennung zuerst. Unter Erkennung markiert ein Tag **Quelle** den Sensor, der die Ereignisse der Kamera auslöst. Read-only-Sensoren (Kontakt, Temperatur, Bewegung usw.) zeigen ihren aktuellen Status, und die steuerbaren bedienst du direkt hier, etwa ein Licht einschalten, eine Tür verriegeln oder eine Alarmanlage scharf schalten.
+Oben das letzte Standbild der Kamera, der Play-Knopf in seiner Ecke schaltet auf das Livebild um. Darunter Status und Geräteinfo der Kamera, **Kamera öffnen** für ihre Seite, und eine [Karte](/de/sensors/controls#karten) für jeden ihrer Sensoren und jedes Zubehör, die Erkennung zuerst. Unter Erkennung markiert ein Tag **Quelle** den Sensor, der die Ereignisse der Kamera auslöst. Read-only-Sensoren (Kontakt, Temperatur, Bewegung usw.) zeigen ihren aktuellen Status, und die steuerbaren bedienst du direkt hier, etwa ein Licht einschalten, eine Tür verriegeln oder eine Alarmanlage scharf schalten.
 
 ## Quellen
 

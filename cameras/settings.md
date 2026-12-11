@@ -10,7 +10,7 @@ Admins open a camera's settings drawer with the **Settings** (cog) button on the
 
 ## Overview
 
-The camera's status and device info, plus a [card](/sensors/controls#cards) for each of its sensors and accessories, detection first. Under detection, a **Source** tag marks the sensor that starts the camera's events. Read-only sensors (contact, temperature, motion, and so on) show their current state, and you can operate the controllable ones right here, such as turning a light on, locking a door, or arming a security system.
+On top the camera's latest snapshot, the play button in its corner switches to the live picture. Below it the camera's status and device info, **Open camera** to go to its page, and a [card](/sensors/controls#cards) for each of its sensors and accessories, detection first. Under detection, a **Source** tag marks the sensor that starts the camera's events. Read-only sensors (contact, temperature, motion, and so on) show their current state, and you can operate the controllable ones right here, such as turning a light on, locking a door, or arming a security system.
 
 ## Sources
 
