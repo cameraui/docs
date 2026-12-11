@@ -9,6 +9,7 @@ title: Notifications
 - **In the app.** Every alert lands in the bell and in the [notification list](#the-notification-list), on every device.
 - **Desktop app.** While it's running, including in the tray, it shows native system notifications for the server it's connected to, except while its window is in front. No cloud or account needed.
 - **Phone (push).** The [mobile app](/install/mobile) gets push even when it's closed, delivered end-to-end encrypted through camera.ui Cloud.[^license]
+- **Browser (push).** Chrome, Edge, Firefox and Safari get push straight from your server, also with no camera.ui tab open. See [Push in the browser](#push-in-the-browser).
 
 ## The notification list
 
@@ -31,13 +32,25 @@ The crossed-out bell in the details of a camera alert mutes only that camera for
 
 Phone push needs all of these. If one is missing, alerts only land in the in-app bell:
 
-1. **The native app.** Push only reaches the [mobile app](/install/mobile) from the App Store or Play Store. A browser or the web app (PWA) shows the in-app bell, but never push.
+1. **The native app.** Push to a phone goes to the [mobile app](/install/mobile) from the App Store or Play Store. A browser or the web app (PWA) uses [push in the browser](#push-in-the-browser) instead.
 2. **camera.ui Cloud.** Push is delivered through [camera.ui Cloud](/remote/cloud), so the server needs it enabled and [paired](/remote/pairing) to your account. The app opens the server through that account, a server added with [Connect directly](/install/mobile#directly) gets no push. It also needs an active subscription.
 3. **Turned on.** In the app, open **Settings → Notifications** and turn the master switch on. Once the app may send notifications, the phone signs up for push with the server by itself. If you removed the phone from the device list, tap **Sync this device** to get push again.
 
 **Push repairs itself after a reinstall.** Reinstalling the app, clearing its data or a new phone resets the push token, and the app re-registers with the server in the background. If it can't (the phone's notification permission is off, say), a **Push notifications stopped working** note with a **Fix** button appears on any screen. **Re-sync** in **Settings → Notifications** does the same. The **This device** row only asks for a sync when the server really doesn't know this phone.
 
 **Mute from the push.** Press and hold a camera push and pick **Mute this camera for 1 hour** or **Mute all cameras for 1 hour**. Both apply to this phone only, and alerts about camera.ui itself still come through.
+
+## Push in the browser
+
+Without the app, a browser can get push from your server directly, no camera.ui Cloud needed. Turning on notifications in **Settings → Notifications** in a browser also turns on **This device**, and the browser asks for permission. Later, **This device** switches it on or off, and while the browser has no permission, a note with **Allow** shows above the switches. The browser shows up in the device list as **Web Push**. Each browser and each address of the server is signed up on its own.
+
+- **A trusted certificate.** Browsers only allow push on an address whose certificate they trust: your own domain with an [uploaded certificate](/remote/certificate) or behind a [reverse proxy](/remote/reverse-proxy), or the LAN address on a computer that installed the [downloaded certificate](/admin/system#certificates). On a certificate warning you clicked through, **This device** says so instead of showing the switch.
+- **iPhone and iPad.** Only in camera.ui added to the Home Screen, iOS 16.4 or later. Open the server in Safari, pick **Share → Add to Home Screen**, and turn push on in the app you added.
+- **Internet.** Your server hands the alert to the push service of the browser maker (Google, Mozilla, Apple or Microsoft), so it needs internet access. The alert is end-to-end encrypted on the way, and the browser loads the picture from your server. Chrome and Edge on Windows and Android show it large, Chrome on a Mac and Firefox as a small picture next to the text. Safari, also on iPhone and iPad, shows no picture.
+- **Brave.** Brave turns off the push service it needs. Turn on **Use Google services for push messaging** under `brave://settings/privacy`, then switch **This device** on again.
+- **Not twice.** While camera.ui is open and in front in that browser, the alert only shows in the app. The desktop app has its own notifications, so the switch is not there.
+
+Signing out turns push off for that browser.
 
 ## Push stays private
 
@@ -50,14 +63,14 @@ Alerts are end-to-end encrypted before they leave your server. camera.ui Cloud, 
 **Settings → Notifications** belongs to your account and applies on every device you sign in on.[^device]
 
 - **Master switch.** All notifications on or off. Off for a new account, and the other sections only appear once it's on.
-- **This device.** On a phone, shows whether it gets push. **Sync this device** sets it up again after you removed it from the device list. In the desktop app, this switches native notifications on or off for that computer alone.
+- **This device.** On a phone, shows whether it gets push. **Sync this device** sets it up again after you removed it from the device list. In the desktop app, this switches native notifications on or off for that computer alone. In a browser, it turns [push in the browser](#push-in-the-browser) on or off.
 - **Live View on Events.** Desktop app only, its own card. See [Live view on the desktop](#live-view-on-the-desktop).
 - **Quiet hours.** Silence non-critical alerts during a daily window. Critical alerts still come through, and the in-app list stays current.
 - **Bell.** What the bell lists and counts: **Warnings and errors**, **Cameras**, **Plugins**, **System**, **Automations** and **Sensors**, each with its own switch. Warnings and errors follow only their own switch, wherever they come from. What you switch off still reaches your devices and stays in the full list.
 - **System notifications.** Alerts about camera.ui itself: server and app updates, plugin updates, an update that failed, a plugin crashing or recovering, a worker with cameras or plugins that is offline for two minutes and comes back, remote access that is down for ten minutes and comes back,[^remote] and a [scheduled backup](/admin/backup#scheduled-backups) that failed. Each one has its own switch.[^admin]
 - **Plugin notifications.** Alerts that plugins send, such as a camera going offline or storage filling up. Each plugin has its own switch. Tapping a camera offline or online alert opens that camera's log, where the reason for the outage is usually shown. The NVR's storage, license and cloud sign-in alerts open **Settings → Recordings**.
 - **Sensor notifications.** Which sensors notify you on their own, see [Sensor notifications](#sensor-notifications).
-- **Devices.** The phones and other targets your alerts go to. Rename one, pause it with its switch, or remove it to unregister it for good. Admins also see the devices of the other accounts and the targets of the whole installation, such as the notify targets of Home Assistant. Those follow the admins' settings.
+- **Devices.** The phones, browsers and other targets your alerts go to. Rename one, pause it with its switch, or remove it to unregister it for good. Admins also see the devices of the other accounts and the targets of the whole installation, such as the notify targets of Home Assistant. Those follow the admins' settings.
 
 Alerts arrive in the [instance language](/admin/system#instance-language), the same for every account.
 
@@ -114,7 +127,7 @@ The alert carries the sensor's name and room, and tapping it opens the sensor's 
 **Critical alerts**, like a doorbell ring or an alarm, are delivered immediately and ignore both the cooldown and quiet hours.
 
 [^license]: Push notifications to the mobile apps require an active camera.ui subscription.
-[^device]: The **This device** row and the **Live View on Events** card are the exception. They only affect the phone or computer you are on.
+[^device]: The **This device** row and the **Live View on Events** card are the exception. They only affect the phone, computer or browser you are on.
 [^popup]: Only while the app runs. On Windows and Linux, closing the window quits the app unless [Close to tray](/install/desktop#the-tray-icon) is on.
 [^admin]: Only admins see the system notifications section.
 [^remote]: camera.ui checks its connection to the camera.ui Cloud and its own Cloudflare tunnel. A custom domain behind your own proxy is not checked.

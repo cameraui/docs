@@ -9,6 +9,7 @@ title: Benachrichtigungen
 - **In der App.** Jeder Alarm landet in der Glocke und in der [Benachrichtigungsliste](#die-benachrichtigungsliste), auf jedem Gerät.
 - **Desktop-App.** Während sie läuft, auch im Tray, zeigt sie native System-Benachrichtigungen für den Server, mit dem sie verbunden ist, außer solange ihr Fenster im Vordergrund ist. Keine Cloud und kein Konto nötig.
 - **Handy (Push).** Die [Mobile-App](/de/install/mobile) erhält Push auch bei geschlossener App, Ende-zu-Ende-verschlüsselt zugestellt über camera.ui Cloud.[^license]
+- **Browser (Push).** Chrome, Edge, Firefox und Safari bekommen Push direkt von deinem Server, auch ohne offenen camera.ui-Tab. Siehe [Push im Browser](#push-im-browser).
 
 ## Die Benachrichtigungsliste
 
@@ -31,13 +32,25 @@ Die durchgestrichene Glocke in den Details eines Kamera-Alarms schaltet nur dies
 
 Push aufs Handy braucht alles davon. Fehlt eines, landen Alarme nur in der In-App-Glocke:
 
-1. **Die native App.** Push erreicht nur die [Mobile-App](/de/install/mobile) aus dem App Store oder Play Store. Ein Browser oder die Web-App (PWA) zeigt die In-App-Glocke, aber nie Push.
+1. **Die native App.** Push aufs Handy geht an die [Mobile-App](/de/install/mobile) aus dem App Store oder Play Store. Ein Browser oder die Web-App (PWA) nutzt stattdessen [Push im Browser](#push-im-browser).
 2. **camera.ui Cloud.** Push wird über [camera.ui Cloud](/de/remote/cloud) zugestellt, der Server braucht sie also aktiviert und mit deinem Konto [gekoppelt](/de/remote/pairing). Die App öffnet den Server über dieses Konto, ein mit [Direkt verbinden](/de/install/mobile#direkt) hinzugefügter Server bekommt keinen Push. Außerdem ist ein aktives Abo nötig.
 3. **Eingeschaltet.** Öffne in der App **Einstellungen → Benachrichtigungen** und schalte den Hauptschalter ein. Sobald die App Benachrichtigungen senden darf, meldet sich das Handy von selbst beim Server für Push an. Hast du das Handy aus der Geräteliste entfernt, tippe auf **Dieses Gerät synchronisieren**, um wieder Push zu bekommen.
 
 **Push repariert sich nach einer Neuinstallation selbst.** Neu installieren, App-Daten löschen oder ein neues Handy setzt den Push-Token zurück, und die App registriert sich im Hintergrund neu beim Server. Klappt das nicht (etwa weil die Benachrichtigungs-Berechtigung aus ist), erscheint auf jedem Bildschirm ein Hinweis **Push-Nachrichten kommen nicht mehr an** mit einem **Beheben**-Button. **Erneut synchronisieren** unter **Einstellungen → Benachrichtigungen** tut dasselbe. Die Zeile **Dieses Gerät** verlangt nur dann eine Synchronisierung, wenn der Server dieses Handy wirklich nicht kennt.
 
 **Stummschalten aus dem Push.** Halte einen Kamera-Push gedrückt und wähle **Diese Kamera 1 Stunde stummschalten** oder **Alle Kameras 1 Stunde stummschalten**. Beides gilt nur für dieses Handy, Alarme über camera.ui selbst kommen weiter an.
+
+## Push im Browser
+
+Auch ohne App kann ein Browser Push direkt von deinem Server bekommen, camera.ui Cloud ist dafür nicht nötig. Schaltest du im Browser unter **Einstellungen → Benachrichtigungen** die Benachrichtigungen ein, ist auch **Dieses Gerät** an, und der Browser fragt nach der Erlaubnis. Danach schaltest du es mit **Dieses Gerät** an oder aus, und solange der Browser keine Erlaubnis hat, steht über den Schaltern ein Hinweis mit **Erlauben**. Der Browser steht als **Web Push** in der Geräteliste. Jeder Browser und jede Adresse des Servers wird einzeln angemeldet.
+
+- **Ein vertrauenswürdiges Zertifikat.** Browser erlauben Push nur auf einer Adresse, deren Zertifikat sie vertrauen: deine eigene Domain mit [hochgeladenem Zertifikat](/de/remote/certificate) oder hinter einem [Reverse Proxy](/de/remote/reverse-proxy), oder die LAN-Adresse auf einem Computer, der das [heruntergeladene Zertifikat](/de/admin/system#zertifikate) installiert hat. Nach einer weggeklickten Zertifikatswarnung sagt **Dieses Gerät** das, statt den Schalter zu zeigen.
+- **iPhone und iPad.** Nur in camera.ui auf dem Home-Bildschirm, ab iOS 16.4. Öffne den Server in Safari, wähle **Teilen → Zum Home-Bildschirm** und schalte Push in der hinzugefügten App ein.
+- **Internet.** Dein Server gibt den Alarm an den Push-Dienst des Browser-Herstellers (Google, Mozilla, Apple oder Microsoft), er braucht also Internetzugang. Unterwegs ist der Alarm Ende-zu-Ende-verschlüsselt, das Bild lädt der Browser von deinem Server. Chrome und Edge unter Windows und Android zeigen es groß, Chrome auf dem Mac und Firefox klein neben dem Text. Safari zeigt kein Bild, auch nicht auf iPhone und iPad.
+- **Brave.** Brave schaltet den nötigen Push-Dienst ab. Schalte unter `brave://settings/privacy` die Google-Dienste für Push-Nachrichten ein und danach **Dieses Gerät** wieder an.
+- **Nicht doppelt.** Solange camera.ui in diesem Browser offen und im Vordergrund ist, erscheint der Alarm nur in der App. Die Desktop-App hat eigene Benachrichtigungen, dort fehlt der Schalter.
+
+Abmelden schaltet Push für diesen Browser aus.
 
 ## Push bleibt privat
 
@@ -50,14 +63,14 @@ Alarme werden Ende-zu-Ende-verschlüsselt, bevor sie deinen Server verlassen. ca
 **Einstellungen → Benachrichtigungen** gehört zu deinem Konto und gilt auf jedem Gerät, auf dem du dich anmeldest.[^device]
 
 - **Hauptschalter.** Alle Benachrichtigungen an oder aus. Bei einem neuen Konto aus, die übrigen Bereiche erscheinen erst, wenn er an ist.
-- **Dieses Gerät.** Zeigt auf dem Handy, ob es Push bekommt. **Dieses Gerät synchronisieren** richtet es wieder ein, nachdem du es aus der Geräteliste entfernt hast. In der Desktop-App schaltest du hier die nativen Benachrichtigungen für diesen einen Computer an oder aus.
+- **Dieses Gerät.** Zeigt auf dem Handy, ob es Push bekommt. **Dieses Gerät synchronisieren** richtet es wieder ein, nachdem du es aus der Geräteliste entfernt hast. In der Desktop-App schaltest du hier die nativen Benachrichtigungen für diesen einen Computer an oder aus. Im Browser schaltest du hier [Push im Browser](#push-im-browser) an oder aus.
 - **Live-Bild bei Ereignissen.** Nur in der Desktop-App, eine eigene Karte. Siehe [Live-Bild am Computer](#live-bild-am-computer).
 - **Ruhezeiten.** Nicht-kritische Alarme in einem täglichen Zeitfenster stummschalten. Kritische Alarme kommen trotzdem durch, und die In-App-Liste bleibt aktuell.
 - **Glocke.** Was die Glocke auflistet und zählt: **Warnungen und Fehler**, **Kameras**, **Plugins**, **System**, **Automationen** und **Sensoren**, jeweils mit eigenem Schalter. Warnungen und Fehler richten sich nur nach ihrem eigenen Schalter, egal woher sie kommen. Was du ausschaltest, kommt weiter auf deinen Geräten an und bleibt in der ganzen Liste.
 - **System-Benachrichtigungen.** Hinweise zu camera.ui selbst: Server- und App-Updates, Plugin-Updates, ein gescheitertes Update, ein Plugin, das abstürzt oder sich wieder fängt, ein Worker mit Kameras oder Plugins, der zwei Minuten offline ist und wiederkommt, ein Fernzugriff, der zehn Minuten ausfällt und wiederkommt,[^remote] und ein gescheitertes [geplantes Backup](/de/admin/backup#geplante-backups). Jeder Eintrag hat einen eigenen Schalter.[^admin]
 - **Plugin-Benachrichtigungen.** Hinweise, die Plugins senden, etwa wenn eine Kamera offline geht oder der Speicher volläuft. Jedes Plugin hat einen eigenen Schalter. Tippst du auf einen Kamera-offline- oder -online-Alarm, öffnet sich das Log dieser Kamera, wo der Grund für den Ausfall meist zu sehen ist. Speicher-, Lizenz- und Cloud-Anmelde-Hinweise des NVR öffnen **Einstellungen → Aufnahmen**.
 - **Sensor-Benachrichtigungen.** Welche Sensoren dich selbst benachrichtigen, siehe [Sensor-Benachrichtigungen](#sensor-benachrichtigungen).
-- **Geräte.** Die Handys und anderen Ziele, an die deine Alarme gehen. Benenne eines um, pausiere es mit seinem Schalter oder entferne es ganz. Admins sehen auch die Geräte der anderen Konten und die Ziele der ganzen Installation, etwa die Notify-Ziele von Home Assistant. Diese richten sich nach den Einstellungen der Admins.
+- **Geräte.** Die Handys, Browser und anderen Ziele, an die deine Alarme gehen. Benenne eines um, pausiere es mit seinem Schalter oder entferne es ganz. Admins sehen auch die Geräte der anderen Konten und die Ziele der ganzen Installation, etwa die Notify-Ziele von Home Assistant. Diese richten sich nach den Einstellungen der Admins.
 
 Alarme kommen in der [Instanzsprache](/de/admin/system#instanzsprache), für alle Konten gleich.
 
@@ -114,7 +127,7 @@ Der Alarm trägt Namen und Raum des Sensors, ein Tipp darauf öffnet den Verlauf
 **Kritische Alarme**, etwa ein Türklingel-Läuten oder ein Alarm, werden sofort zugestellt und ignorieren sowohl die Sperrzeit als auch die Ruhezeiten.
 
 [^license]: Push-Benachrichtigungen an die Mobile-Apps erfordern ein aktives camera.ui-Abo.
-[^device]: Die Zeile **Dieses Gerät** und die Karte **Live-Bild bei Ereignissen** sind die Ausnahme. Sie betreffen nur das Handy oder den Computer, an dem du gerade bist.
+[^device]: Die Zeile **Dieses Gerät** und die Karte **Live-Bild bei Ereignissen** sind die Ausnahme. Sie betreffen nur das Handy, den Computer oder den Browser, an dem du gerade bist.
 [^popup]: Nur solange die App läuft. Unter Windows und Linux beendet Schließen des Fensters die App, außer [In den Tray schließen](/de/install/desktop#das-tray-symbol) ist an.
 [^admin]: Den Bereich mit den System-Benachrichtigungen sehen nur Admins.
 [^remote]: camera.ui prüft die Verbindung zur camera.ui Cloud und den eigenen Cloudflare-Tunnel. Eine eigene Domain hinter deinem Proxy prüft camera.ui nicht.
