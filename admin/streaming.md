@@ -10,7 +10,7 @@ title: Streaming
 
 Other apps take each camera stream over RTSP, on port 2001 by default.[^desktop] A camera's settings show the RTSP URL of each of its streams under **Streaming**.
 
-- **Username** and **Password.** The login other apps use for the streams. A new installation starts with the username `cameraui` and a random password. An older one may still use `admin` and `admin`, which anyone on your network can guess, so change it there. Apps that use the old login need the new one.
+- **Username** and **Password.** The login other apps use for the streams. A new installation starts with the username `cameraui` and a random password. An installation that still used `admin` and `admin` gets a random password with its update and keeps the username. Apps that use the old login need the new one.
 - **Default query.** What an app gets when its RTSP URL asks for nothing else: **Video and audio** by default. The other choices narrow it to the video or to MP4 codecs, or widen it to every audio track or every track. **Own query** takes any query the streaming engine understands.
 
 ## ONVIF
