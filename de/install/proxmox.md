@@ -91,17 +91,15 @@ pct exec <CTID> -- docker exec cameraui nvidia-smi
 Dieser Weg hängt an NVIDIAs Installer-Archiv und daran, dass der Host-Treiber gesund bleibt; nach einem Host-Treiber-Update braucht der Container einen Reboot zum Nachsynchronisieren. Wenn es bricht, funktioniert der VM-Weg immer. Reports und Fixes sind im [docker-Repo](https://github.com/cameraui/docker) willkommen.
 :::
 
-## Aufnahmen auf einer dedizierten Platte oder einem NAS
+## Aufnahmen auf einer dedizierten Platte
 
-Aufnahmen landen standardmäßig auf dem eigenen Volume des Containers. Für eine größere Platte, ein NAS-Share oder einen zusammengefassten Pool reichst du diesen Speicher in den Container und setzt den NVR-Speicherpfad darauf.
-
-Unprivilegierte Container können NFS/CIFS-Shares nicht selbst mounten. Mounte das Share auf dem **Proxmox-Host** und reiche es als Mountpoint in den Container:
+Aufnahmen landen standardmäßig auf dem eigenen Volume des Containers. Für eine größere Platte oder einen zusammengefassten Pool mountest du sie auf dem **Proxmox-Host** und reichst sie als Mountpoint in den Container:
 
 ```bash
-pct set <CTID> -mp0 /mnt/nas/recordings,mp=/mnt/recordings
+pct set <CTID> -mp0 /mnt/recordings-disk,mp=/mnt/recordings
 ```
 
-Setze dann den NVR-**Speicherpfad** auf `/mnt/recordings` (Einstellungen → Aufnahmen → Speicher), oder siehe den [Speicher-Abschnitt](/de/install/docker#speicher-für-aufnahmen) der Docker-Seite.
+Setze dann den NVR-**Speicherpfad** auf `/mnt/recordings` (Einstellungen → Aufnahmen → Speicher), oder siehe den [Speicher-Abschnitt](/de/install/docker#speicher-für-aufnahmen) der Docker-Seite. Ein NFS- oder SMB-Share eignet sich dafür nicht: Die Ereignis-Datenbanken neben dem Material brauchen eine lokale Disk, siehe [Speicher & Aufbewahrung](/de/recording/storage#wo-aufnahmen-liegen).
 
 ::: warning FUSE-Mounts (mergerfs, rclone) brauchen Sonderbehandlung
 Ein FUSE-Mount (etwa ein **mergerfs**-Pool, der mehrere Platten zusammenfasst) propagiert **nicht** wie ein normales Dateisystem in einen (unprivilegierten) Container. Ist der FUSE-Mount nicht **vor dem Container-Start** auf dem Host aktiv, sieht der Container den leeren Mountpoint auf der Root-Disk des Hosts statt den Pool. Aufnahmen landen dann auf der kleinen OS-Platte und werden innerhalb von Minuten wieder rotiert.

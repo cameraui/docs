@@ -10,6 +10,8 @@ Standardmäßig liegen Aufnahmen bei den übrigen camera.ui-Daten. Ab mehr als e
 
 Eine lokale Disk oder ein Symlink darauf ist in Ordnung. Eine **Netzwerkfreigabe (NAS, SMB, NFS) nicht**: Erkennungs-Ereignisse, Timeline-Markierungen und Suchindex liegen als Datenbanken neben dem Material, und die brauchen Dateisperren, die Netzwerk-Dateisysteme nicht zuverlässig bereitstellen. Kaputt geht dort die Ereignis-Datenbank, nicht das Video. Liegt dein Speicher auf einem NAS, lass camera.ui auf dem NAS laufen und nimm dort lokal auf.
 
+Die Disk muss mit dem ständigen Schreiben mithalten. Tragbare 2,5-Zoll-USB-Platten (meist SMR) hängen dabei auch mal eine Minute oder länger. Einen kurzen Hänger überbrückt camera.ui im Speicher, ein längerer kostet Minuten der Aufnahme und erscheint als Band in der [Zeitleiste](/de/recording/timeline-playback#wenn-eine-kamera-nicht-aufgenommen-hat). Eine Desktop- oder NAS-Platte (CMR) oder eine SSD hält mit.
+
 Ein Verbund lokaler Disks mit mergerfs funktioniert. Mit `cache.files=off`, der Vorgabe seit mergerfs 2.41, öffnen sich diese Datenbanken nur mit mergerfs ab 2.41 auf Linux ab 6.6. Sonst meldet das NVR-Plugin beim Start `disk I/O error: no such device`. Nimm dort `cache.files=partial`.
 
 Fehlt beim Start eine Disk des Verbunds, nennt das Log die betroffene Datei und dass eine Disk fehlen kann. Das NVR-Plugin entfernt dann keine Reste aus dieser Datei, bis die Disk wieder da ist. Kommt die Meldung mit allen Disks bei jedem Start wieder, bleibt das so. Kaputt geht nichts, die Reste belegen nur Platz.

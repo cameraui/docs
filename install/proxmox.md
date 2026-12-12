@@ -91,17 +91,15 @@ pct exec <CTID> -- docker exec cameraui nvidia-smi
 This path depends on NVIDIA's installer archive and on the host driver staying healthy; after a host driver update the container needs a reboot to re-sync. If it breaks, the VM route always works. Reports and fixes are welcome in the [docker repo](https://github.com/cameraui/docker).
 :::
 
-## Recordings on a dedicated disk or NAS
+## Recordings on a dedicated disk
 
-Recordings default to the container's own volume. For a bigger disk, NAS share or merged pool, hand that storage into the container and set the NVR's storage path to it.
-
-Unprivileged containers cannot mount NFS/CIFS shares themselves. Mount the share on the **Proxmox host** and hand it into the container as a mount point:
+Recordings default to the container's own volume. For a bigger disk or a merged pool, mount it on the **Proxmox host** and hand it into the container as a mount point:
 
 ```bash
-pct set <CTID> -mp0 /mnt/nas/recordings,mp=/mnt/recordings
+pct set <CTID> -mp0 /mnt/recordings-disk,mp=/mnt/recordings
 ```
 
-Then set the NVR **Storage Path** to `/mnt/recordings` (Settings → Recordings → Storage), or see the [storage section](/install/docker#storage-for-recordings) of the Docker page.
+Then set the NVR **Storage Path** to `/mnt/recordings` (Settings → Recordings → Storage), or see the [storage section](/install/docker#storage-for-recordings) of the Docker page. An NFS or SMB share is not suited for this: the event databases next to the footage need a local disk, see [Storage & retention](/recording/storage#where-recordings-are-stored).
 
 ::: warning FUSE mounts (mergerfs, rclone) need extra care
 A FUSE mount (such as a **mergerfs** pool merging several drives) does not propagate into an (unprivileged) container the way a normal filesystem does. If the FUSE mount isn't active on the host **before the container starts**, the container sees the empty mountpoint on the host's root disk instead of the pool. Recordings then land on the small OS disk and get rotated away within minutes.
