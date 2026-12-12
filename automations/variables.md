@@ -37,6 +37,7 @@ Audio events are `doorbell`, `glass_break`, `siren`, `speaking`, `gunshot`, `dog
 | `sensor.sensorType` | The kind of sensor, such as `contact`, `motion`, `object`, `face`, `licensePlate` or `temperature` |
 | `sensor.sensorId` | ID of the sensor |
 | `sensor.assignedCameraIds` | IDs of the cameras the sensor belongs to, comma-separated |
+| `sensor.heldMs` | With **For at least**: how long the value has held, in milliseconds |
 
 A value with several parts also appears field by field: a PTZ position as `sensor.value.pan`, a list of recognized names as `sensor.value.0`, `sensor.value.1` and `sensor.value.length`.
 
@@ -83,7 +84,14 @@ A webhook is called with `POST` and a JSON object as body.
 | `geo.lat`, `geo.lon` | The reported position |
 | `geo.distance` | Distance to the zone's center in meters, rounded |
 
-**Schedule** and **Manual** start a flow without variables.
+## Sunrise & sunset
+
+| Variable | Value |
+|---|---|
+| `sun.event` | `dawn`, `sunrise`, `sunset` or `dusk` |
+| `sun.time` | Time of the event as `HH:MM`, the offset not included |
+
+**Schedule** starts a flow without variables, and so does **Manual**, unless another automation starts it: each of its **Input** values arrives as `input.<name>`.
 
 ## Results of actions
 
@@ -104,6 +112,15 @@ A webhook is called with `POST` and a JSON object as body.
 | `camera.id`, `camera.name` | **Camera Control** | The camera it changed |
 | `previous.success` | Most actions | `true` or `false` for the last step that ran |
 | `previous.result` | Most actions | `snapshot_captured`, `snapshot_failed`, `detected`, `not_detected`, `no_response`, `assistant_replied` or `assistant_silent` |
+| `wait.timedOut` | **Wait for** | `true` when the time ran out |
+| `wait.property`, `wait.value` | **Wait for** a sensor value | The property and the value that came |
+| `wait.label`, `wait.confidence`, `wait.faces`, `wait.plates`, `wait.cameraId`, `wait.cameraName`, `wait.eventId` | **Wait for** a detection | The detection that came, like the `event.*` values |
+| `automation.output` | **Automation** with **Wait until done** | The other automation's **Output** as JSON |
+| `automation.output.<label>` | **Automation** with **Wait until done** | Each of its fields, a space or sign in the label becomes `_` |
+
+## Stored values
+
+`state.<name>` and `global.<name>` hold what **Set variable** keeps between runs, see [Building automations](/automations/#passing-values-between-steps). They are there from the first step of every run, one that was never set is empty.
 
 ## Time and arithmetic
 

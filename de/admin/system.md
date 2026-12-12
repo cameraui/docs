@@ -10,9 +10,9 @@ Die Seite **Einstellungen → System** (nur Admins) kümmert sich um die Version
 
 Sie zeigt die **Server**-Version, und in der Desktop- und der mobilen App die **App**-Version. Installiert wird auf der [Updates-Seite](/de/install/updating#die-updates-seite); hier bleiben **Verwalten**, das jede veröffentlichte Version zum gezielten Installieren auflistet, und **Beta-Updates**, der Schalter oben auf der Seite, der entscheidet, ob Vorabversionen überhaupt angeboten werden. Braucht eine installierte Version einen Neustart, zeigt die Versionszeile beide an und bietet **Neustart**. Siehe [Aktualisieren](/de/install/updating), wie Updates plattformübergreifend funktionieren.
 
-## Sprache und Einheiten
+## Sprache, Einheiten und Standort
 
-Die Karte **Sprache & Einheiten** hält zwei Einstellungen für die ganze Installation, **Speichern** übernimmt sie.
+Die Karte **Sprache, Einheiten & Standort** hält Einstellungen für die ganze Installation, **Speichern** übernimmt sie.
 
 ### Instanzsprache
 
@@ -21,6 +21,10 @@ Die Karte **Sprache & Einheiten** hält zwei Einstellungen für die ganze Instal
 ### Einheiten
 
 **Einheiten** legt fest, wie Messwerte und Längen angezeigt werden, metrisch (°C, km, m) oder imperial (°F, mi, ft). Das gilt überall, wo ein Messwert erscheint oder eingegeben wird: im Sensorstatus, bei Zieltemperaturen von Thermostaten, in Automationen, in den Antworten des Assistenten und in KI-Beschreibungen, außerdem für die Längen im [Grundriss](/de/cameras/floor-plan) und den Radius eines Geofence. Schwellen in Automationen behalten beim Wechsel ihren Wert, sie werden nur in der anderen Einheit angezeigt.
+
+### Standort
+
+**Breitengrad** und **Längengrad** verorten die Installation für Sonnenauf- und -untergang in [Automationen](/de/automations/). **Dieses Gerät nutzen** übernimmt die Position, die der Browser meldet. Ohne Standort löst ein Sonnen-Trigger nie aus, und ein Zeitbereich mit Sonnenzeit bricht den Ablauf mit einem Fehler ab.
 
 ## Server
 

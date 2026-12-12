@@ -10,9 +10,9 @@ The **Settings → System** page (admins only) handles the server's version, the
 
 It shows the **server** version, and the **app** version in the desktop and mobile apps. Installing updates happens on the [Updates page](/install/updating#the-updates-page); what stays here is **Manage**, which lists every published version to install a specific one, and **Beta updates**, the toggle at the top of the page that decides whether pre-releases are offered at all. When an installed version needs a restart to take effect, the version line shows both and offers **Restart**. See [Updating](/install/updating) for how updates work across platforms.
 
-## Language and units
+## Language, units and location
 
-The **Language & units** card holds two settings for the whole installation, **Save** applies them.
+The **Language, units & location** card holds settings for the whole installation, **Save** applies them.
 
 ### Instance language
 
@@ -21,6 +21,10 @@ The **Language & units** card holds two settings for the whole installation, **S
 ### Units
 
 **Units** decides how readings and lengths are shown, metric (°C, km, m) or imperial (°F, mi, ft). It applies wherever a reading appears or is entered: sensor states, thermostat targets, automations, the assistant's answers and AI descriptions, and also to the lengths on the [floor plan](/cameras/floor-plan) and the radius of a geofence. Automation thresholds keep their value when you switch, they are only shown in the other unit.
+
+### Location
+
+**Latitude** and **Longitude** place the installation for sunrise and sunset in [automations](/automations/). **Use this device** takes the position the browser reports. Without a location a sun trigger never fires and a time range with a sun time stops the flow with an error.
 
 ## Server
 

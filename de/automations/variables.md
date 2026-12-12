@@ -37,6 +37,7 @@ Audio-Ereignisse sind `doorbell`, `glass_break`, `siren`, `speaking`, `gunshot`,
 | `sensor.sensorType` | Die Art des Sensors, etwa `contact`, `motion`, `object`, `face`, `licensePlate` oder `temperature` |
 | `sensor.sensorId` | ID des Sensors |
 | `sensor.assignedCameraIds` | IDs der Kameras, zu denen der Sensor gehört, durch Kommas getrennt |
+| `sensor.heldMs` | Mit **Seit mindestens**: wie lange der Wert schon anliegt, in Millisekunden |
 
 Ein Wert aus mehreren Teilen steht zusätzlich Feld für Feld bereit: eine PTZ-Position als `sensor.value.pan`, eine Liste erkannter Namen als `sensor.value.0`, `sensor.value.1` und `sensor.value.length`.
 
@@ -83,7 +84,14 @@ Ein Webhook wird mit `POST` und einem JSON-Objekt als Body aufgerufen.
 | `geo.lat`, `geo.lon` | Die gemeldete Position |
 | `geo.distance` | Abstand zur Mitte der Zone in Metern, gerundet |
 
-**Zeitplan** und **Manuell** starten einen Ablauf ohne Variablen.
+## Sonnenauf- & -untergang
+
+| Variable | Wert |
+|---|---|
+| `sun.event` | `dawn`, `sunrise`, `sunset` oder `dusk` |
+| `sun.time` | Uhrzeit des Ereignisses als `HH:MM`, ohne den Versatz |
+
+**Zeitplan** startet einen Ablauf ohne Variablen, **Manuell** ebenso, außer eine andere Automation startet ihn: dann kommt jeder ihrer **Eingabe**-Werte als `input.<name>` an.
 
 ## Ergebnisse von Aktionen
 
@@ -104,6 +112,15 @@ Ein Webhook wird mit `POST` und einem JSON-Objekt als Body aufgerufen.
 | `camera.id`, `camera.name` | **Kamera-Steuerung** | Die geänderte Kamera |
 | `previous.success` | Die meisten Aktionen | `true` oder `false` für den zuletzt ausgeführten Schritt |
 | `previous.result` | Die meisten Aktionen | `snapshot_captured`, `snapshot_failed`, `detected`, `not_detected`, `no_response`, `assistant_replied` oder `assistant_silent` |
+| `wait.timedOut` | **Warten auf** | `true`, wenn die Zeit abgelaufen ist |
+| `wait.property`, `wait.value` | **Warten auf** einen Sensorwert | Die Eigenschaft und der Wert, der kam |
+| `wait.label`, `wait.confidence`, `wait.faces`, `wait.plates`, `wait.cameraId`, `wait.cameraName`, `wait.eventId` | **Warten auf** eine Erkennung | Die Erkennung, die kam, wie die `event.*`-Werte |
+| `automation.output` | **Automatisierung** mit **Warten, bis fertig** | Die **Ausgabe** der anderen Automation als JSON |
+| `automation.output.<label>` | **Automatisierung** mit **Warten, bis fertig** | Jedes ihrer Felder, ein Leerzeichen oder Sonderzeichen im Label wird zu `_` |
+
+## Gespeicherte Werte
+
+`state.<name>` und `global.<name>` halten, was **Variable setzen** zwischen Läufen behält, siehe [Automationen erstellen](/de/automations/#werte-zwischen-schritten-weitergeben). Sie stehen ab dem ersten Schritt jedes Laufs bereit, ein nie gesetzter ist leer.
 
 ## Zeit und Rechnen
 
