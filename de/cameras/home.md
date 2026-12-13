@@ -12,7 +12,7 @@ Mit der Startseite öffnet camera.ui. Die Leiste oben enthält ihre Seiten: **Ka
 
 - **Kameras.** Jede Kamera als Karte, darüber die neuesten Ereignisse. Eine neue Kamera kommt von selbst ans Ende. Ohne Kameras bringt **Jetzt starten** Admins dazu, [eine hinzuzufügen](/de/cameras/add-camera).
 - **Zuhause.** Deine eigene Seite. Sie ist anfangs leer, und du legst darauf, was du willst, aus jedem Raum.
-- **Räume.** Die Seite eines Raums füllt sich selbst mit seinen Kameras und Sensoren, und neue erscheinen von selbst, solange **Neue Geräte zeigen** an ist. Ein Sensor ohne Raum erscheint auf keiner Seite von selbst, die [Kategorien](/de/cameras/home-customize#kategorien) erreichen ihn trotzdem.
+- **Räume.** Die Seite eines Raums füllt sich selbst mit seinen Kameras und Sensoren, und neue erscheinen von selbst, solange **Neue Geräte zeigen** an ist.
 
 **Startseite öffnet mit** unter **Einstellungen → Erscheinungsbild** legt die erste Seite pro Gerät fest, so kann ein Tablet in der Küche mit der Küche öffnen. Admins legen mit dem Plus neben den Seiten einen Raum an. Beim Bearbeiten blendet das Auge an einem Raum ihn aus, und Ziehen ändert die Reihenfolge. Am Handy geht das über **Räume anordnen** im Raum-Menü.
 

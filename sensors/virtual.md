@@ -20,6 +20,7 @@ Creating, renaming, and deleting virtual sensors needs admin.
 - **Input names.** For a media player with inputs: the inputs to switch between, HDMI 1 or Netflix say. Press Enter after each name. HomeKit shows them as the TV's inputs, Home Assistant as its sources.
 - **Kind.** For a contact, cover, valve, humidifier or media player: what it is exactly, a door or a window, a blind or a curtain, a TV or a speaker say. The controls draw it that way, and Home Assistant and HomeKit show it as that device where they have one. You can change it later in the sensor's edit dialog.
 - **Device.** Puts the sensor into a device, see [Group into a device](#group-into-a-device).
+- **Room.** Where the sensor is, **Default** until you pick one. In an existing device it takes the device's room.
 - **Expose sensor.** Whether HomeKit, Home Assistant and MQTT get the sensor. On by default.
 
 The sensor starts in its idle state: off, closed, locked, or disarmed, depending on the type. It belongs to no camera until you assign cameras from its row; it then shows up in their Overview.[^cameradelete]

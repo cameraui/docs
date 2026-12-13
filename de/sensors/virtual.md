@@ -20,6 +20,7 @@ Erstellen, Umbenennen und Löschen virtueller Sensoren erfordert Admin-Rechte.
 - **Namen der Eingänge.** Bei einem Mediaplayer mit Eingängen: die Eingänge, zwischen denen du umschaltest, etwa HDMI 1 oder Netflix. Drück nach jedem Namen Enter. HomeKit zeigt sie als Eingänge des Fernsehers, Home Assistant als seine Quellen.
 - **Art.** Bei Kontakt, Abdeckung, Ventil, Luftbefeuchter und Mediaplayer: was er genau ist, etwa eine Tür oder ein Fenster, eine Jalousie oder ein Vorhang, ein Fernseher oder ein Lautsprecher. Die Steuerung zeichnet ihn so, Home Assistant und HomeKit zeigen ihn als dieses Gerät, wo sie eines dafür haben. Du kannst sie später im Bearbeiten-Dialog des Sensors ändern.
 - **Gerät.** Steckt den Sensor in ein Gerät, siehe [In ein Gerät gruppieren](#in-ein-gerät-gruppieren).
+- **Raum.** Wo der Sensor ist, **Standard**, bis du einen wählst. In einem bestehenden Gerät übernimmt er den Raum des Geräts.
 - **Sensor freigeben.** Ob HomeKit, Home Assistant und MQTT den Sensor bekommen. Standardmäßig an.
 
 Der Sensor startet im Ruhezustand: aus, geschlossen, verriegelt oder deaktiviert, je nach Typ. Er gehört keiner Kamera, bis du über seine Zeile Kameras zuweist; dann taucht er in deren Übersicht auf.[^cameradelete]

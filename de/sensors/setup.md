@@ -58,7 +58,7 @@ Klicke auf eine Zeile, um den Sensor zu bearbeiten:
 
 - **Name.** Wie der Sensor überall erscheint. In einem Gerät ist das sein eigener Name hinter dem Gerätenamen.
 - **ID.** Die Adresse des Sensors in dem System, aus dem er kommt, schreibgeschützt. Wird nur gezeigt, wenn der Sensor eine hat.
-- **Raum.** Wo der Sensor ist. Ein Sensor aus Home Assistant bringt seinen Bereich mit, und setzt du ihn im [Grundriss](/de/cameras/floor-plan), wird der Raum mitgesetzt. Die eigenen Sensoren einer Kamera sind im Raum ihrer Kamera.
+- **Raum.** Wo der Sensor ist. Ein Sensor aus Home Assistant bringt seinen Bereich mit, und setzt du ihn im [Grundriss](/de/cameras/floor-plan), wird der Raum mitgesetzt. Die eigenen Sensoren einer Kamera sind im Raum ihrer Kamera. Ohne Raum ist ein Sensor wie eine Kamera in **Standard**, und ein gelöschter Raum gibt seine Sensoren ebenfalls an **Standard** ab.
 - **Zugewiesene Kameras.** Wähle beliebig viele Kameras. Der Sensor erscheint bei diesen Kameras und kann deren Erkennung auslösen. Kamera-Hardware ist fest an ihre Kamera gebunden und lässt sich nicht umziehen.
 - **Sensor freigeben.** Ob der Sensor in HomeKit, Home Assistant und MQTT erscheint.
 - **Benachrichtigungen.** Für Sensoren, die [selbst benachrichtigen](/de/notifications/#sensor-benachrichtigungen) können. **Benachrichtigungs-Einstellungen** öffnet deine Auswahl der Sensoren, **Automation erstellen** eine neue Automation mit dem Sensor als Auslöser.

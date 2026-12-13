@@ -12,7 +12,7 @@ Home is where camera.ui opens. The bar at the top holds its pages: **Cameras**, 
 
 - **Cameras.** Every camera as a card, with the latest events above. A new camera joins at the end by itself. With no cameras yet, **Get started** takes admins to [add one](/cameras/add-camera).
 - **Home.** Your own page. It starts empty, and you put on it whatever you like from any room.
-- **Rooms.** A room's page fills itself with the cameras and sensors of that room, and new ones appear by themselves while **Show new devices** is on. A sensor without a room shows on no page by itself, the [categories](/cameras/home-customize#categories) still reach it.
+- **Rooms.** A room's page fills itself with the cameras and sensors of that room, and new ones appear by themselves while **Show new devices** is on.
 
 **Home opens with** under **Settings → Appearance** sets the first page per device, so a tablet in the kitchen can open on the kitchen. Admins create a room with the plus next to the pages. While you edit, the eye on a room hides it and dragging a room changes the order. On a phone that is **Arrange rooms** in the room menu.
 

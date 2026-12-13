@@ -58,7 +58,7 @@ Click a row to edit the sensor:
 
 - **Name.** How the sensor appears everywhere. In a device this is its own name after the device name.
 - **ID.** The sensor's address in the system it comes from, read-only. Only shown when the sensor has one.
-- **Room.** Where the sensor is. A sensor from Home Assistant brings its area along, and placing it on the [floor plan](/cameras/floor-plan) sets the room too. A camera's own sensors are in their camera's room.
+- **Room.** Where the sensor is. A sensor from Home Assistant brings its area along, and placing it on the [floor plan](/cameras/floor-plan) sets the room too. A camera's own sensors are in their camera's room. Without a room a sensor is in **Default**, like a camera, and a deleted room hands its sensors to **Default** too.
 - **Assigned cameras.** Pick any number of cameras. The sensor shows up on those cameras and can trigger their detection. Camera hardware is fixed to its camera and can't be re-assigned.
 - **Expose sensor.** Whether the sensor shows up in HomeKit, Home Assistant, and MQTT.
 - **Notifications.** For sensors that can [notify on their own](/notifications/#sensor-notifications). **Notification settings** opens your choice of sensors, **Create automation** a new automation with the sensor as trigger.
