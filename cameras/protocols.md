@@ -28,7 +28,7 @@ The path after the address is camera-specific; the camera's manual or app has it
 | Protocol | Use it for |
 |---|---|
 | **ISAPI** | Hikvision two-way audio (add it alongside an RTSP source). |
-| **DVRIP** | Dahua and compatible recorders (also known as NetSurveillance / Sofia / XMeye). |
+| **DVRIP** | Recorders and cameras that use the XMeye app (also known as NetSurveillance or Sofia). |
 
 ## Brand and smart-home integrations
 

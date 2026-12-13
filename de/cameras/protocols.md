@@ -28,7 +28,7 @@ Der Pfad nach der Adresse ist kameraspezifisch, er steht im Handbuch oder in der
 | Protokoll | Wofür |
 |---|---|
 | **ISAPI** | Hikvision-Gegensprechen (zusätzlich zu einer RTSP-Quelle hinzufügen). |
-| **DVRIP** | Dahua und kompatible Rekorder (auch NetSurveillance / Sofia / XMeye). |
+| **DVRIP** | Rekorder und Kameras, die die XMeye-App nutzen (auch NetSurveillance oder Sofia). |
 
 ## Marken- und Smart-Home-Integrationen
 
