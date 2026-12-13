@@ -36,7 +36,8 @@ Bänder unter der Zeitleiste sagen, was die Kamera gemacht hat, wenn Material fe
 
 - **offline** heißt, die Kamera hat gar nichts aufgenommen.
 - **recording without high** (oder eine andere Qualität) heißt, nur dieser Stream ist ausgefallen. Es gibt also Material, nur nicht in jeder Qualität, und Auto spielt es ab.
-- **loses recording, the disk is too slow** heißt, die Aufnahme-Disk kam so weit nicht hinterher, dass Minuten verworfen wurden. Eine Disk, die mithält, steht unter [Speicher & Aufbewahrung](/de/recording/storage#wo-aufnahmen-liegen).
+- **loses high, the disk is too slow** (oder eine andere Qualität) heißt, die Aufnahme-Disk kam nicht hinterher und camera.ui hat diese Qualität aufgegeben, damit die niedrigere weiterläuft. Minuten mit einem Ereignis gehen als Letzte.
+- **loses recording, the disk is too slow** heißt, die Disk kam so weit nicht hinterher, dass selbst die niedrigste Qualität Lücken hat. Eine Disk, die mithält, steht unter [Speicher & Aufbewahrung](/de/recording/storage#wo-aufnahmen-liegen).
 
 Ein Band reicht genau von dort, wo die Aufnahme aufgehört hat, bis dort, wo sie weiterging. Aussetzer unter 15 Sekunden erzeugen kein Band.
 

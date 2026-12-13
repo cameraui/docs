@@ -36,7 +36,8 @@ Bands under the timeline say what the camera was doing when there is no footage:
 
 - **offline** means the camera recorded nothing at all.
 - **recording without high** (or another quality) means only that stream stopped. There is still footage, just not in every quality, and Auto plays it.
-- **loses recording, the disk is too slow** means the recording disk fell so far behind that minutes were dropped. See [Storage & retention](/recording/storage#where-recordings-are-stored) for a disk that keeps up.
+- **loses high, the disk is too slow** (or another quality) means the recording disk fell behind and camera.ui gave up that quality to keep the lower one going. Minutes with an event go last.
+- **loses recording, the disk is too slow** means the disk fell so far behind that even the lowest quality has gaps. See [Storage & retention](/recording/storage#where-recordings-are-stored) for a disk that keeps up.
 
 A band spans exactly from where the recording stopped to where it resumed. Blips shorter than 15 seconds paint no band.
 
