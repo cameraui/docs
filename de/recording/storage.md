@@ -46,7 +46,7 @@ Ereignis-Aufnahme braucht einen Bruchteil davon, je nachdem wie belebt die Szene
 ## Wie lange sie behalten werden
 
 - **Retention (Days).** Material bis zu so vielen Tagen behalten (0 bedeutet keine Tagesgrenze).
-- **Max Storage (GB).** Den gesamten Platz begrenzen, den Aufnahmen nutzen dürfen (0 bedeutet keine Grenze). Darüber werden die ältesten Aufnahmen gelöscht, auch mit **Strict**.
+- **Max Storage (GB).** Den gesamten Platz begrenzen, den der NVR nutzen darf, Aufnahmen und die Datenbanken daneben (0 bedeutet keine Grenze). Darüber werden die ältesten Aufnahmen gelöscht, auch mit **Strict**.
 
 Wird der Platz auf der Disk knapp, entscheidet der **Retention Mode**:
 
@@ -80,6 +80,8 @@ Um das Material zu behalten, lege eine leere Datei namens `.cameraui-keep` in de
 <Shot src="/img/recording/storage-stats.png" alt="Speicher-Nutzungsstatistik" />
 
 **Metrics → Speicher** zeigt die Belegung in der **Speicherübersicht** und pro Kamera in der Tabelle **Kameraspeicher**: Größe auf der Disk, gehaltene Tage Material, Aufnahme-Rate pro Tag, Modus und ihre eigenen Grenzen.
+
+**NVR-Nutzung** ist alles, was der NVR auf dieser Disk ablegt: die Aufnahmen mit ihrem Index und die Ereignis- und Suchdatenbanken daneben. **Andere** ist der Rest des belegten Platzes, andere Dateien auf der Disk und was das Dateisystem selbst braucht.
 
 Der Punkt vor jeder Kamera zeigt ihren Aufnahme-Zustand: grün, solange sie aufnimmt, blau, solange eine Kamera im Modus Event oder Ad-hoc auf das nächste Ereignis wartet, orange, wenn dein Tarif keinen [Kamera-Slot](/de/recording/#kamera-slots) mehr für sie hat, gelb, solange ihre Aufnahme pausiert ist, durch dich, den Privatsphäre-Modus oder weil die Kamera deaktiviert ist, grau bei ausgeschalteter Aufnahme. Rot heißt, sie sollte aufnehmen und tut es nicht: Die Kamera oder alle ihre aufgenommenen Streams sind nicht erreichbar, oder die Aufnahme pausiert.
 

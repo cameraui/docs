@@ -46,7 +46,7 @@ Event recording uses a fraction of that, depending on how busy the scene is. Whe
 ## How long they're kept
 
 - **Retention (Days).** Keep footage for up to this many days (0 means no day limit).
-- **Max Storage (GB).** Cap the total space recordings may use (0 means no cap). Beyond it the oldest recordings are deleted, also with **Strict**.
+- **Max Storage (GB).** Cap the total space the NVR may use, recordings and the databases next to them (0 means no cap). Beyond it the oldest recordings are deleted, also with **Strict**.
 
 When the disk runs low, the **Retention Mode** decides:
 
@@ -80,6 +80,8 @@ To keep that footage, put an empty file named `.cameraui-keep` into the camera's
 <Shot src="/img/recording/storage-stats.png" alt="Storage usage statistics" />
 
 **Metrics → Storage** shows disk usage in the **Storage Overview** and, in the **Camera Storage** table, per camera: size on disk, days of footage held, recording rate per day, mode, and its own limits.
+
+**NVR Usage** is everything the NVR keeps on that disk: the recordings with their index and the event and search databases next to them. **Other** is the rest of the used space, other files on the disk and what the filesystem takes for itself.
 
 The dot in front of each camera shows its recording state: green while it records, blue while a camera in Event or Ad-hoc mode waits for the next event, orange when your plan has no [camera slot](/recording/#camera-slots) left for it, yellow while its recording is paused, by you, by privacy mode or because the camera is disabled, grey when recording is off. Red means it should record and doesn't: the camera or all its recorded streams are unreachable, or recording has paused.
 
