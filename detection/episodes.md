@@ -33,6 +33,8 @@ An episode stays as long as one of its recordings does. A recording that goes, b
 
 An episode plays as one sequence, switching cameras as the story moves and showing the current camera's name and time. The strip below the video has one block per camera stretch. Zoom and pan work as in the [live view](/cameras/live-view).
 
+On a phone the story has a page of its own below the strip, with the camera stretches listed under it. A tap on one jumps there. Swipe sideways or tap the dots at the bottom to switch to [Find this object](/detection/find-object).
+
 When a second camera covers the same room on the [floor plan](/cameras/floor-plan), the cut plays whichever had the subject closest, and the control bar offers **Second angle** for the other view of that stretch.
 
 ## Why an episode turned out this way

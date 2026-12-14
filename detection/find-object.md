@@ -36,7 +36,7 @@ While a search runs, the timeline shows only the matching events. Turning off **
 
 - **A card of a camera on screen** plays that moment there.
 - **A card of another camera** opens that camera at the moment, with its pick in Find.
-- **In the episode player** Find is a column beside the player (on a phone below it). A match inside the episode plays there, one outside opens as a recording.
+- **In the episode player** Find is a column beside the player. On a phone it is a page of its own next to the story, swipe sideways or tap the dots at the bottom. A match inside the episode plays there, one outside opens as a recording.
 
 **Show all in Recordings** lists the matches of all picks in [Recordings](/recording/browsing), where the camera, room and time range filters narrow them and **End search** returns to the normal list.
 

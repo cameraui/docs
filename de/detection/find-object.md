@@ -36,7 +36,7 @@ Solange eine Suche läuft, zeigt die Zeitleiste nur die passenden Ereignisse. Oh
 
 - **Eine Karte einer Kamera auf dem Bildschirm** spielt den Moment dort ab.
 - **Eine Karte einer anderen Kamera** öffnet diese Kamera zu dem Moment, mit ihrer Auswahl in der Suche.
-- **Im Episoden-Player** ist die Suche eine Spalte neben dem Player (auf dem Handy darunter). Ein Treffer in der Episode spielt dort, einer außerhalb öffnet sich als Aufnahme.
+- **Im Episoden-Player** ist die Suche eine Spalte neben dem Player. Auf dem Handy ist sie eine eigene Seite neben der Story, wische zur Seite oder tippe auf die Punkte unten. Ein Treffer in der Episode spielt dort, einer außerhalb öffnet sich als Aufnahme.
 
 **Alle in den Aufnahmen zeigen** listet die Treffer aller Auswahlen in den [Aufnahmen](/de/recording/browsing), dort grenzen die Filter für Kamera, Raum und Zeitraum sie ein, und **Suche beenden** führt zur normalen Liste zurück.
 

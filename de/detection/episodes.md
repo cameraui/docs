@@ -33,6 +33,8 @@ Eine Episode bleibt, solange eine ihrer Aufnahmen bleibt. Eine Aufnahme, die geh
 
 Eine Episode läuft als eine Sequenz, wechselt mit der Story zwischen den Kameras und zeigt Name und Zeit der aktuellen Kamera. Der Streifen unter dem Video hat einen Block pro Kamera-Abschnitt. Zoomen und Verschieben funktionieren wie in der [Live-Ansicht](/de/cameras/live-view).
 
+Auf dem Handy hat die Story eine eigene Seite unter dem Streifen, darunter stehen die Kamera-Abschnitte. Ein Tipp auf einen springt dorthin. Wische zur Seite oder tippe auf die Punkte unten, um zu [Objekt suchen](/de/detection/find-object) zu wechseln.
+
 Deckt eine zweite Kamera denselben Raum im [Grundriss](/de/cameras/floor-plan) ab, läuft im Schnitt die, die das Geschehen am nächsten hatte, und die Steuerleiste bietet mit **Zweiter Winkel** die andere Sicht auf diesen Abschnitt an.
 
 ## Warum eine Episode so aussieht
