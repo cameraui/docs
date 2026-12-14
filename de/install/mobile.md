@@ -31,7 +31,7 @@ Melde dich mit deinem camera.ui-Konto an (Google, Apple oder E-Mail), und deine 
 
 Serverseitig braucht das:
 
-- [Remote-Zugriff über camera.ui Cloud](/de/remote/cloud) aktiviert.
+- [camera.ui Cloud](/de/remote/cloud) für den Remote-Zugriff aktiviert.
 - Der Server mit deinem Konto [gekoppelt](/de/remote/pairing).
 
 ### Direkt

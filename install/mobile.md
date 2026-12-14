@@ -31,7 +31,7 @@ Sign in with your camera.ui account (Google, Apple, or email) and your paired se
 
 On the server side this needs:
 
-- [Remote access via camera.ui Cloud](/remote/cloud) enabled.
+- [camera.ui Cloud](/remote/cloud) enabled for remote access.
 - The server [paired](/remote/pairing) to your account.
 
 ### Directly

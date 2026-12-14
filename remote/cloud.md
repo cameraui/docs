@@ -4,7 +4,7 @@ title: camera.ui Cloud
 
 # camera.ui Cloud
 
-camera.ui Cloud lets you reach your server from anywhere without touching your router. Your server registers with the cloud, and you connect through your camera.ui account. It's free and separate from the recording subscription.
+camera.ui Cloud lets you reach your server from anywhere without touching your router. Your server registers with the cloud, and you sign in with your camera.ui account. It's free and separate from the recording subscription.
 
 ## Your server stays yours
 

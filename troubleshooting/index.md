@@ -46,6 +46,7 @@ The OpenVINO plugin logs `libOpenCL.so.1: cannot open shared object file` when t
 
 ## Can't reach the server remotely
 
+- While the app can't connect, it names the cause where it knows it, below **Cannot reach your home server** or in the bar at the bottom. **camera.ui Cloud can't find your server right now** means the server is off or has no internet connection. **This server opens at home or over VPN only** means no remote access is set up yet.
 - Open **[Settings → Remote Access](/remote/)** and select the info button next to the **connection status**. **Connection details** names the address in use, what the server sees, and every address that was tried with its timing and failure reason. **Copy details** copies the lot for a bug report.
 - Confirm cloud access is **enabled** and the server is **registered**, with the tunnel connected.
 - In the [cloud dashboard](/remote/cloud#the-cloud-dashboard), **Cloud access is turned off on the server** means the **Enabled** switch in the server's **Cloud** card is off. **Last online** marks a server that has not reached the cloud since then. If that is a leftover entry from an earlier install, remove it and open the current one.

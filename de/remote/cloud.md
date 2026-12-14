@@ -4,7 +4,7 @@ title: camera.ui Cloud
 
 # camera.ui Cloud
 
-camera.ui Cloud lässt dich deinen Server von überall erreichen, ohne am Router etwas zu ändern. Dein Server registriert sich bei der Cloud, und du verbindest dich über dein camera.ui-Konto. Das ist kostenlos und getrennt vom Aufnahme-Abo.
+camera.ui Cloud lässt dich deinen Server von überall erreichen, ohne am Router etwas zu ändern. Dein Server registriert sich bei der Cloud, und du meldest dich mit deinem camera.ui-Konto an. Das ist kostenlos und getrennt vom Aufnahme-Abo.
 
 ## Dein Server bleibt deiner
 

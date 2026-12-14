@@ -4,7 +4,7 @@ title: Pairing mobile apps
 
 # Pairing mobile apps
 
-The [mobile apps](/install/mobile) connect to your server through camera.ui Cloud. You pair the app with your server once.
+The [mobile apps](/install/mobile) find your server through camera.ui Cloud and then connect to the server itself. You pair the app with your server once.
 
 ## Pairing
 

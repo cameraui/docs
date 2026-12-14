@@ -4,7 +4,7 @@ title: Mobile Apps koppeln
 
 # Mobile Apps koppeln
 
-Die [Mobile-Apps](/de/install/mobile) verbinden sich über camera.ui Cloud mit deinem Server. Du koppelst die App einmal mit deinem Server.
+Die [Mobile-Apps](/de/install/mobile) finden deinen Server über camera.ui Cloud und verbinden sich dann mit dem Server selbst. Du koppelst die App einmal mit deinem Server.
 
 ## Koppeln
 
