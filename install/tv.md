@@ -23,7 +23,7 @@ The app connects straight to your server, not through camera.ui Cloud.
 On the same network the app lists your server by itself. You can also add one by address:
 
 - **On your network.** Enter the server's local address, for example `https://192.168.1.20:3443`.
-- **From anywhere.** Enter your own public address, set up with a [custom domain](/remote/custom-domain) and a [reverse proxy](/remote/reverse-proxy).
+- **From anywhere.** Enter your own public address, set up with a [custom domain](/remote/custom-domain) and a [reverse proxy](/remote/reverse-proxy), for example `https://cameras.example.com`.
 
 Sign in with your username and password, plus a two-factor code if you use one, or paste an API token.[^token]
 
@@ -43,6 +43,7 @@ You can add several servers and switch between them under **Settings → Switch 
 - **PTZ.** A camera that can pan, tilt or zoom gets a move button in the player. Hold a direction to keep moving, a short press nudges. Home position and presets appear when the camera has them. Admin accounts only. See [PTZ & autotrack](/sensors/ptz).
 - **Privacy mode.** A camera in [privacy mode](/cameras/privacy-mode) shows a privacy cover instead of its live picture, its recordings still play. In the player, admin accounts turn it on with the eye button and end it with **End privacy mode**.
 - **Top Shelf.** With the app in the top row of the Apple TV home screen, the Top Shelf shows your newest detections. **Settings → Top Shelf** picks the cameras whose events appear there, per Apple TV.
+- **Language.** The app speaks English and German and follows your Apple TV's language. **Settings → Language** picks one for this Apple TV.
 
 Playback follows each camera's [playback source](/recording/timeline-playback#playback-quality), episodes included. On Auto a gap in the high recording plays the next quality that has footage, the same as in the web interface.
 
