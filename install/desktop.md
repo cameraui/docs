@@ -26,7 +26,7 @@ Drag **camera.ui** from the `.dmg` into Applications. The app is signed and nota
 
 The `.exe` installs for the current user, no administrator rights needed.
 
-The app is not code-signed yet, so **SmartScreen** may warn. Select **More info → Run anyway**.
+The app is code-signed, Windows shows **S8 Labs UG (haftungsbeschränkt)** as the publisher. **SmartScreen** may still warn about a fresh release, then select **More info → Run anyway**.
 
 ### Linux
 
