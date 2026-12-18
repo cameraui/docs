@@ -31,6 +31,8 @@ Der Stift unten rechts (**Seite bearbeiten**) entsperrt die Seite. Hältst du ei
 
 Im Tab **Seite** stehen außerdem **Seite leeren**, das alles entfernt, während später Hinzugekommenes trotzdem erscheint, und **Seite zurücksetzen**, das zurückholt, was die Seite von selbst füllt.
 
+Eine Seite behält ihre Anordnung für die Fenstergröße, in der du sie gebaut hast. In einem deutlich schmaleren oder breiteren Fenster, etwa auf dem Handy oder einem Ultrawide-Monitor, füllen die Widgets den Platz in Lesereihenfolge. Ein Gerät, das eine eigene Anordnung braucht, bekommt ein [Profil](#profile).
+
 <Shot src="/img/cameras/home-edit.png" alt="Eine Raumseite beim Bearbeiten mit offener Widget-Liste" />
 
 ## Profile

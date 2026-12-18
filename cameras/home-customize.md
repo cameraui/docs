@@ -31,6 +31,8 @@ The pencil at the bottom right (**Edit page**) unlocks the page. Holding a widge
 
 The **Page** tab also has **Clear page**, which removes everything while things added later still come, and **Reset page**, which brings back what the page fills by itself.
 
+A page keeps its arrangement for the window size you made it in. In a much narrower or wider window, a phone or an ultrawide monitor say, the widgets fill the space in reading order. A device that needs its own arrangement gets a [profile](#profiles).
+
 <Shot src="/img/cameras/home-edit.png" alt="A room page in edit mode with the widget list open" />
 
 ## Profiles
