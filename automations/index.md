@@ -50,6 +50,7 @@ A flow can have more than one trigger.
 - **Capture snapshot.** Take a fresh image from a camera. **Camera of the event** takes it from the camera that fired the detection event.
 - **Control sensor.** Set an accessory, such as turning on a light, locking a door or showing a message on a display. Values can be fixed or taken from a variable. Fixed values offer only what the device accepts, an alarm system only its own modes. A value with several parts, a light's color or a camera's PTZ position, gets one field per part. If the device turns the value down or doesn't answer, the step fails and the steps after it don't run.
 - **Camera control.** Change one or more of a camera's settings in one step: snooze detections, disable the camera, [privacy mode](/cameras/privacy-mode), recording (on/off, mode, pre-buffer, and which streams it records), detection thresholds and timeouts, the sounds that count, PTZ autotrack (on/off, which object types it tracks, return to home, minimum confidence), and snapshot refresh.
+- **Record.** Make a camera record chosen qualities for some minutes, optionally locked past the retention. See [Recording on request](/recording/#recording-on-request).
 - **HTTP request.** Call an external service.
 - **MQTT publish.** Send a message to an MQTT topic. Set the topic and the payload, and turn on **Retain** if the broker should keep the message for anyone subscribing later. Wildcards aren't allowed in the topic. Needs the MQTT connection set up in Settings.
 - **Plugin call.** Run a detection or analysis plugin on an image.

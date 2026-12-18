@@ -109,7 +109,7 @@ Ein Webhook wird mit `POST` und einem JSON-Objekt als Body aufgerufen.
 | `plugin.durationMs` | **Plugin-Aufruf** | Laufzeit in Millisekunden |
 | `assistant.answer` | **Assistent fragen** | Die Antwort als Text |
 | `assistant.replied` | **Assistent fragen** | `false`, wenn der Assistent nichts Mitteilenswertes fand |
-| `camera.id`, `camera.name` | **Kamera-Steuerung** | Die geänderte Kamera |
+| `camera.id`, `camera.name` | **Kamera-Steuerung**, **Aufnehmen** | Die geänderte oder aufnehmende Kamera |
 | `previous.success` | Die meisten Aktionen | `true` oder `false` für den zuletzt ausgeführten Schritt |
 | `previous.result` | Die meisten Aktionen | `snapshot_captured`, `snapshot_failed`, `detected`, `not_detected`, `no_response`, `assistant_replied` oder `assistant_silent` |
 | `wait.timedOut` | **Warten auf** | `true`, wenn die Zeit abgelaufen ist |

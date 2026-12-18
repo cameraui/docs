@@ -54,6 +54,12 @@ Jede Kamera nimmt in einem von drei Modi auf, einstellbar in ihren Aufnahme-Eins
 
 Nimm eine oder mehrere Stream-Qualitäten auf: **high**, **mid**, **low**. Den Low-Stream mit aufzunehmen macht das Scrubben der [Timeline](/de/recording/timeline-playback) schnell.
 
+## Aufnahme auf Anfrage
+
+Admins können eine Kamera eine Weile mehr aufnehmen lassen: **Aufnehmen** im Punkte-Menü unter dem Player oder der Schritt **Aufnehmen** in einer [Automation](/de/automations/#aktionen). Wähl die Minuten pro Qualität, auch für eine, die die Kamera sonst nicht aufnimmt. Eine Qualität mit Aufnahme bei Ereignissen nimmt auf, als liefe ein Ereignis, und Qualitäten mit Aufnahme bei Ereignissen laufen gemeinsam bis zur längsten Zeit. Fragst du erneut, während sie läuft, wird sie nur länger. **Aufnahme sperren** behält, was sie aufnimmt, über die Aufbewahrung hinaus, wie ein [gesperrter Bereich](/de/recording/timeline-playback#bereich-sperren).
+
+Die Kamera braucht ihre Aufnahme an. Während sie aufnimmt, zeigt die Timeline ein Band, mit der Automation, die sie gestartet hat. **Läuft gerade** im Dialog zeigt, was für diese Kamera läuft und wie lange, **Stoppen** beendet es. **Einstellungen → Aufnahmen** zeigt das für alle Kameras. Sie läuft nach einem Neustart weiter.
+
 ## Weiter
 
 - **[Speicher & Aufbewahrung](/de/recording/storage)** — wo Aufnahmen liegen und wie lange sie behalten werden.

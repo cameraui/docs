@@ -16,7 +16,7 @@ Mit der **Zeitleiste** einer Kamera scrubbst du durch ihr aufgenommenes Material
 - **Ereignis-Markierungen** zeigen ein Vorschaubild. Ein Klick darauf oder auf eine volle Ereignis-Leiste spielt ab ihrem Beginn. Am Computer spielt beim Darüberfahren eine größere Vorschau daneben, mit der Zeitspanne. Am Handy oder Tablet hältst du es gedrückt: Die Vorschau läuft über **Zum Ereignis springen**.
 - **Bewegung, Geräusche, Sensoren und Linienübertritte** innerhalb eines Ereignisses erscheinen als kleine Punkte, jeder dort, wo er begann. Liegen Punkte für die Zoomstufe zu dicht, werden sie zu einem mit der Anzahl neben seinem Icon. Fahr über einen Punkt, um zu sehen, was es war und wann, ein Klick springt dorthin.
 - **Klingeln und Alarme.** Ein Türklingel-Druck, eine Sirene, eine Alarmanlage, ein Kontakt-Ereignis oder ein Alarmgeräusch erscheint als volle Ereignis-Leiste mit eigenem Icon und Vorschaubild, auch wenn die Kamera nichts gesehen hat. Ein Klingeln während eines laufenden Bewegungs-Ereignisses erscheint sofort, nicht erst wenn die Bewegung endet.
-- **Filter, Export und Aufnahmen löschen** liegen hinter dem Pfeil-Button in einer Ecke der Timeline. Ein Punkt am Pfeil zeigt, dass ein Filter aktiv ist, **Filter zurücksetzen** oben im Filter stellt die Standardwerte wieder her.
+- **Filter, Export, Aufnahmen sperren und Aufnahmen löschen** liegen hinter dem Pfeil-Button in einer Ecke der Timeline. Ein Punkt am Pfeil zeigt, dass ein Filter aktiv ist, **Filter zurücksetzen** oben im Filter stellt die Standardwerte wieder her.
 - **Nach Ereignistyp filtern.** Der Filter-Button wählt, welche Ereignistypen auf der Timeline ein Vorschaubild oder einen Punkt und in der Erkennungsliste eine Karte bekommen, die Leisten bleiben. **Anderes Geräusch** ist standardmäßig aus, **Bewegung** bei Kameras mit Objekterkennung. Wo sich zwei Bilder überdecken würden, gewinnt ein Objekt vor einem Sensor, dann ein Alarmgeräusch, ein anderes Geräusch und Bewegung. Jede Kamera behält ihren eigenen Filter, auf ihrer Timeline und in ihren Ereignis-Dialogen. Die Camview-Timeline über mehrere Kameras hat einen eigenen. Beide bleiben an deinem Konto.
 - **Nach Zone filtern.** Aktiviere im Filter **Nach Zone filtern** und markiere Bereiche im Kamerabild, um nur dort erkannte Ereignisse zu behalten.
 - **Zoome** vom Überblick bis auf Sekunden: Zieh die Timeline mit zwei Fingern auf oder zu oder scrolle mit gedrückter Strg-Taste. Auf größeren Bildschirmen gibt es dazu einen Zoom-Regler oder Buttons. In der tiefsten Stufe ist das Scrubben bildgenau in der Wiedergabequalität und die Timeline zeigt ein **Feinsteuerung**-Badge. Dauert ein volles Bild zu lange, kommt beim Ziehen der niedrig aufgelöste Stream und das Bild wird scharf, sobald du loslässt.
@@ -57,7 +57,13 @@ In [Camview](/de/cameras/camview) folgt die Timeline der Kamera, die du öffnest
 
 **Export** auf der Timeline schaltet das Zuschneiden ein: Zieh die Griffe auf Start und Ende und exportiere die Auswahl. Siehe [Export & Download](/de/recording/export).
 
+## Bereich sperren
+
+Admins können einen Abschnitt über die [Aufbewahrung](/de/recording/storage#wie-lange-sie-behalten-werden) hinaus behalten: **Aufnahmen sperren**, die Griffe über den Zeitraum ziehen, mit dem Timer-Button neben dem Haken wählen, wie lange (Standard **Für immer**), dann mit dem Haken bestätigen. Eine Sperre gilt für alle Qualitäten der Kamera in diesem Zeitraum und für die Ereignisse darin, auch wenn die Disk voll läuft. Die Zeit zählt ab dem Sperren. Danach gilt wieder die normale Aufbewahrung, und älteres Material geht mit der nächsten Bereinigung.
+
+Gesperrte Abschnitte sind auf dem Aufnahmebalken gelb, mit einem Schloss an ihrem Ende. Klick auf das Schloss, um die Dauer zu ändern oder zu entsperren. **Gesperrte Aufnahmen** oben in **Erkennungen** listet alle Sperren der Kamera mit ihrem Speicherplatz, ein Klick springt dorthin.
+
 ## Bereich löschen
 
-Admins können Material aus der Timeline löschen: **Aufnahmen löschen**, die Griffe über den Zeitraum ziehen, dann **Auswahl löschen**. Das Material und alle Ereignisse darin werden endgültig entfernt, minutenweise, auf jedem offenen Gerät. Die letzten Minuten werden gerade noch geschrieben und lassen sich noch nicht löschen.
+Admins können Material aus der Timeline löschen: **Aufnahmen löschen**, die Griffe über den Zeitraum ziehen, dann **Auswahl löschen**. Das Material und alle Ereignisse darin werden endgültig entfernt, minutenweise, auf jedem offenen Gerät. Die letzten Minuten werden gerade noch geschrieben und lassen sich noch nicht löschen. Liegt gesperrtes Material im Zeitraum, listet die Bestätigung es auf: Mit **Gesperrte Aufnahmen mit löschen** aus bleibt es stehen, und der Rest geht.
 

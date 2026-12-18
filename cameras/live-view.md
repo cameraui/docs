@@ -69,7 +69,7 @@ Whatever the mode, a player scrolled out of view stops after about 10 seconds an
 
 ## The toolbar
 
-The bar under the player holds **Shortcuts**, **Ask the assistant**, **Play on another screen** and, for admins, **Settings**, next to two menus. **Layers** toggles what shows over the picture: **Detections** on cameras that run motion or object detection, **Zones**, **Heatmap**, and **AI descriptions** when the NVR plugin is installed. The dots hold **Capture snapshot**, and for admins **Share Camera** and, during playback, **Show detection trace**. **Ask the assistant** shows once the [assistant](/assistant/) is set up, on a phone on the timeline next to the microphone. See [Detection & AI](/detection/).
+The bar under the player holds **Shortcuts**, **Ask the assistant**, **Play on another screen** and, for admins, **Settings**, next to two menus. **Layers** toggles what shows over the picture: **Detections** on cameras that run motion or object detection, **Zones**, **Heatmap**, and **AI descriptions** when the NVR plugin is installed. The dots hold **Capture snapshot**, and for admins **Share Camera**, [**Record**](/recording/#recording-on-request) and, during playback, **Show detection trace**. **Ask the assistant** shows once the [assistant](/assistant/) is set up, on a phone on the timeline next to the microphone. See [Detection & AI](/detection/).
 
 Cameras with pan, tilt and zoom get their own bar at the top right of the player, with the home position, the presets saved on the camera, and the **PTZ** button for the on-screen controls. See [PTZ & autotrack](/sensors/ptz).
 

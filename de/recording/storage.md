@@ -53,9 +53,9 @@ Wird der Platz auf der Disk knapp, entscheidet der **Retention Mode**:
 - **Overwrite** (Standard). Die ältesten Aufnahmen werden gelöscht, um Platz zu schaffen. Die Aufnahme pausiert nur, wenn andere Daten die Disk füllen und keine älteren Aufnahmen mehr zu löschen sind.
 - **Strict.** Nichts, was jünger als das Aufbewahrungs-Fenster ist, wird gelöscht. Läuft die Disk voll, pausiert die Aufnahme, bis du Platz freigibst.
 
-Die Bereinigung nimmt die ältesten Stunden aller Kameras nebeneinander, eine ruhige Kamera verliert also nicht ihren ganzen Verlauf, während eine belebte alles behält, und sie hört auf, sobald genug Platz frei ist. [Favoriten](/de/recording/browsing#favoriten) bleiben ausgespart und abspielbar, egal wie alt sie sind.
+Die Bereinigung nimmt die ältesten Stunden aller Kameras nebeneinander, eine ruhige Kamera verliert also nicht ihren ganzen Verlauf, während eine belebte alles behält, und sie hört auf, sobald genug Platz frei ist. [Favoriten](/de/recording/browsing#favoriten) und [gesperrte Aufnahmen](/de/recording/timeline-playback#bereich-sperren) bleiben ausgespart und abspielbar, egal wie alt sie sind.
 
-Ereignisse folgen der Aufbewahrung ebenfalls, auch bei einer Kamera, die nichts aufnimmt. Favoriten bleiben auch hier.
+Ereignisse folgen der Aufbewahrung ebenfalls, auch bei einer Kamera, die nichts aufnimmt. Favoriten und die Ereignisse in gesperrten Aufnahmen bleiben auch hier.
 
 ### Grenzen pro Kamera
 

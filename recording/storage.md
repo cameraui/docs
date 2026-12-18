@@ -53,9 +53,9 @@ When the disk runs low, the **Retention Mode** decides:
 - **Overwrite** (default). The oldest recordings are deleted to make room. Recording only pauses when other data fills the disk and no older recordings are left to delete.
 - **Strict.** Nothing younger than the retention window is deleted. If the disk fills, recording pauses until you free space.
 
-Cleanup takes the oldest hours of all cameras side by side, so a quiet camera cannot lose its whole history while a busy one keeps everything, and it stops once enough space is free. [Favorites](/recording/browsing#favorites) are skipped and stay playable however old they are.
+Cleanup takes the oldest hours of all cameras side by side, so a quiet camera cannot lose its whole history while a busy one keeps everything, and it stops once enough space is free. [Favorites](/recording/browsing#favorites) and [locked recordings](/recording/timeline-playback#locking-a-range) are skipped and stay playable however old they are.
 
-Events follow the retention too, also those of a camera that records nothing. Favorites stay here as well.
+Events follow the retention too, also those of a camera that records nothing. Favorites and the events in locked recordings stay here as well.
 
 ### Limits per camera
 

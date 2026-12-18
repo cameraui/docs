@@ -16,7 +16,7 @@ Each camera's **timeline** scrubs through its recorded footage, with marks where
 - **Event marks** show a thumbnail. Click one, or a full event bar, to play from where it began. On a computer, hovering a thumbnail plays a larger preview next to it, with its time span. On a phone or tablet, hold it: the preview plays above **Jump to event**.
 - **Motion, sounds, sensors and line crossings** within an event show as small dots, each where it began. Dots too close together for the zoom become one with a count next to its icon. Hover a dot to see what it was and when, click it to jump there.
 - **Rings and alarms.** A doorbell press, siren, security system, contact event or alarm sound shows as a full event bar with its own icon and a snapshot, even when the camera saw nothing. A ring during a running motion event appears right away, not after the motion ends.
-- **Filter, Export and Delete recordings** sit behind the arrow button in a corner of the timeline. A dot on the arrow means a filter is on, **Reset filters** at the top of the filter puts it back to the defaults.
+- **Filter, Export, Lock recordings and Delete recordings** sit behind the arrow button in a corner of the timeline. A dot on the arrow means a filter is on, **Reset filters** at the top of the filter puts it back to the defaults.
 - **Filter by event type.** The filter button picks which event types get a picture or a dot on the timeline and a card in the detections list, the bars stay. **Other sound** is off by default, **Motion** on cameras with object detection. Where two pictures would overlap, an object wins over a sensor, then an alarm sound, another sound and motion. Each camera keeps its own filter, on its timeline and in its event dialogs. The Camview timeline over several cameras has a separate one. Both stay with your account.
 - **Filter by zone.** In the filter, turn on **Filter by zone** and mark areas on the camera picture to keep only events detected inside them.
 - **Zoom** from an overview down to seconds: pinch the timeline with two fingers or scroll with Ctrl held. Larger screens also have a zoom slider or buttons. At the deepest level scrubbing is frame-accurate in the playback quality and the timeline shows a **Fine Scrubbing** badge. When a full picture takes too long to load, dragging shows the low-resolution stream and the picture turns sharp when you let go.
@@ -57,7 +57,13 @@ In [Camview](/cameras/camview), the timeline follows the camera you open and sho
 
 **Export** on the timeline turns on trimming: drag the handles to set start and end, then export the selection. See [Export & download](/recording/export).
 
+## Locking a range
+
+Admins can keep a stretch of footage past the [retention](/recording/storage#how-long-they-re-kept): **Lock recordings**, drag the handles over the span, pick how long with the timer button next to the check (**Forever** by default), then confirm with the check. A lock covers every quality of the camera in that span and the events in it, also when the disk runs full. The time counts from when you lock. Once it is over, the normal retention applies again and footage older than that goes with the next cleanup.
+
+Locked stretches show yellow on the recording bar, with a lock at their end. Click the lock to change how long it holds or to unlock it. **Locked recordings** at the top of **Detections** lists every lock of the camera with the space it takes, click one to jump there.
+
 ## Deleting a range
 
-Admins can delete footage from the timeline: **Delete recordings**, drag the handles over the span, then **Delete selection**. The footage and every event inside it are removed for good, per minute, on every open device. The most recent minutes are still being written and can't be deleted yet.
+Admins can delete footage from the timeline: **Delete recordings**, drag the handles over the span, then **Delete selection**. The footage and every event inside it are removed for good, per minute, on every open device. The most recent minutes are still being written and can't be deleted yet. When the span holds locked footage, the confirmation lists it: with **Delete locked recordings too** off it stays and the rest goes.
 
