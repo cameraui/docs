@@ -96,7 +96,7 @@ Jede Kamera hat eigene Benachrichtigungs-Einstellungen, in den [Einstellungen](/
 - **Welche Gesichter und Kennzeichen dich alarmieren.** Legen ebenfalls die [Alarmzonen](/de/cameras/zones-and-masks#wer-genau-und-welches-kennzeichen) fest. Eine Zone kann benennen, für wen sie meldet, mit Einträgen für unbekannte Gesichter und für alle Hinterlegten, und dasselbe für Kennzeichen. Nichts ausgewählt meldet für alle.
 - **Bei Geräuschen melden.** Welche Geräusche, etwa Alarme oder Glasbruch.
 - **Bei Sensoren melden.** Welche Sensor-Trigger eine Benachrichtigung schicken, etwa eine Türklingel, ein Kontakt, ein Schloss oder ein Rauchmelder. Geräte wie Schalter, Lichter oder Ventilatoren melden, wenn sie eingeschaltet werden, siehe [die Kaskade](/de/detection/motion#die-kaskade), wann welcher Sensor zählt.
-- **Geschwindigkeit.** Wie lange auf ein gutes Bild gewartet wird. **Immediate** sendet sofort, mit Bild nur, wenn schon eines da ist. **Balanced** (Standard) wartet bis zu 2 Sekunden, **Best** bis zu 4. Mit **Balanced** oder **Best** wartet eine Kamera, die selbst erkennt und eine Alarmzone hat, bis zu 5 Sekunden, bis die [Objekt-Assistenz](/de/cameras/zones-and-masks) das Objekt gefunden hat. Ein erkanntes Gesicht sendet immer sofort, das Bild wird danach leise nachgereicht.
+- **Geschwindigkeit.** Wie lange auf ein gutes Bild gewartet wird. **Immediate** sendet sofort, mit Bild nur, wenn schon eines da ist. **Balanced** (Standard) wartet bis zu 2 Sekunden, **Best** bis zu 4. Mit **Balanced** oder **Best** wartet eine Kamera, die selbst erkennt und eine Alarmzone hat, bis zu 5 Sekunden, bis die [Objekt-Assistenz](/de/cameras/zones-and-masks) das Objekt gefunden hat. Ein erkanntes Gesicht sendet immer sofort, das Bild wird danach leise nachgereicht. Mit **Moment Pushes** geht ein Erkennungs-Push einmal am Ende des Moments raus, für ihn gilt diese Einstellung nicht.
 - **Sperrzeit (Sekunden).** Eine Ruhephase nach einem Alarm. Standardmäßig 30 Sekunden, bis zu 600. Türklingel und Alarme umgehen sie.
 - **Video in der Benachrichtigung.** Hängt einen kurzen Clip des Moments an den Push. Auf dem iPhone spielt er direkt in der Benachrichtigung, auf Android animiert die aufgeklappte Benachrichtigung den Clip Bild für Bild,[^androidframes] und der In-App-Alarm öffnet mit einem Player. Nutzt die niedrigste aufgezeichnete Qualität. Standardmäßig aus.
 
@@ -109,7 +109,7 @@ Mit aktivierten [KI-Beschreibungen](/de/detection/genai-descriptions) trägt der
 - **Per Moment.** Jeder Moment pusht, sobald seine Beschreibung fertig ist. Das ist der Standard.
 - **Per Event.** Die Beschreibungen sammeln sich und ein Push geht raus, nachdem die Szene eine Weile ruhig war. Tippen öffnet den Beginn des Ereignisses.
 
-Ein Alarm, der schon auf dem Sperrbildschirm liegt, wird leise aktualisiert, wenn etwas Besseres kommt, ein erkannter Name oder ein schärferes Bild, ohne erneut zu summen.
+In diesem Modus geht jeder Push einmal raus und bleibt, wie er ist. Ohne **Moment Pushes** wird ein Alarm, der schon auf dem Sperrbildschirm liegt, leise aktualisiert, wenn etwas Besseres kommt, ein erkannter Name oder ein schärferes Bild, ohne erneut zu summen.
 
 ## Sensor-Benachrichtigungen
 

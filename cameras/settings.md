@@ -14,7 +14,7 @@ On top the camera's latest snapshot, the play button in its corner switches to t
 
 ## Sources
 
-Manage the camera's stream [sources](/cameras/add-camera#sources-and-roles) as in [adding a camera](/cameras/add-camera): each source's name, role (high, mid, low resolution, or snapshot), stream URLs, and options such as hot mode, preload, and the audio track. Each source also shows its live status and the codecs the camera itself sends, with profile, level and sample rate where the camera reports them, for example "H.264 · High · 5.1" or "AAC · 16 kHz".
+Manage the camera's stream [sources](/cameras/add-camera#sources-and-roles) as in [adding a camera](/cameras/add-camera): each source's name, role (high, mid, low resolution, or snapshot), stream URLs, and options such as hot mode, preload, and the audio track. Each source also shows its live status and the codecs the camera itself sends, with profile, level and sample rate where the camera reports them, and the video bitrate measured while the source runs, for example "H.265 · Main · 5 @ 1.4 Mbit/s" or "AAC · 16 kHz".
 
 ## Settings
 

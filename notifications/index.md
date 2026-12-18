@@ -96,7 +96,7 @@ Each camera has its own notification settings, in the camera's [settings](/camer
 - **Which faces and plates alert you.** Also set by the [alert zones](/cameras/zones-and-masks#who-exactly-and-which-plate). A zone can name the people it pushes for, with entries for unknown faces and for anyone enrolled, and the same for plates. Nothing selected notifies for everyone.
 - **Notify for sounds.** Which sounds, such as alarms or glass breaking.
 - **Notify for sensors.** Which sensor triggers push, such as a doorbell, a contact, a lock or a smoke sensor. Devices such as switches, lights or fans push when they turn on, see [the cascade](/detection/motion#the-cascade) for when each sensor counts.
-- **Notification speed.** How long to wait for a good picture. **Immediate** sends right away, with a picture only if one is ready. **Balanced** (the default) waits up to 2 seconds, **Best** up to 4. With **Balanced** or **Best**, a camera that detects objects itself and has an alert zone waits up to 5 seconds for [object assist](/cameras/zones-and-masks) to find the object. A recognized face always sends immediately, and the picture is updated quietly afterwards.
+- **Notification speed.** How long to wait for a good picture. **Immediate** sends right away, with a picture only if one is ready. **Balanced** (the default) waits up to 2 seconds, **Best** up to 4. With **Balanced** or **Best**, a camera that detects objects itself and has an alert zone waits up to 5 seconds for [object assist](/cameras/zones-and-masks) to find the object. A recognized face always sends immediately, and the picture is updated quietly afterwards. With **Moment Pushes** a detection push goes out once when the moment ends, so this setting does not apply to it.
 - **Cooldown (seconds).** A quiet period after an alert. 30 seconds by default, up to 600. Doorbell and alarms bypass it.
 - **Video in push.** Attach a short clip of the moment to the push. On iPhone it plays right in the notification, on Android the expanded notification animates the clip frame by frame,[^androidframes] and the in-app alert opens with a player. Uses the lowest recorded quality. Off by default.
 
@@ -109,7 +109,7 @@ With [AI descriptions](/detection/genai-descriptions) on, the alert carries what
 - **Per Moment.** Each moment pushes as its description is ready. This is the default.
 - **Per Event.** The descriptions collect and one push goes out after the scene has been quiet for a while. Tapping it opens the beginning of the event.
 
-An alert that is already on your lock screen is updated quietly when something better arrives, a recognized name or a sharper picture, without buzzing again.
+In this mode each push goes out once and stays as it is. Without **Moment Pushes**, an alert that is already on your lock screen is updated quietly when something better arrives, a recognized name or a sharper picture, without buzzing again.
 
 ## Sensor notifications
 

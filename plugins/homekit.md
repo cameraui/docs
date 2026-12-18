@@ -31,22 +31,24 @@ To pair on the device camera.ui is open on, choose **More options** in the Home 
 
 Cameras with an HEVC (H.265) main stream use Apple's newer secure video services. Live view at home and away, recording and two-way audio all run on the camera's own HEVC stream without transcoding, so a 4K camera doesn't cost a CPU core. This needs iOS 27 or tvOS 27 on the devices you watch on and on the home hub.
 
-The home hub uploads Secure Video recordings to iCloud. With **Upload recordings directly** under **Secure Video**, the plugin uploads them itself. Detection, notifications and face recognition still run on the home hub. A camera that is already in Home needs pairing again whenever you switch this, on or off: remove it from Home, **Reset Pairing**, add it again.
+A camera with an H.264 main stream can use them too when you set **HomeKit path** to **Secure Video (HKSV3)**. Its main stream is then transcoded to HEVC, and with [hot mode](/cameras/add-camera#source-options) on and recording enabled in Home that transcode runs all the time.
+
+The plugin uploads the Secure Video recordings of these cameras to iCloud itself. Detection, notifications and face recognition still run on the home hub.
 
 ### The classic services
 
-Cameras with an H.264 main stream stay on the classic HomeKit camera services, because Apple's new remote view only takes HEVC. Any other codec, MJPEG for example, uses them too, transcoded to H.264. The plugin picks the path from the main stream's codec when it publishes the camera.
+Cameras with an H.264 main stream start on the classic HomeKit camera services, because Secure Video only takes HEVC. Any other codec, MJPEG for example, uses them too, transcoded to H.264. The plugin picks the path from the main stream's codec when it publishes the camera for the first time and keeps it after that, also when the main stream changes codec.
 
-If your home stays on iOS 26 or older, turn on **Force legacy path** under **Secure Video**. The camera then uses the classic services and its HEVC stream is transcoded to H.264. A transcoded picture takes the width the Home app asks for, never more than the camera sends, and keeps the camera's aspect ratio and frame rate. The bitrate follows the picture size.
+If your home stays on iOS 26 or older, set **HomeKit path** under **Video** to **Classic services**. The camera's HEVC stream is then transcoded to H.264, with [hot mode](/cameras/add-camera#source-options) on and recording enabled in Home all the time. A transcoded picture takes the width the Home app asks for, never more than the camera sends, and keeps the camera's aspect ratio and frame rate. The bitrate follows the picture size.
 
 ### Remote view on slow connections
 
 Away from home, a camera with a second [source](/cameras/add-camera#sources-and-roles) in **Low Resolution** or **Mid Resolution** also offers a small picture from it:
 
-- **Secure Video.** The Home app switches to the small picture on slow connections such as LTE. It is transcoded on the server unless the source is HEVC already. Without such a source, live view over LTE shows no picture.
+- **Secure Video.** The Home app picks the picture by the bitrate each source really sends, which camera.ui measures while the source runs, and switches to the small picture on slow connections such as LTE. A small source that is not HEVC is transcoded on the server while someone watches it, unless its **Transcoding** is set to **Never**. Without a small source, the main stream still shows over mobile data when the connection carries it. With **Allow high bitrate for remote view** off, the iPhone never takes a main stream above about 1.7 Mbit/s over mobile data.
 - **Classic services.** Remote view starts on the small picture, transcoded to H.264 when needed, and moves to the main stream without a break once the connection holds.
 
-A transcoded small picture takes the aspect ratio set under **Interface** in the [camera settings](/cameras/settings).
+A transcoded small picture takes the aspect ratio set under **Interface** in the [camera settings](/cameras/settings). If the picture looks stretched after the Home app switches between the small picture and the main stream, set the small source's **Transcoding** to **Always**.
 
 ## What ends up where
 
@@ -117,20 +119,20 @@ The picture in Home follows the camera's [snapshot setting](/cameras/home#snapsh
 
 **Pairing** holds the camera's QR code and PIN. **Reset Pairing** generates a new code when pairing breaks; add the camera to Home again after.
 
-Under **Secure Video**:
+Under **Video**:
 
-- **Force legacy path.** Keeps the camera on [the classic services](#the-classic-services). Off by default.
-- **Upload recordings directly.** The plugin uploads recordings to iCloud instead of the home hub. HEVC cameras only. Off by default.
-- **Allow transcoding for mobile data.** Lets camera.ui transcode a low or mid resolution source that is not HEVC, so remote view works over LTE. An HEVC source goes out as it is unless **Always transcode** is on. On by default; when off, such a camera may show no picture over LTE. The log says on each remote start which source goes out and whether it is transcoded.
+- **HomeKit path.** **Secure Video (HKSV3)** or [**Classic services**](#the-classic-services). Changing it unpairs the camera: its old tile in Home stops responding, remove it and add the camera again with the new code.
+- **Transcoding (High Resolution)**, **(Mid Resolution)** and **(Low Resolution).** One for each [source](/cameras/add-camera#sources-and-roles) the camera has. **When needed** (default) copies what HomeKit can play and transcodes only the rest. **Always** transcodes the stream, for a stream HomeKit plays badly. **As HomeKit asks** transcodes to what HomeKit asks for: each viewer's size, frame rate and bitrate on the classic services, the bitrate stated for each picture on Secure Video. A source smaller than the request keeps its size. **Never** leaves the stream as it is, and HomeKit doesn't get it when it can't play the codec. It is there for every source but the main stream.
+- **Allow high bitrate for remote view.** States the main stream at 1.8 Mbit/s at most to viewers away from home, so the iPhone takes it also when the camera sends more. On a weak connection the picture can stall, the iPhone then steps down to a smaller picture where there is one. On by default, shows only on Secure Video.
+- **Always transcode recordings.** Transcodes recordings to H.264 in the size, frame rate and bitrate HomeKit asks for, even when HomeKit could take the camera's stream as it is. Off by default.
+- **Use Hardware Acceleration.** Uses the GPU, if there is one, whenever something has to be transcoded. On by default.
+- **Use Hardware Acceleration for recordings.** The same for recordings. Turn it off for a camera whose recordings break up.
+- **HAP-NodeJS Debug.** Writes what HAP-NodeJS does for the camera to its log, to track down a problem. The lines are debug entries and show once the [log level](/admin/system#logging) is Debug. Off by default, shows only on Secure Video.
 
-The last two are hidden while **Force legacy path** is on.
+The two recording options show only on the classic services. On Secure Video, recordings come from the main stream and follow its **Transcoding** and **Use Hardware Acceleration**.
 
-Under **Advanced**:
+Under **Connection**:
 
-- **Always transcode.** Transcodes live view even when HomeKit could play the camera's stream as it is, on both paths. Off by default.
-- **Stream as requested.** Sends live view in the size, frame rate and bitrate HomeKit asks for, so every live stream is transcoded. A source smaller than the request keeps its size. Off by default.
-- **Always transcode for HKSV.** Transcodes Secure Video recordings to H.264 in the size, frame rate and bitrate HomeKit asks for, even when HomeKit could take the camera's stream as it is. Off by default.
-- **Use Hardware Acceleration** and **Use Hardware Acceleration for HKSV.** Use the GPU, if there is one, when live view or a recording has to be transcoded. On by default. Turn the HKSV one off for a camera whose recordings break up.
 - **Override Port** and **mDNS advertiser.** A fixed port instead of an automatic one (0), and the backend that announces the camera on the network.
 
 ### Bridge and TVs
@@ -140,7 +142,7 @@ The plugin's own settings hold the same for the bridge under **Bridge**: its QR 
 ## Good to know
 
 - Cameras that support two-way audio can be talked to from the Home app.
-- A camera in [privacy mode](/cameras/privacy-mode) shows the privacy picture in Home instead of its live picture. Secure Video keeps recording unless **Privacy mode pauses recording** is on, which also shows the camera as turned off in Home. A camera disabled in camera.ui shows as turned off too and records nothing.
+- A camera in [privacy mode](/cameras/privacy-mode) shows the privacy picture in Home instead of its live picture. With Secure Video on iOS 27 a live view of it closes right away. Secure Video keeps recording unless **Privacy mode pauses recording** is on, which also shows the camera as turned off in Home. A camera disabled in camera.ui shows as turned off too and records nothing.
 - A sensor shows **No Response** in Home while its plugin is stopped, its device can't be reached or, for a camera's own sensor, the camera is offline. So does a command the device turns down, and the sensor keeps its state. A TV keeps its last state.
 - Names you give in Home stay after a restart: cameras with their light, siren, motion sensor and doorbell, sensors on the bridge and TVs. Renaming the camera, sensor or TV in camera.ui replaces the name from Home.
 - Cameras, TVs and the bridge listen on the **Server addresses** under **Settings → Remote Access → Network**, or for a plugin on a worker on the addresses set with **Edit Worker** (see [Worker assignments](/admin/worker-assignments#plugins)). With none set they listen on all of them; if streams stutter or fail, pick the wired LAN address. An address that does not exist on the machine is skipped, and the log names it with the addresses it found.

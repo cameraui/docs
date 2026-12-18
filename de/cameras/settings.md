@@ -14,7 +14,7 @@ Oben das letzte Standbild der Kamera, der Play-Knopf in seiner Ecke schaltet auf
 
 ## Quellen
 
-Hier verwaltest du die Stream-[Quellen](/de/cameras/add-camera#quellen-und-rollen) der Kamera wie beim [Kamera hinzufügen](/de/cameras/add-camera): Name jeder Quelle, Rolle (Hohe, Mittlere, Niedrige Auflösung oder Snapshot), Stream-URLs und Optionen wie Hot Modus, Vorladen und die Audiospur. Jede Quelle zeigt außerdem ihren Live-Status und die Codecs, die die Kamera selbst sendet, mit Profil, Level und Abtastrate, soweit die Kamera sie meldet, etwa „H.264 · High · 5.1" oder „AAC · 16 kHz".
+Hier verwaltest du die Stream-[Quellen](/de/cameras/add-camera#quellen-und-rollen) der Kamera wie beim [Kamera hinzufügen](/de/cameras/add-camera): Name jeder Quelle, Rolle (Hohe, Mittlere, Niedrige Auflösung oder Snapshot), Stream-URLs und Optionen wie Hot Modus, Vorladen und die Audiospur. Jede Quelle zeigt außerdem ihren Live-Status und die Codecs, die die Kamera selbst sendet, mit Profil, Level und Abtastrate, soweit die Kamera sie meldet, und die Video-Bitrate, gemessen solange die Quelle läuft, etwa „H.265 · Main · 5 @ 1.4 Mbit/s" oder „AAC · 16 kHz".
 
 ## Einstellungen
 
