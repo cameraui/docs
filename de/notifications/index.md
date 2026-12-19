@@ -38,7 +38,7 @@ Push aufs Handy braucht alles davon. Fehlt eines, landen Alarme nur in der In-Ap
 
 **Push repariert sich nach einer Neuinstallation selbst.** Neu installieren, App-Daten löschen oder ein neues Handy setzt den Push-Token zurück, und die App registriert sich im Hintergrund neu beim Server. Klappt das nicht (etwa weil die Benachrichtigungs-Berechtigung aus ist), erscheint auf jedem Bildschirm ein Hinweis **Push-Nachrichten kommen nicht mehr an** mit einem **Beheben**-Button. **Erneut synchronisieren** unter **Einstellungen → Benachrichtigungen** tut dasselbe. Die Zeile **Dieses Gerät** verlangt nur dann eine Synchronisierung, wenn der Server dieses Handy wirklich nicht kennt.
 
-**Stummschalten aus dem Push.** Halte einen Kamera-Push gedrückt und wähle **Diese Kamera 1 Stunde stummschalten** oder **Alle Kameras 1 Stunde stummschalten**. Beides gilt nur für dieses Handy, Alarme über camera.ui selbst kommen weiter an.
+**Stummschalten aus dem Push.** Halte einen Kamera-Push gedrückt und wähle **Diese Kamera 1 Stunde stummschalten** oder **Alle Kameras 1 Stunde stummschalten**. Beides gilt für dieses Handy und den Server, von dem der Push kam, Alarme über camera.ui selbst kommen weiter an. Willst du die Knöpfe in den Pushes eines Servers nicht, schalte dort unter **Allgemein** in den [Benachrichtigungseinstellungen](#deine-benachrichtigungs-einstellungen) **Stumm-Knöpfe** aus.
 
 ## Push im Browser
 

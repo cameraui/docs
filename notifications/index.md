@@ -38,7 +38,7 @@ Phone push needs all of these. If one is missing, alerts only land in the in-app
 
 **Push repairs itself after a reinstall.** Reinstalling the app, clearing its data or a new phone resets the push token, and the app re-registers with the server in the background. If it can't (the phone's notification permission is off, say), a **Push notifications stopped working** note with a **Fix** button appears on any screen. **Re-sync** in **Settings → Notifications** does the same. The **This device** row only asks for a sync when the server really doesn't know this phone.
 
-**Mute from the push.** Press and hold a camera push and pick **Mute this camera for 1 hour** or **Mute all cameras for 1 hour**. Both apply to this phone only, and alerts about camera.ui itself still come through.
+**Mute from the push.** Press and hold a camera push and pick **Mute this camera for 1 hour** or **Mute all cameras for 1 hour**. Both apply to this phone and to the server the push came from, and alerts about camera.ui itself still come through. To drop the buttons from one server's pushes, turn off **Mute buttons** under **General** in its [notification settings](#your-notification-settings).
 
 ## Push in the browser
 
