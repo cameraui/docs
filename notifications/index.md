@@ -13,7 +13,7 @@ title: Notifications
 
 ## The notification list
 
-The bell shows the newest alerts, **Show all** opens the full list. What the bell lists and counts is set under **Bell** in your [notification settings](#your-notification-settings). Opening an alert marks it read, and a push without a target of its own opens the alert in the list.
+The bell shows the newest alerts, **Show all** opens the full list. What the bell lists and counts is set under **Bell** in your [notification settings](#your-notification-settings). Opening an alert marks it read, and a push without a target of its own opens the alert in the list. **Clear the bell** removes only what the bell shows, hold it or right-click it to delete all notifications.
 
 The list keeps the last 100 alerts per camera, per plugin, per automation, per sensor and for camera.ui itself. Alerts from the same camera a few minutes apart fold into one row. Search covers the texts, camera and source names, and the filter narrows the list to **Unread**, **Warnings and errors**, **Cameras**, **Plugins**, **System**, **Automations** or **Sensors**. With **Cameras** or **Plugins**, a second button next to the filter narrows the list to one camera or plugin. A system notification or plugin you switch off in your [notification settings](#your-notification-settings) stays out of the list too. On a phone or tablet, swipe an alert left to delete it, or right to mark it read or unread, in the bell too.
 
