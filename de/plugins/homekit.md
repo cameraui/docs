@@ -121,7 +121,7 @@ Das Bild in Home folgt der [Snapshot-Einstellung](/de/cameras/home#snapshots-und
 
 Unter **Video**:
 
-- **HomeKit path.** **Secure Video (HKSV3)** oder [**Classic services**](#die-klassischen-dienste). Ein Wechsel hebt die Kopplung auf: Die alte Kachel in Home reagiert nicht mehr, entferne sie und füge die Kamera mit dem neuen Code wieder hinzu.
+- **HomeKit path.** **Secure Video (HKSV3)** oder [**Classic services**](#die-klassischen-dienste). Ein Wechsel behält die Kopplung, Home liest die Kamera mit ihren neuen Diensten neu ein. Das kann bis zu einer Minute dauern. Startet die Live-Ansicht nicht, schließ die Home-App und öffne sie neu.
 - **Transcoding (High Resolution)**, **(Mid Resolution)** und **(Low Resolution).** Eins für jede [Quelle](/de/cameras/add-camera#quellen-und-rollen), die die Kamera hat. **When needed** (Standard) kopiert, was HomeKit abspielen kann, und transkodiert nur den Rest. **Always** transkodiert den Stream, für einen Stream, den HomeKit schlecht abspielt. **As HomeKit asks** transkodiert auf das, was HomeKit verlangt: bei den klassischen Diensten Größe, Bildrate und Bitrate jedes Zuschauers, bei Secure Video die Bitrate, die für jedes Bild angegeben ist. Eine Quelle, die kleiner ist als angefragt, behält ihre Größe. **Never** lässt den Stream, wie er ist, und HomeKit bekommt ihn nicht, wenn es den Codec nicht abspielen kann. Das gibt es für jede Quelle außer dem Hauptstream.
 - **Allow high bitrate for remote view.** Gibt den Hauptstream gegenüber Zuschauern unterwegs mit höchstens 1,8 Mbit/s an, damit das iPhone ihn auch nimmt, wenn die Kamera mehr sendet. Bei schwacher Verbindung kann das Bild hängen, das iPhone wechselt dann auf ein kleineres Bild, wo es eins gibt. Standardmäßig an, erscheint nur bei Secure Video.
 - **Always transcode recordings.** Transkodiert Aufnahmen nach H.264 in der Größe, Bildrate und Bitrate, die HomeKit anfragt, auch wenn HomeKit den Stream der Kamera unverändert nehmen könnte. Standardmäßig aus.
@@ -130,6 +130,8 @@ Unter **Video**:
 - **HAP-NodeJS Debug.** Schreibt ins Log der Kamera, was HAP-NodeJS für sie tut, um einem Problem nachzugehen. Die Zeilen sind Debug-Einträge und erscheinen, sobald das [Log-Level](/de/admin/system#protokollierung) auf Debug steht. Standardmäßig aus, erscheint nur bei Secure Video.
 
 Die beiden Optionen für Aufnahmen erscheinen nur bei den klassischen Diensten. Bei Secure Video kommen die Aufnahmen aus dem Hauptstream und folgen dessen **Transcoding** und **Use Hardware Acceleration**.
+
+Bei Secure Video erreicht eine Änderung unter **Video** oder an den Quellen der Kamera Home, während die Kamera läuft. Eine geänderte Einstellung beendet offene Live-Ansichten, eine geänderte Quelle wartet, bis keine Ansicht und keine Aufnahme mehr offen ist. Bei den klassischen Diensten gilt eine Änderung ab der nächsten Live-Ansicht.
 
 Unter **Connection**:
 
@@ -142,7 +144,9 @@ Die Einstellungen des Plugins selbst halten dasselbe für die Bridge unter **Bri
 ## Gut zu wissen
 
 - Kameras mit Zwei-Wege-Audio kannst du aus der Home-App ansprechen.
-- Eine Kamera im [Privatsphäre-Modus](/de/cameras/privacy-mode) zeigt in Home das Privatsphäre-Bild statt ihres Livebilds. Mit Secure Video ab iOS 27 schließt sich eine Live-Ansicht von ihr sofort. Secure Video nimmt weiter auf, außer **Privatsphäre-Modus pausiert Aufnahme** ist an. Dann zeigt Home die Kamera als ausgeschaltet. Eine in camera.ui deaktivierte Kamera erscheint ebenfalls als ausgeschaltet und nimmt nichts auf.
+- Eine Kamera im [Privatsphäre-Modus](/de/cameras/privacy-mode) zeigt in Home das Privatsphäre-Bild statt ihres Livebilds. Mit Secure Video ab iOS 27 schließt sich eine Live-Ansicht von ihr sofort. Secure Video nimmt weiter auf, außer **Privatsphäre-Modus pausiert Aufnahme** ist an. Dann zeigt Home die Kamera als ausgeschaltet. Eine in camera.ui deaktivierte Kamera erscheint ebenfalls als ausgeschaltet und nimmt nichts auf. Schaltest du so eine Kamera in Home ein, nimmt sie trotzdem nicht auf.
+- Bei Secure Video bleiben Live-Ansichten und Aufnahmen bis zu 30 Sekunden offen, während camera.ui die Verbindung zur Kamera neu aufbaut.
+- Lässt sich Secure Video für eine Kamera nicht einrichten, läuft sie bis zum nächsten Start über die klassischen Dienste, und das Log nennt den Grund.
 - Ein Sensor zeigt in Home **Keine Antwort**, solange sein Plugin gestoppt ist, sein Gerät nicht erreichbar ist oder, bei einem eigenen Sensor einer Kamera, die Kamera offline ist. Das gilt auch für einen Befehl, den das Gerät ablehnt, und der Sensor behält seinen Zustand. Ein Fernseher behält seinen letzten Zustand.
 - Namen, die du in Home vergibst, bleiben nach einem Neustart erhalten: Kameras mit Licht, Sirene, Bewegungssensor und Klingel, Sensoren auf der Bridge und Fernseher. Benennst du Kamera, Sensor oder Fernseher in camera.ui um, ersetzt das den Namen aus Home.
 - Kameras, Fernseher und Bridge lauschen auf den **Server-Adressen** unter **Einstellungen → Remote Zugriff → Netzwerk**, bei einem Plugin auf einem Worker auf den Adressen aus **Worker bearbeiten** (siehe [Worker-Zuweisungen](/de/admin/worker-assignments#plugins)). Ist keine gesetzt, lauschen sie auf allen; stocken oder scheitern Streams, wähle die kabelgebundene LAN-Adresse. Eine Adresse, die es auf der Maschine nicht gibt, wird übersprungen, und das Log nennt sie zusammen mit den gefundenen Adressen.
