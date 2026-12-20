@@ -67,7 +67,7 @@ The **master** account is the exception: no other administrator can change it. T
 - **Desktop app.** The folder under [Where your data lives](/install/desktop#where-your-data-lives).
 - **Home Assistant app.** `/data/volume` inside the app. The sidebar panel signs in without a password, only the direct address on port 3443 asks for it.
 
-The master then signs in with its username and the password `admin` and has to set a new password right away. Its sessions are signed out and two-factor authentication is off. The log names the account, and the file removes itself.
+The master then signs in from your own network with its username and the password `admin` and has to set a new password right away. Its sessions are signed out and two-factor authentication is off. The log names the account, and the file removes itself.
 
 ## Getting more detail
 

@@ -22,7 +22,7 @@ The first time, sign in with the default account:
 - **Username:** `admin`
 - **Password:** `admin`
 
-You'll replace these in the next step.
+You'll replace these in the next step. The default password works only from your own network (a VPN such as Tailscale counts), so do this step from a device at home.
 
 ## 3. First-run setup
 

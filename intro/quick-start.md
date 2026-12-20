@@ -15,7 +15,7 @@ The desktop app opens camera.ui by itself. Otherwise open `https://<server-ip>:3
 
 ## 2. Sign in
 
-Sign in with `admin` / `admin`. The setup wizard asks for theme and language, then for your own username and password, which replace the default account. Sign in again with the new account. See [Getting started](/intro/getting-started).
+Sign in with `admin` / `admin` from a device in your own network. The setup wizard asks for theme and language, then for your own username and password, which replace the default account. Sign in again with the new account. See [Getting started](/intro/getting-started).
 
 ## 3. Add a camera
 

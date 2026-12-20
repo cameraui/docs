@@ -30,4 +30,4 @@ Each sign-in, meaning a browser or app you logged in with or an [API token](/adm
 
 ## The first account
 
-camera.ui starts with a single master account (username `admin`, password `admin`). You're prompted to change the password on first login.
+camera.ui starts with a single master account (username `admin`, password `admin`), which signs in only from your own network until you change the password on first login.

@@ -67,7 +67,7 @@ Das **Master**-Konto ist die Ausnahme: kein anderer Administrator kann es änder
 - **Desktop-App.** Der Ordner unter [Wo deine Daten liegen](/de/install/desktop#wo-deine-daten-liegen).
 - **Home-Assistant-App.** `/data/volume` in der App. Das Seitenleisten-Panel meldet ohne Passwort an, nur die direkte Adresse auf Port 3443 fragt danach.
 
-Danach meldet sich der Master mit seinem Benutzernamen und dem Passwort `admin` an und muss sofort ein neues Passwort setzen. Seine Sitzungen sind abgemeldet und die Zwei-Faktor-Authentifizierung ist aus. Das Log nennt das Konto, die Datei löscht sich selbst.
+Danach meldet sich der Master aus deinem eigenen Netz mit seinem Benutzernamen und dem Passwort `admin` an und muss sofort ein neues Passwort setzen. Seine Sitzungen sind abgemeldet und die Zwei-Faktor-Authentifizierung ist aus. Das Log nennt das Konto, die Datei löscht sich selbst.
 
 ## Mehr Details bekommen
 

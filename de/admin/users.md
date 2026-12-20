@@ -30,4 +30,4 @@ Jede Anmeldung, also ein Browser oder eine App, mit der du dich angemeldet hast,
 
 ## Das erste Konto
 
-camera.ui startet mit einem einzigen Master-Konto (Benutzername `admin`, Passwort `admin`). Beim ersten Login wirst du aufgefordert, das Passwort zu ändern.
+camera.ui startet mit einem einzigen Master-Konto (Benutzername `admin`, Passwort `admin`), das sich nur aus deinem eigenen Netz anmeldet, bis du das Passwort beim ersten Login änderst.

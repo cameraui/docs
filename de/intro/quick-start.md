@@ -15,7 +15,7 @@ Die Desktop-App öffnet camera.ui von selbst. Sonst öffne `https://<server-ip>:
 
 ## 2. Anmelden
 
-Melde dich mit `admin` / `admin` an. Der Einrichtungs-Assistent fragt nach Theme und Sprache, dann nach deinem eigenen Benutzernamen und Passwort, die das Standard-Konto ersetzen. Danach meldest du dich mit dem neuen Konto an. Siehe [Erste Schritte](/de/intro/getting-started).
+Melde dich von einem Gerät in deinem eigenen Netz mit `admin` / `admin` an. Der Einrichtungs-Assistent fragt nach Theme und Sprache, dann nach deinem eigenen Benutzernamen und Passwort, die das Standard-Konto ersetzen. Danach meldest du dich mit dem neuen Konto an. Siehe [Erste Schritte](/de/intro/getting-started).
 
 ## 3. Kamera hinzufügen
 

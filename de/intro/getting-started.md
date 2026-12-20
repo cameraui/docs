@@ -22,7 +22,7 @@ Melde dich beim ersten Mal mit dem Standard-Konto an:
 - **Benutzername:** `admin`
 - **Passwort:** `admin`
 
-Diese ersetzt du im nächsten Schritt.
+Diese ersetzt du im nächsten Schritt. Das Standard-Passwort gilt nur aus deinem eigenen Netz (ein VPN wie Tailscale zählt dazu), mach diesen Schritt also von einem Gerät zu Hause aus.
 
 ## 3. Ersteinrichtung
 
