@@ -25,6 +25,7 @@ An admin ends it from the player too, with **End privacy mode**. In an automatio
 - **Other apps.** Apps that read the camera through its RTSP restream, the [ONVIF](/cameras/onvif-export) or the [RTMP](/admin/streaming#rtmp) export, another NVR for example, keep their stream. Privacy mode covers camera.ui, its apps and its plugins. Remove the camera in the other app if it must not see it.
 - **Notifications.** They keep coming, without a picture.
 - **Recordings and events.** What the camera recorded while privacy mode was on is for admins only. Other users see nothing from that time in the timeline, events, episodes, search and exports, and the assistant leaves it out for them too. This stays after privacy mode ends.
+- **Detection sensors.** While privacy mode is on, other users don't see what the camera's motion, object, face, plate and audio sensors report.
 
 ## Privacy mode or disabled
 
