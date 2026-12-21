@@ -4,7 +4,7 @@ title: Dashboard-Karten
 
 # Dashboard-Karten
 
-Drei Karten bringen camera.ui auf ein Home-Assistant-Dashboard: eine Kamera, eine gespeicherte [Camview](/de/cameras/camview)-Ansicht und einen Streifen mit den letzten Ereignissen. Ein Klick öffnet den camera.ui-Dialog mit Livebild und Zeitleiste, direkt in Home Assistant.
+Vier Karten bringen camera.ui auf ein Home-Assistant-Dashboard: eine Kamera, eine gespeicherte [Camview](/de/cameras/camview)-Ansicht, einen Streifen mit den letzten Ereignissen und einen Sensor. Ein Klick auf eine Kamera oder ein Ereignis öffnet den camera.ui-Dialog mit Livebild und Zeitleiste, direkt in Home Assistant.
 
 Die Karten liefert dein camera.ui-Server aus, sie passen also immer zu der Version, die du fährst. Home Assistant hält eine Kopie vor, ein Dashboard baut sich also auch auf, während der Server weg ist.
 
@@ -61,7 +61,23 @@ entities:
 
 - **entities.** Begrenzt den Streifen auf diese Kameras. Ohne die Angabe zeigt er alle.
 
+## camera.ui Sensor
+
+Ein Sensor als seine [Karte](/de/sensors/controls#karten) von der Startseite, mit denselben Bedienelementen.
+
+```yaml
+type: custom:cameraui-sensor-card
+sensor: 3f2b8c1e-7a4d-4e2f-9b6a-1c5d8e0f2a7b
+size: auto
+```
+
+- **sensor.** Pflicht. Der Editor listet die Sensoren des Servers mit Name und Raum.
+- **size.** `auto` (Standard) wählt die Darstellung nach der Größe der Karte in der Abschnittsansicht: eine Zeile ist eine kompakte Zeile, eine schmale Spalte ein Icon, ein Quadrat eine Kachel, breitere oder höhere Felder bekommen das Widget und ein großes Feld die große Ansicht. `mini`, `small`, `medium`, `widget` oder `large` behält eine Darstellung bei jeder Größe. In einer Masonry-Ansicht bleibt `auto` eine Zeile.
+
+Nutzer ohne Admin-Rechte in camera.ui sehen die Karte ohne Bedienelemente.
+
 ## Nächste Schritte
 
 - **[Home-Assistant-Integration](/de/home-assistant/integration)** — Entitäten, Automationen, Kartenzugriff und der Medien-Browser.
 - **[Camview](/de/cameras/camview)** — die Ansichten bauen, die die View-Karte zeigt.
+- **[Steuerung & Status](/de/sensors/controls#karten)** — was die Sensorkarten tun.

@@ -12,6 +12,7 @@ Once a camera has [sensors set up](/sensors/setup), you can see their state and 
 - **[Shortcuts](/cameras/shortcuts)** put a sensor on the video.
 - **[Home](/cameras/home-customize#widgets)** shows the sensors of a room on its page, and any you pick on your own page.
 - **The [floor plan](/cameras/floor-plan)** shows a sensor's card when you point at it or select it.
+- **[Home Assistant](/home-assistant/card#camera-ui-sensor)** dashboards show a sensor's card with the camera.ui Sensor card.
 - **The [Sensors page](/sensors/setup#the-sensors-page)** lists every sensor in the system. Its edit dialog shows the full view, including for sensors assigned to no camera.
 
 ## Cards

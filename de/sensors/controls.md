@@ -12,6 +12,7 @@ Sobald eine Kamera [eingerichtete Sensoren](/de/sensors/setup) hat, siehst du ih
 - **[Shortcuts](/de/cameras/shortcuts)** legen einen Sensor aufs Video.
 - **Die [Startseite](/de/cameras/home-customize#widgets)** zeigt die Sensoren eines Raums auf seiner Seite und auf deiner eigenen Seite die, die du wählst.
 - **Der [Grundriss](/de/cameras/floor-plan)** zeigt die Karte eines Sensors, wenn du auf ihn zeigst oder ihn auswählst.
+- **[Home-Assistant](/de/home-assistant/card#camera-ui-sensor)-Dashboards** zeigen die Karte eines Sensors mit der camera.ui-Sensor-Karte.
 - **Die [Sensoren-Seite](/de/sensors/setup#die-sensoren-seite)** listet jeden Sensor im System. Ihr Bearbeiten-Dialog zeigt die große Ansicht, auch für Sensoren ohne Kamera.
 
 ## Karten

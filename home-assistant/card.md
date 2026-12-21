@@ -4,7 +4,7 @@ title: Dashboard cards
 
 # Dashboard cards
 
-Three cards put camera.ui on a Home Assistant dashboard: a camera, a saved [camview](/cameras/camview) view, and a strip of recent events. A click opens the camera.ui dialog with the live picture and the timeline, inside Home Assistant.
+Four cards put camera.ui on a Home Assistant dashboard: a camera, a saved [camview](/cameras/camview) view, a strip of recent events and a sensor. A click on a camera or an event opens the camera.ui dialog with the live picture and the timeline, inside Home Assistant.
 
 The cards are served by your camera.ui server, so they always match the version you run. Home Assistant keeps a copy, so a dashboard still renders while the server is down.
 
@@ -61,7 +61,23 @@ entities:
 
 - **entities.** Limits the strip to these cameras. Left out, it shows every camera.
 
+## camera.ui Sensor
+
+One sensor as its [card](/sensors/controls#cards) from Home, with the same controls.
+
+```yaml
+type: custom:cameraui-sensor-card
+sensor: 3f2b8c1e-7a4d-4e2f-9b6a-1c5d8e0f2a7b
+size: auto
+```
+
+- **sensor.** Required. The editor lists the sensors of the server by name and room.
+- **size.** `auto` (default) picks the design from the card's size in the sections view: one row is a compact row, one column narrow is an icon, a square is a tile, wider or taller boxes get the widget, and a large box the full view. `mini`, `small`, `medium`, `widget` or `large` keeps one design at every size. In a masonry view `auto` stays a row.
+
+Users without admin rights in camera.ui see the card without controls.
+
 ## Next steps
 
 - **[Home Assistant integration](/home-assistant/integration)** — entities, automations, card access and the media browser.
 - **[Camview](/cameras/camview)** — build the views the view card shows.
+- **[Controls & states](/sensors/controls#cards)** — what the sensor cards do.
