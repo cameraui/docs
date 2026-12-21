@@ -143,7 +143,7 @@ camera.ui nutzt diese Ports (durch Host-Networking bereits abgedeckt):
 | Port | Proto | Zweck |
 |---|---|---|
 | 3443 | tcp | HTTPS UI / API |
-| 2000 | tcp | go2rtc |
+| 2000 | tcp | Streaming-API, nur wenn du sie [im Netzwerk erreichbar machst](/de/admin/streaming#api) |
 | 2001 | tcp | RTSP |
 | 2002 | tcp | SRTP |
 | 2003 | tcp | RTMP, nur wenn du es [einschaltest](/de/admin/streaming#rtmp) |

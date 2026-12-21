@@ -4,11 +4,21 @@ title: Streaming
 
 # Streaming
 
-**Settings → Streaming** (admins only) sets what the streaming engine offers other apps: the camera streams over RTSP, the ONVIF server, the RTMP server, WebRTC for live view and the HomeKit port. Most changes apply while everything keeps running. A new RTSP or WebRTC port restarts the streaming engine, the page asks first, and live views and recordings pause for a few seconds. Without host networking in Docker, publish a changed port as well.
+**Settings → Streaming** (admins only) sets what the streaming engine offers other apps: the API, the camera streams over RTSP, the ONVIF server, the RTMP server, WebRTC for live view and the HomeKit port. Most changes apply while everything keeps running. A new RTSP or WebRTC port and every change to the API restart the streaming engine, the page asks first, and live views and recordings pause for a few seconds. Without host networking in Docker, publish a changed port as well.
+
+## API
+
+Other apps take the camera streams straight from the streaming engine's API, as HLS for example, on port 2000 by default.[^desktop]
+
+- **Reachable on the network.** Opens the API to other devices. Otherwise only camera.ui itself reaches it. In Docker without host networking, publish the port as well.
+- **Address.** What the apps' URLs start with. For HLS they add `/api/stream.m3u8?src=` and the name of a stream, as in its RTSP URL.
+- **Username** and **Password.** The login apps use for the API.
+
+The API can also change the streaming engine's settings. While it is reachable, anyone on your network who knows the login can use it, and without a login anyone can.
 
 ## RTSP
 
-Other apps take each camera stream over RTSP, on port 2001 by default.[^desktop] A camera's settings show the RTSP URL of each of its streams under **Streaming**.
+Other apps take each camera stream over RTSP, on port 2001 by default. A camera's settings show the RTSP URL of each of its streams under **Streaming**.
 
 - **Username** and **Password.** The login other apps use for the streams. A new installation starts with the username `cameraui` and a random password. An installation that still used `admin` and `admin` gets a random password with its update and keeps the username. Apps that use the old login need the new one.
 - **Default query.** What an app gets when its RTSP URL asks for nothing else: **Video and audio** by default. The other choices narrow it to the video or to MP4 codecs, or widen it to every audio track or every track. **Own query** takes any query the streaming engine understands.
