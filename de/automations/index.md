@@ -60,7 +60,7 @@ Ein Ablauf kann mehrere Trigger haben.
 
 ## Hilfsmittel
 
-- **Bild-Eingabe.** Ein Bild laden (aus einer URL, einer Variable oder einem Upload), das eine Aktion nutzen kann.
+- **Bild-Eingabe.** Ein Bild laden, das eine Aktion nutzen kann: aus einer URL, die du ins Feld einträgst, aus Bilddaten in einer Variable oder aus einem Upload. Eine URL, die nur in einer Variable ankommt, wird nicht geladen.
 - **Ausgabe.** Ergebnisse sammeln, um sie nach dem Lauf anzusehen.
 
 ## Werte zwischen Schritten weitergeben

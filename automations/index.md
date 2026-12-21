@@ -60,7 +60,7 @@ A flow can have more than one trigger.
 
 ## Utilities
 
-- **Image input.** Load an image (from a URL, a variable, or an upload) for an action to use.
+- **Image input.** Load an image for an action to use: from a URL you enter in the field, from picture data in a variable, or from an upload. A URL that only arrives in a variable is not loaded.
 - **Output.** Collect results to view after the flow runs.
 
 ## Passing values between steps
