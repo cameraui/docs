@@ -40,7 +40,7 @@ A token has full access to your account, so treat it like a password. The list s
 
 ## Connected apps
 
-AI tools you connected over [MCP](/admin/assistant-setup#mcp-use-the-instance-from-other-ai-tools) show under **Settings → Account → Connected apps**, with the address they return to and when they were last used. An app acts with your account until you disconnect it, and connecting it again needs your sign-in and **Allow** once more.
+AI tools you connected over [MCP](/admin/assistant-setup#mcp-use-the-instance-from-other-ai-tools) show under **Settings → Account → Connected apps**, with the address they return to and when they were last used. An app acts with your account until you disconnect it, and connecting it again needs your sign-in and **Allow** once more. Admins see the apps of every user under **Settings → Users** and can disconnect any of them.
 
 ## Password
 

@@ -40,7 +40,7 @@ Ein Token hat vollen Zugriff auf dein Konto, behandle es also wie ein Passwort. 
 
 ## Verbundene Apps
 
-KI-Werkzeuge, die du über [MCP](/de/admin/assistant-setup#mcp-die-instanz-aus-anderen-ki-werkzeugen-nutzen) verbunden hast, stehen unter **Einstellungen → Account → Verbundene Apps**, mit der Adresse, zu der sie zurückkehren, und wann sie zuletzt genutzt wurden. Eine App handelt mit deinem Konto, bis du sie trennst, und eine neue Verbindung braucht wieder deine Anmeldung und **Erlauben**.
+KI-Werkzeuge, die du über [MCP](/de/admin/assistant-setup#mcp-die-instanz-aus-anderen-ki-werkzeugen-nutzen) verbunden hast, stehen unter **Einstellungen → Account → Verbundene Apps**, mit der Adresse, zu der sie zurückkehren, und wann sie zuletzt genutzt wurden. Eine App handelt mit deinem Konto, bis du sie trennst, und eine neue Verbindung braucht wieder deine Anmeldung und **Erlauben**. Admins sehen die Apps aller Nutzer unter **Einstellungen → Benutzer** und können jede davon trennen.
 
 ## Passwort
 
