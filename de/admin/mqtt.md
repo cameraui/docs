@@ -23,6 +23,15 @@ camera.ui startet den Broker auf **Port** (Standard `1883`). Die **Broker-Adress
 - **Benutzername.** Standard ist `cameraui`.
 - **Passwort.** Wird beim ersten Start zufällig erzeugt und lässt sich durch ein eigenes ersetzen.[^anon]
 
+#### Verschlüsselte Verbindungen
+
+Schalte **TLS** ein, dann nimmt der Broker zusätzlich verschlüsselte Verbindungen auf dem **TLS-Port** an (Standard `8883`), unter `mqtts://<Server-Host>:<TLS-Port>`. Er zeigt dabei das Zertifikat des Servers: das [eingebaute](/de/remote/certificate), wenn sich ein Gerät per IP-Adresse verbindet, [dein eigenes](/de/remote/certificate#eigenes-zertifikat-hochladen), wenn es sich über einen Namen darauf verbindet. Damit ein Gerät dem eingebauten vertraut, braucht es das [heruntergeladene Zertifikat](/de/admin/system#zertifikate) als CA.
+
+**Unverschlüsselt aus dem Netzwerk** lässt Port `1883` offen für Geräte, die noch kein TLS nutzen. Schalte das aus, sobald alle TLS nutzen, der Port antwortet dann nur noch auf dem Server selbst.
+
+- **Home Assistant.** Stell in der MQTT-Integration die **Broker certificate validation** auf *Custom* und lade das heruntergeladene Zertifikat hoch. Mit einem eigenen Zertifikat einer öffentlichen CA reicht *Auto*.
+- **Zigbee2MQTT.** Unter `mqtt:` `server: mqtts://<Server-Host>:8883` und `ca: /pfad/zu/cert.pem` setzen.
+
 ### Externer Broker
 
 - **Host.** Hostname oder IP des Brokers, zum Beispiel `192.168.1.10`.
@@ -47,7 +56,7 @@ Die TLS-Felder erscheinen bei einem externen Broker mit `mqtts://`.
 
 **Verbindung testen** öffnet mit den aktuellen Werten aus dem Formular eine kurze, separate Verbindung, ohne zu speichern. Beim eingebauten Broker zuerst speichern: Der Test verbindet sich mit dem laufenden Broker.[^test]
 
-Die Statuskarte oben zeigt den Live-Zustand der Verbindung. **Deaktiviert** heißt auch, dass bei einem externen Broker der Host fehlt, und bei **Fehler** zeigt die Karte die Meldung des Brokers. Läuft der eingebaute Broker, zeigt die Karte seinen Port.
+Die Statuskarte oben zeigt den Live-Zustand der Verbindung. **Deaktiviert** heißt auch, dass bei einem externen Broker der Host fehlt, und bei **Fehler** zeigt die Karte die Meldung des Brokers. Läuft der eingebaute Broker, zeigt die Karte seine Ports, und warum sich der TLS-Port nicht öffnen ließ, wenn er belegt ist.
 
 ## Topic-Referenz
 

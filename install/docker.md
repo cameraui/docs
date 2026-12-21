@@ -151,6 +151,7 @@ camera.ui uses these ports (already covered by host networking):
 | 2005 | tcp | ONVIF, only if you [turn it on](/cameras/onvif-export#onvif-server) |
 | your choice | tcp | ONVIF, the port of each camera with [a device of its own](/cameras/onvif-export#a-device-per-camera) |
 | 1883 | tcp | MQTT broker, only if you enable the built-in one |
+| 8883 | tcp | MQTT broker with TLS, only if you turn it on |
 
 WebRTC media runs over UDP on 2004, with TCP on the same port as fallback. Without host networking, map both.
 

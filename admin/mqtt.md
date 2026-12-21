@@ -23,6 +23,15 @@ camera.ui starts the broker on **Port** (default `1883`). **Broker address** sho
 - **Username.** Defaults to `cameraui`.
 - **Password.** Generated randomly on first start, replaceable with your own.[^anon]
 
+#### Encrypted connections
+
+Switch **TLS** on and the broker also takes encrypted connections on **TLS port** (default `8883`), at `mqtts://<server host>:<TLS port>`. It shows the server's certificate: the [built-in one](/remote/certificate) when a device connects by IP address, [your own](/remote/certificate#uploading-your-own) when it connects by a name on it. To trust the built-in one, a device needs the [downloaded certificate](/admin/system#certificates) as its CA.
+
+**Unencrypted from the network** keeps port `1883` open for devices that don't use TLS yet. Turn it off once all of them do, the port then only answers on the server itself.
+
+- **Home Assistant.** In the MQTT integration, set **Broker certificate validation** to *Custom* and upload the downloaded certificate. With your own certificate from a public CA, *Auto* is enough.
+- **Zigbee2MQTT.** Under `mqtt:`, set `server: mqtts://<server host>:8883` and `ca: /path/to/cert.pem`.
+
 ### External broker
 
 - **Host.** The broker's hostname or IP, for example `192.168.1.10`.
@@ -47,7 +56,7 @@ The TLS fields appear for an external broker on `mqtts://`.
 
 **Test connection** opens a short-lived, separate connection with the values currently in the form, without saving. For the built-in broker, save first: the test connects to the running broker.[^test]
 
-The status card at the top shows the live state of the connection. **Disabled** also means that an external broker has no host set, and on **Error** the card shows the broker's message. While the built-in broker runs, the card shows its port.
+The status card at the top shows the live state of the connection. **Disabled** also means that an external broker has no host set, and on **Error** the card shows the broker's message. While the built-in broker runs, the card shows its ports, and why the TLS port could not be opened if it is taken.
 
 ## Topic reference
 
