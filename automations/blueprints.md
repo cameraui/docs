@@ -12,7 +12,7 @@ Open an automation and choose **Export blueprint**. camera.ui downloads a `.blue
 
 ## Importing
 
-On the **Automations** list, choose **Import blueprint** and pick a `.blueprint.json` file. It is added as a new automation, **disabled**. Imported flows get fresh internal IDs, so importing the same blueprint twice won't clash.
+On the **Automations** list, choose **Import blueprint** and pick a `.blueprint.json` file. It is added as a new automation, **disabled**. Imported flows get fresh internal IDs, so importing the same blueprint twice won't clash. A webhook or geofence trigger gets a new address and new secrets, so enter them again wherever they are used.
 
 ## Sharing
 

@@ -12,7 +12,7 @@ Ein **Blueprint** ist eine Automation als Datei gespeichert, sodass du sie siche
 
 ## Importieren
 
-Wähle in der **Automations**-Liste **Blueprint importieren** und nimm eine `.blueprint.json`-Datei. Sie kommt als neue Automation dazu, **deaktiviert**. Importierte Abläufe bekommen frische interne IDs, sodass es beim doppelten Import desselben Blueprints keine Konflikte gibt.
+Wähle in der **Automations**-Liste **Blueprint importieren** und nimm eine `.blueprint.json`-Datei. Sie kommt als neue Automation dazu, **deaktiviert**. Importierte Abläufe bekommen frische interne IDs, sodass es beim doppelten Import desselben Blueprints keine Konflikte gibt. Ein Webhook- oder Geofence-Trigger bekommt eine neue Adresse und neue Secrets, trag sie also überall neu ein, wo sie genutzt werden.
 
 ## Teilen
 
