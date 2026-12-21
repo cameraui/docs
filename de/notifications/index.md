@@ -50,7 +50,7 @@ Auch ohne App kann ein Browser Push direkt von deinem Server bekommen, camera.ui
 - **Brave.** Brave schaltet den nötigen Push-Dienst ab. Schalte unter `brave://settings/privacy` die Google-Dienste für Push-Nachrichten ein und danach **Dieses Gerät** wieder an.
 - **Nicht doppelt.** Solange camera.ui in diesem Browser offen und im Vordergrund ist, erscheint der Alarm nur in der App. Die Desktop-App hat eigene Benachrichtigungen, dort fehlt der Schalter.
 
-Abmelden schaltet Push für diesen Browser aus.
+Abmelden schaltet Push für diesen Browser aus. Das gilt auch, wenn seine Sitzung anderswo endet, etwa über **Andere Geräte abmelden** oder ein neues Passwort, bis du dich dort wieder anmeldest.
 
 ## Push bleibt privat
 

@@ -50,7 +50,7 @@ Without the app, a browser can get push from your server directly, no camera.ui 
 - **Brave.** Brave turns off the push service it needs. Turn on **Use Google services for push messaging** under `brave://settings/privacy`, then switch **This device** on again.
 - **Not twice.** While camera.ui is open and in front in that browser, the alert only shows in the app. The desktop app has its own notifications, so the switch is not there.
 
-Signing out turns push off for that browser.
+Signing out turns push off for that browser. The same happens when its session ends elsewhere, for example through **Sign out other devices** or a new password, until you sign in there again.
 
 ## Push stays private
 
