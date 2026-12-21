@@ -14,7 +14,7 @@ Two-factor authentication (2FA) adds a code from an authenticator app, such as G
 
 **Set up 2FA** asks for your current password, then shows a QR code for your app (or a code to enter by hand); on the device that keeps your codes, tap the QR code instead of scanning it. Confirm with the 6-digit code. The **backup codes** shown afterwards are the way back in if you lose your phone.
 
-Once enabled, you can **regenerate backup codes** or **disable 2FA**, both of which ask for a current code.
+Once enabled, you can **regenerate backup codes** or **disable 2FA**, both of which ask for your current password and a current code.
 
 ### Remote instances
 

@@ -38,7 +38,7 @@ Conversations are stored per user on the server, together with the pictures and 
 
 ## What the assistant remembers
 
-Facts you mention or ask it to remember ("remember that our dog is called Bruno", "the Gate camera watches the street") are kept across conversations and given to the model every time. After each exchange a short model call picks such facts out on its own; events and anything temporary are never stored. A model with a context window below 16,000 tokens skips that step and keeps only what you ask it to remember. The brain button in the text box shows the list under **What the assistant remembers about you**, and each entry can be forgotten. Admins can turn the feature off.
+Facts you mention or ask it to remember ("remember that our dog is called Bruno", "the Gate camera watches the street") are kept across conversations and given to the model every time. After each exchange a short model call picks such facts out of what you wrote; events and anything temporary are never stored. When the assistant wants to remember or forget something itself, it asks first, like any tool that changes something. A model with a context window below 16,000 tokens skips that step and keeps only what you ask it to remember. The brain button in the text box shows the list under **What the assistant remembers about you**, and each entry can be forgotten. Admins can turn the feature off.
 
 ## What the assistant can do
 

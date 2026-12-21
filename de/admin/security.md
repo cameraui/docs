@@ -14,7 +14,7 @@ Die Zwei-Faktor-Authentifizierung (2FA) ergänzt dein Passwort um einen Code aus
 
 **2FA einrichten** fragt nach deinem aktuellen Passwort und zeigt dann einen QR-Code für deine App (oder einen Code zum Abtippen); auf dem Gerät mit deinen Codes tippst du den QR-Code an, statt ihn zu scannen. Bestätige mit dem 6-stelligen Code. Die danach angezeigten **Backup-Codes** sind dein Weg zurück, falls du dein Handy verlierst.
 
-Einmal aktiviert, kannst du **Backup-Codes neu generieren** oder **2FA deaktivieren**, beides verlangt einen aktuellen Code.
+Einmal aktiviert, kannst du **Backup-Codes neu generieren** oder **2FA deaktivieren**, beides verlangt dein aktuelles Passwort und einen aktuellen Code.
 
 ### Remote-Instanzen
 

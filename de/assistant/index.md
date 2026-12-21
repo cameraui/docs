@@ -38,7 +38,7 @@ Gespräche liegen pro Nutzer auf dem Server, zusammen mit den Bildern und den Ö
 
 ## Was sich der Assistent merkt
 
-Fakten, die du erwähnst oder die er sich merken soll („merk dir, dass unser Hund Bruno heißt", „die Kamera Tor zeigt auf die Straße"), bleiben über Gespräche hinweg erhalten und werden dem Modell jedes Mal mitgegeben. Nach jedem Austausch sucht ein kurzer Modellaufruf solche Fakten selbst heraus; Ereignisse und alles Kurzlebige werden nie gespeichert. Ein Modell mit einem Kontextfenster unter 16.000 Tokens lässt diesen Schritt aus und behält nur, was es sich ausdrücklich merken soll. Der Gehirn-Button im Textfeld zeigt die Liste unter **Was der Assistent über dich weiß**, und jeder Eintrag lässt sich vergessen. Admins können die Funktion abschalten.
+Fakten, die du erwähnst oder die er sich merken soll („merk dir, dass unser Hund Bruno heißt", „die Kamera Tor zeigt auf die Straße"), bleiben über Gespräche hinweg erhalten und werden dem Modell jedes Mal mitgegeben. Nach jedem Austausch sucht ein kurzer Modellaufruf solche Fakten aus dem heraus, was du geschrieben hast; Ereignisse und alles Kurzlebige werden nie gespeichert. Will der Assistent selbst etwas merken oder vergessen, fragt er vorher, wie bei jedem Tool, das etwas ändert. Ein Modell mit einem Kontextfenster unter 16.000 Tokens lässt diesen Schritt aus und behält nur, was es sich ausdrücklich merken soll. Der Gehirn-Button im Textfeld zeigt die Liste unter **Was der Assistent über dich weiß**, und jeder Eintrag lässt sich vergessen. Admins können die Funktion abschalten.
 
 ## Was der Assistent kann
 
