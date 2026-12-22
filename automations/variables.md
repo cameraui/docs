@@ -57,7 +57,7 @@ A value with several parts also appears field by field: a PTZ position as `senso
 
 ## Webhook
 
-A webhook is called with `POST` and a JSON object as body.
+A webhook is called with `POST` and a JSON object of up to 1 MB as body, with the header `Content-Type: application/json`. Form data is refused.
 
 | Variable | Value |
 |---|---|
@@ -117,6 +117,8 @@ A webhook is called with `POST` and a JSON object as body.
 | `wait.label`, `wait.confidence`, `wait.faces`, `wait.plates`, `wait.cameraId`, `wait.cameraName`, `wait.eventId` | **Wait for** a detection | The detection that came, like the `event.*` values |
 | `automation.output` | **Automation** with **Wait until done** | The other automation's **Output** as JSON |
 | `automation.output.<label>` | **Automation** with **Wait until done** | Each of its fields, a space or sign in the label becomes `_` |
+
+**HTTP Request** fails when the other service takes longer than 30 seconds or answers with more than 10 MB. Only the first 100 fields of a JSON response become variables.
 
 ## Stored values
 

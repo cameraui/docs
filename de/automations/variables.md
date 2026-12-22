@@ -57,7 +57,7 @@ Ein Wert aus mehreren Teilen steht zusätzlich Feld für Feld bereit: eine PTZ-P
 
 ## Webhook
 
-Ein Webhook wird mit `POST` und einem JSON-Objekt als Body aufgerufen.
+Ein Webhook wird mit `POST` und einem JSON-Objekt bis 1 MB als Body aufgerufen, mit dem Header `Content-Type: application/json`. Formulardaten werden abgelehnt.
 
 | Variable | Wert |
 |---|---|
@@ -117,6 +117,8 @@ Ein Webhook wird mit `POST` und einem JSON-Objekt als Body aufgerufen.
 | `wait.label`, `wait.confidence`, `wait.faces`, `wait.plates`, `wait.cameraId`, `wait.cameraName`, `wait.eventId` | **Warten auf** eine Erkennung | Die Erkennung, die kam, wie die `event.*`-Werte |
 | `automation.output` | **Automatisierung** mit **Warten, bis fertig** | Die **Ausgabe** der anderen Automation als JSON |
 | `automation.output.<label>` | **Automatisierung** mit **Warten, bis fertig** | Jedes ihrer Felder, ein Leerzeichen oder Sonderzeichen im Label wird zu `_` |
+
+**HTTP-Anfrage** schlägt fehl, wenn der andere Dienst länger als 30 Sekunden braucht oder mit mehr als 10 MB antwortet. Nur die ersten 100 Felder einer JSON-Antwort werden zu Variablen.
 
 ## Gespeicherte Werte
 
