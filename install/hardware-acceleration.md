@@ -45,6 +45,8 @@ sudo bash cameraui-host.sh coral     # install the gasket/apex driver (PCIe/M.2 
 
 ## Verify from the container
 
+**Settings → System → Diagnostics** or `docker exec <container> cameraui diagnose` names devices the host has but the container didn't get, and tests every video decoder. See [Run diagnostics](/troubleshooting/#run-diagnostics).
+
 On every start the container logs which device nodes it can actually see:
 
 ```

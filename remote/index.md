@@ -29,7 +29,7 @@ Three things help:
 - **Forward port 2004.** UDP, with TCP on the same port as fallback, to the server. The address the server offers is then reachable from anywhere.
 - **A TURN server of your own.** It relays the media like the relay above. Run your own (coturn, for example) or use a hosted one.
 
-When the server's own line sits behind carrier-grade NAT (DS-Lite, for example) and no port can be forwarded, only the relay or a TURN server gets WebRTC through.
+When the server's own line sits behind carrier-grade NAT (DS-Lite, for example) and no port can be forwarded, only the relay or a TURN server gets WebRTC through. The [live view test](/troubleshooting/#run-diagnostics) shows whether a device finds a path.
 
 The **WebRTC** card under **Settings → [Streaming](/admin/streaming#webrtc)** holds the relay switch and sets the port and the **STUN servers** and **TURN servers**, for the server and for the apps. Each TURN server gets its own addresses, **Username** and **Password**, add more with **Add TURN server**. With the STUN list empty neither side looks up a public address, and from outside WebRTC then needs a TURN server. The button at the end of the STUN field brings back the default STUN servers, they apply after **Save**.
 

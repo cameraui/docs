@@ -69,6 +69,29 @@ The **master** account is the exception: no other administrator can change it. T
 
 The master then signs in from your own network with its username and the password `admin` and has to set a new password right away. Its sessions are signed out and two-factor authentication is off. The log names the account, and the file removes itself.
 
+## Run diagnostics
+
+**Settings → System → Diagnostics** checks the system, storage, video hardware, plugins, workers, cameras and WebRTC. Each area shows whether it passed. Areas with a problem open on their own and say what to do about it. The video hardware test decodes, crops and encodes short clips and takes a snapshot on every decoder of the machine, so it also finds drivers that deliver a wrong picture.
+
+In Docker, on Proxmox and in Home Assistant the report also covers the container. For Docker and Proxmox it names graphics cards and AI accelerators that the host has but the container didn't get, an image variant that doesn't fit the graphics card, and a data folder without a volume.
+
+**Check device** under **Playback, sound and microphone** tests the browser or app you are using: HTTPS, the video decoder for recordings and scrubbing, live view without WebRTC, sound and the microphone.
+
+**Test live view** under **Live view over WebRTC** opens a camera over WebRTC from the device you are using. The test says how far the connection gets and what to change, and the result goes into the copied report. Run it on the device and in the network where live view doesn't work, on your phone over mobile data for example.
+
+**Copy report** and **Download** give you the report in English for a question or a bug report. It leaves out camera names, addresses and accounts.
+
+If camera.ui doesn't start or you can't open it, run the check on the machine itself:
+
+```sh
+cameraui diagnose
+```
+
+- **Docker.** `docker exec <container> cameraui diagnose`
+- **Proxmox.** `pct exec <CTID> -- docker exec cameraui cameraui diagnose`
+
+Without a sign-in it covers the machine and the video hardware. With `--username <admin>` or an admin API token in `--token` you get the full report of the running server, in Docker with `docker exec -it`. `-o report.txt` writes it to a file, `--json` prints it as JSON. The exit code is 1 when the check finds an error.
+
 ## Getting more detail
 
 - Open the **[Logs](/admin/logs)** and filter or search for the issue. You can download the log to share when asking for help.
@@ -76,4 +99,4 @@ The master then signs in from your own network with its username and the passwor
 
 ## Still stuck?
 
-Ask the community on [Discord](https://discord.gg/bBGnGcbz8N) or [Reddit](https://www.reddit.com/r/cameraui/), or open an issue on [GitHub](https://github.com/cameraui/camera.ui). Include your logs and the steps that led to the problem.
+Ask the community on [Discord](https://discord.gg/bBGnGcbz8N) or [Reddit](https://www.reddit.com/r/cameraui/), or open an issue on [GitHub](https://github.com/cameraui/camera.ui). Include the [diagnostics report](#run-diagnostics), your logs and the steps that led to the problem.

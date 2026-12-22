@@ -69,6 +69,29 @@ Das **Master**-Konto ist die Ausnahme: kein anderer Administrator kann es änder
 
 Danach meldet sich der Master aus deinem eigenen Netz mit seinem Benutzernamen und dem Passwort `admin` an und muss sofort ein neues Passwort setzen. Seine Sitzungen sind abgemeldet und die Zwei-Faktor-Authentifizierung ist aus. Das Log nennt das Konto, die Datei löscht sich selbst.
 
+## Diagnose starten
+
+**Einstellungen → System → Diagnose** prüft System, Speicherplatz, Video-Hardware, Plugins, Worker, Kameras und WebRTC. Jeder Bereich zeigt, ob er bestanden ist. Bereiche mit einem Problem klappen von selbst auf und sagen, was du tun kannst. Der Test der Video-Hardware dekodiert, beschneidet und kodiert kurze Clips auf jedem Decoder des Rechners, macht damit einen Snapshot und findet so auch Treiber, die ein falsches Bild liefern.
+
+In Docker, auf Proxmox und in Home Assistant prüft der Bericht auch den Container. Bei Docker und Proxmox nennt er Grafikkarten und KI-Beschleuniger, die der Host hat, der Container aber nicht bekommt, eine Image-Variante, die nicht zur Grafikkarte passt, und einen Datenordner ohne Volume.
+
+**Gerät prüfen** unter **Wiedergabe, Ton und Mikrofon** testet den Browser oder die App, die du gerade nutzt: HTTPS, den Video-Decoder für Aufnahmen und Scrubbing, die Live-Ansicht ohne WebRTC, Ton und Mikrofon.
+
+**Live-Ansicht testen** unter **Live-Ansicht über WebRTC** öffnet eine Kamera über WebRTC von dem Gerät, das du gerade nutzt. Der Test sagt, wie weit die Verbindung kommt und was du ändern kannst, und das Ergebnis steht im kopierten Bericht. Starte ihn auf dem Gerät und in dem Netz, in dem die Live-Ansicht nicht klappt, zum Beispiel auf dem Handy im Mobilfunk.
+
+**Bericht kopieren** und **Herunterladen** geben dir den Bericht auf Englisch für eine Frage oder einen Fehlerbericht. Kameranamen, Adressen und Konten stehen nicht darin.
+
+Startet camera.ui nicht oder kommst du nicht hinein, starte die Prüfung direkt auf dem Rechner:
+
+```sh
+cameraui diagnose
+```
+
+- **Docker.** `docker exec <container> cameraui diagnose`
+- **Proxmox.** `pct exec <CTID> -- docker exec cameraui cameraui diagnose`
+
+Ohne Anmeldung prüft sie den Rechner und die Video-Hardware. Mit `--username <admin>` oder einem API-Token eines Admins in `--token` bekommst du den ganzen Bericht des laufenden Servers, in Docker mit `docker exec -it`. `-o report.txt` schreibt ihn in eine Datei, `--json` gibt ihn als JSON aus. Der Exit-Code ist 1, wenn die Prüfung einen Fehler findet.
+
 ## Mehr Details bekommen
 
 - Öffne die **[Logs](/de/admin/logs)** und filtere oder suche nach dem Problem. Du kannst das Log herunterladen, um es bei einer Anfrage um Hilfe zu teilen.
@@ -76,4 +99,4 @@ Danach meldet sich der Master aus deinem eigenen Netz mit seinem Benutzernamen u
 
 ## Immer noch hängen geblieben?
 
-Frag die Community auf [Discord](https://discord.gg/bBGnGcbz8N) oder im [Reddit](https://www.reddit.com/r/cameraui/), oder öffne ein Issue auf [GitHub](https://github.com/cameraui/camera.ui). Füge deine Logs und die Schritte bei, die zum Problem geführt haben.
+Frag die Community auf [Discord](https://discord.gg/bBGnGcbz8N) oder im [Reddit](https://www.reddit.com/r/cameraui/), oder öffne ein Issue auf [GitHub](https://github.com/cameraui/camera.ui). Füge den [Diagnosebericht](#diagnose-starten), deine Logs und die Schritte bei, die zum Problem geführt haben.
