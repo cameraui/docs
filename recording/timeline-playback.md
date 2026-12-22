@@ -32,16 +32,20 @@ In [Camview](/cameras/camview) the resolution from its bar counts instead, and H
 
 ## When a camera was not recording
 
-Bands under the timeline say what the camera was doing when there is no footage:
+Icons next to the bar say what was going on. Hover or tap one for the details and the exact times. A small number means that several things happened close together, the details list all of them.
 
-- **offline** means the camera recorded nothing at all.
-- **recording without high** (or another quality) means only that stream stopped. There is still footage, just not in every quality, and Auto plays it.
-- **loses high, the disk is too slow** (or another quality) means the recording disk fell behind and camera.ui gave up that quality to keep the lower one going. Minutes with an event go last.
-- **loses recording, the disk is too slow** means the disk fell so far behind that even the lowest quality has gaps. See [Storage & retention](/recording/storage#where-recordings-are-stored) for a disk that keeps up.
+- **Red area, "No recording".** The camera recorded nothing, because it was offline or camera.ui could not be reached. **Recording paused** means the storage is full, **Recording lost** that the disk was too slow even for the lowest quality. See [Storage & retention](/recording/storage#where-recordings-are-stored) for a disk that keeps up.
+- **Purple bar.** The camera was in [privacy mode](/cameras/privacy-mode) and recorded nothing.
+- **Blue bar.** The NVR plugin ran on another host. Those recordings are there and not shown here.
+- **Orange line beside the bar.** A quality is missing, because its stream was gone or the disk was too slow for it. There is still footage, and Auto plays it.
+- **Blue or purple line beside the bar.** A recording on request, or privacy mode while recordings went on.
+- **Short line across the bar.** A single moment, for example a start of the NVR plugin or a recording that could not start.
 
-A band spans exactly from where the recording stopped to where it resumed. Blips shorter than 15 seconds paint no band.
+Everything spans exactly from where it started to where it ended. Blips shorter than 15 seconds don't show.
 
-When an outage has phases (the high stream goes first, the rest follows, one comes back before the other), they sit side by side in one band, each in its own color, labeled with the total duration. Hover it to read the phases.
+When an outage has phases (the high stream goes first, the rest follows, one comes back before the other), each phase is drawn as what it was, and one text gives the total duration.
+
+In a timeline for several cameras, privacy mode of one camera is always a line beside the bar, and the details name the camera.
 
 ## Timeline, detections and find
 

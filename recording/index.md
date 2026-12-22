@@ -58,7 +58,7 @@ Record one or more stream qualities: **high**, **mid**, **low**. Also recording 
 
 Admins can make a camera record more for a while: **Record** in the dots menu under the player, or the **Record** step in an [automation](/automations/#actions). Pick the minutes per quality, also for one the camera does not record otherwise. Every quality that does not record all the time starts at 10 minutes, with the lock on for a day. A quality on events or ad-hoc records as if an event ran, ad-hoc without the seconds before. Qualities on events run together until the longest time. Asking again while it runs only makes it longer. **Lock recording** keeps what it records past the retention, like a [locked range](/recording/timeline-playback#locking-a-range).
 
-The camera needs its recording on. While it records, the timeline shows a band, with the automation that started it. **Running now** in the dialog shows what runs for this camera and how long, **Stop** ends it. **Settings → Recordings** shows it for every camera. It carries on after a restart.
+The camera needs its recording on. While it records, the timeline shows a blue line beside the bar, its icon names the automation that started it. **Running now** in the dialog shows what runs for this camera and how long, **Stop** ends it. **Settings → Recordings** shows it for every camera. It carries on after a restart.
 
 ## Next
 

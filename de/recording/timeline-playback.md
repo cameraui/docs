@@ -32,16 +32,20 @@ In [Camview](/de/cameras/camview) gilt stattdessen die Auflösung aus ihrer Leis
 
 ## Wenn eine Kamera nicht aufgenommen hat
 
-Bänder unter der Zeitleiste sagen, was die Kamera gemacht hat, wenn Material fehlt:
+Icons neben dem Balken sagen, was los war. Zeig darauf oder tipp sie an, dann siehst du Details und genaue Zeiten. Eine kleine Zahl heißt, dass mehreres dicht beieinander liegt, die Details zählen alles auf.
 
-- **offline** heißt, die Kamera hat gar nichts aufgenommen.
-- **recording without high** (oder eine andere Qualität) heißt, nur dieser Stream ist ausgefallen. Es gibt also Material, nur nicht in jeder Qualität, und Auto spielt es ab.
-- **loses high, the disk is too slow** (oder eine andere Qualität) heißt, die Aufnahme-Disk kam nicht hinterher und camera.ui hat diese Qualität aufgegeben, damit die niedrigere weiterläuft. Minuten mit einem Ereignis gehen als Letzte.
-- **loses recording, the disk is too slow** heißt, die Disk kam so weit nicht hinterher, dass selbst die niedrigste Qualität Lücken hat. Eine Disk, die mithält, steht unter [Speicher & Aufbewahrung](/de/recording/storage#wo-aufnahmen-liegen).
+- **Rote Fläche, „Keine Aufnahme“.** Die Kamera hat nichts aufgenommen, weil sie offline oder camera.ui nicht erreichbar war. **Aufnahme pausiert** heißt, der Speicher ist voll, **Aufnahme verloren**, dass die Disk selbst für die niedrigste Qualität zu langsam war. Eine Disk, die mithält, steht unter [Speicher & Aufbewahrung](/de/recording/storage#wo-aufnahmen-liegen).
+- **Lila Balken.** Die Kamera war im [Privatsphäre-Modus](/de/cameras/privacy-mode) und hat nichts aufgenommen.
+- **Blauer Balken.** Das NVR-Plugin lief auf einem anderen Host. Diese Aufnahmen liegen dort und sind hier nicht zu sehen.
+- **Orange Linie neben dem Balken.** Eine Qualität fehlt, weil ihr Stream weg war oder die Disk dafür zu langsam war. Es gibt trotzdem Material, und Auto spielt es ab.
+- **Blaue oder lila Linie neben dem Balken.** Eine Aufnahme auf Anfrage, oder Privatsphäre-Modus bei laufender Aufnahme.
+- **Kurzer Strich quer über dem Balken.** Ein einzelner Moment, zum Beispiel ein Start des NVR-Plugins oder eine Aufnahme, die nicht starten konnte.
 
-Ein Band reicht genau von dort, wo die Aufnahme aufgehört hat, bis dort, wo sie weiterging. Aussetzer unter 15 Sekunden erzeugen kein Band.
+Alles reicht genau vom Anfang bis zum Ende. Aussetzer unter 15 Sekunden erscheinen nicht.
 
-Hat ein Ausfall Phasen (erst geht der High-Stream, dann der Rest, dann kommt einer vor dem anderen zurück), liegen sie nebeneinander in einem Band, jede in ihrer eigenen Farbe, beschriftet mit der Gesamtdauer. Zeig darauf, um die Phasen zu lesen.
+Hat ein Ausfall Phasen (erst geht der High-Stream, dann der Rest, dann kommt einer vor dem anderen zurück), ist jede Phase als das gezeichnet, was sie war, und ein Text nennt die Gesamtdauer.
+
+In einer Zeitleiste für mehrere Kameras ist der Privatsphäre-Modus einer Kamera immer eine Linie neben dem Balken, und die Details nennen die Kamera.
 
 ## Zeitleiste, Erkennungen und Suche
 

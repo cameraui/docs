@@ -58,7 +58,7 @@ Nimm eine oder mehrere Stream-Qualitäten auf: **high**, **mid**, **low**. Den L
 
 Admins können eine Kamera eine Weile mehr aufnehmen lassen: **Aufnehmen** im Punkte-Menü unter dem Player oder der Schritt **Aufnehmen** in einer [Automation](/de/automations/#aktionen). Wähl die Minuten pro Qualität, auch für eine, die die Kamera sonst nicht aufnimmt. Jede Qualität, die nicht dauerhaft aufnimmt, steht anfangs auf 10 Minuten, mit Sperre für einen Tag. Eine Qualität mit Aufnahme bei Ereignissen oder Ad-hoc nimmt auf, als liefe ein Ereignis, Ad-hoc ohne die Sekunden davor. Qualitäten mit Aufnahme bei Ereignissen laufen gemeinsam bis zur längsten Zeit. Fragst du erneut, während sie läuft, wird sie nur länger. **Aufnahme sperren** behält, was sie aufnimmt, über die Aufbewahrung hinaus, wie ein [gesperrter Bereich](/de/recording/timeline-playback#bereich-sperren).
 
-Die Kamera braucht ihre Aufnahme an. Während sie aufnimmt, zeigt die Timeline ein Band, mit der Automation, die sie gestartet hat. **Läuft gerade** im Dialog zeigt, was für diese Kamera läuft und wie lange, **Stoppen** beendet es. **Einstellungen → Aufnahmen** zeigt das für alle Kameras. Sie läuft nach einem Neustart weiter.
+Die Kamera braucht ihre Aufnahme an. Während sie aufnimmt, zeigt die Zeitleiste eine blaue Linie neben dem Balken, ihr Icon nennt die Automation, die sie gestartet hat. **Läuft gerade** im Dialog zeigt, was für diese Kamera läuft und wie lange, **Stoppen** beendet es. **Einstellungen → Aufnahmen** zeigt das für alle Kameras. Sie läuft nach einem Neustart weiter.
 
 ## Weiter
 
