@@ -28,7 +28,7 @@ Diese ersetzt du im nächsten Schritt. Das Standard-Passwort gilt nur aus deinem
 
 Die erste Anmeldung öffnet einen Einrichtungs-Assistenten:
 
-**Willkommen → Erscheinungsbild → Konto → Fertig**
+**Willkommen → Erscheinungsbild → Konto → Plugins → Fertig**
 
 ### Willkommen
 
@@ -47,6 +47,15 @@ Dein eigener Benutzername, Passwort und optional ein Avatar. Dieses Konto ersetz
 ::: tip Wähle ein starkes Passwort
 Das ist ein Administrator-Konto. Verwende ein starkes, einzigartiges Passwort, besonders wenn du camera.ui von außerhalb deines Netzwerks erreichen willst.
 :::
+
+### Plugins
+
+- **Welche Kameras hast du?** Wähle die Marken, jede hat ihr eigenes Plugin. **Andere Marke (ONVIF)** installiert das ONVIF-Plugin, das mit den meisten IP-Kameras funktioniert. Auch eine Marke, die nicht in der Liste steht, kann funktionieren, siehe [Verbindungsprotokolle](/de/cameras/protocols).
+- **Was soll camera.ui erkennen?** Bewegung, Objekte und Gesichter sind schon an, Geräusche kannst du dazunehmen. Für Objekte nimmt camera.ui das KI-Plugin, das zu deiner Hardware passt.
+- **Womit willst du camera.ui verbinden?** [HomeKit](/de/plugins/homekit) zeigt deine Kameras in Apples Home-App. **Home Assistant** [holt dessen Kameras und Sensoren herüber](/de/home-assistant/import). Damit camera.ui in Home Assistant erscheint, nimm die [Integration](/de/home-assistant/integration).
+- **Weitere Plugins.** **Plugins auswählen** öffnet den Plugin-Store. Was du dort auswählst, wird mit installiert.
+
+Die Plugins werden nach dem letzten Schritt im Hintergrund installiert, den Stand siehst du in der Seitenleiste unter **Plugins**. **Überspringen** installiert keines davon, dort kannst du jederzeit Plugins hinzufügen.
 
 ### Fertig
 

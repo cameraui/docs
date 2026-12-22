@@ -33,7 +33,7 @@ Der Zahnrad-Button neben der Suchleiste enthält zwei Einstellungen, beide stand
 
 Der Button neben dem Zahnrad oben wechselt zu einer kompakten **Tabellenansicht** mit Status, Version und Aktionen pro Zeile; deine Wahl bleibt erhalten.
 
-Installationen, Updates und Deinstallationen laufen über eine Warteschlange auf dem Server, zwei gleichzeitig. Jeder offene Browser sieht die Warteschlange, egal wer sie gestartet hat.
+Installationen, Updates und Deinstallationen laufen über eine Warteschlange auf dem Server, zwei gleichzeitig. Jeder offene Browser sieht die Warteschlange, egal wer sie gestartet hat. Plugins, die noch installiert werden, stehen schon ausgegraut in der Liste. Schlägt eine Installation fehl, nennt die Karte den Grund und du kannst es erneut versuchen.
 
 Jedes Plugin läuft in einem eigenen Prozess, ein abstürzendes Plugin reißt also nicht den Rest mit. Eines, das beim Start hängen bleibt, wird nach ein paar Minuten gestoppt, mit einem Fehler in seinem Log. Ein Abzeichen auf der Karte zeigt die Sprache (Node, Python oder Go). Ein Plugin, das für eine andere Plugin-API gebaut wurde, startet nicht: Seine Karte sagt, ob das Plugin oder camera.ui ein Update braucht, und du bekommst eine Benachrichtigung.
 

@@ -23,10 +23,10 @@ Open **Cameras**. Cameras found on your network show up under **Discovered**: se
 
 ## 4. Install the detection plugins
 
-The NVR plugin for recording is already installed. Under **Plugins → Search plugins** add:
+The NVR plugin for recording is already installed, and the setup wizard installed the plugins you picked there. If you skipped that step, add these under **Plugins → Search plugins**:
 
 - **A motion engine.** **Rust Motion** fits most setups.
-- **An AI backend** for your hardware: **CoreML** on Apple Silicon, **OpenVINO** on Intel, **ONNX** on everything else.
+- **An AI backend** for your hardware: **CoreML** on Apple Silicon, **OpenVINO** on Intel, **NCNN** on a Raspberry Pi, **ONNX** on everything else.
 
 See [Object detection & AI backends](/detection/ai-backends) for the other options.
 
