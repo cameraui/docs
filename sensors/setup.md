@@ -28,6 +28,8 @@ Within a category, pick a **sensor type**. The row below lists where the sensors
 - **Core.** One PTZ and one battery, checking another one replaces it.
 - **Accessories.** The checked ones show on the camera, any number of them.
 
+**Assign sensor** puts an adopted sensor of the picked type and plugin on this camera, a Home Assistant occupancy sensor say. It is only there while such a sensor is left. One you haven't adopted yet has to be added on the [Sensors page](#the-sensors-page) first, taking a sensor off a camera also happens there.
+
 A sensor that comes to a camera is checked when nothing competes with it: an accessory always, a PTZ, battery or detector when it is the only one of its type. With several, the camera waits for your pick, and camera.ui never changes a pick on its own. A sensor the camera uses appears in the **Sensors** list, where you can rename it.
 
 A doorbell sensor assigned to a camera starts a camera event on every ring, without enabling it under Detection.
