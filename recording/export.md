@@ -20,7 +20,7 @@ Both exports convert the recordings of an MJPEG camera to H.264. That takes long
 
 A clip or a single file is sent while it is read from the recordings: the download starts at once, nothing is written to the disk, and the MP4 plays while it is still loading. A ZIP is put together one file at a time on the disk with the recordings and needs room there for about twice its largest file. One that would leave too little room for recording is refused, a shorter range or **Smallest files** helps.
 
-Only a few exports run at the same time, and a download that stays paused for several minutes is cancelled. Recordings a running export still needs are kept until it has read them.
+Only a few exports run at the same time, and a download that stays paused for several minutes is cancelled. Recordings a running export still needs are kept for it. If a download takes hours, those past their retention can still be deleted and are then missing from the export.
 
 ## Timelapse
 

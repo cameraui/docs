@@ -54,7 +54,7 @@ The star on a recording or episode card keeps that moment: automatic [cleanup](/
 
 ## Selecting and deleting
 
-Admins can delete events here: **Delete event** in a card's dots menu removes that event, the dots button in the corner enters select mode for several or all loaded ones. Episodes can be selected too, deleting one deletes its events. Deleted events disappear everywhere at once: Home, the timeline, this list, and every open browser.[^delete-disk]
+Admins can delete events here: **Delete event** in a card's dots menu removes that event, the dots button in the corner enters select mode for several or all loaded ones. Episodes can be selected too, deleting one deletes its events. Deleted events disappear everywhere at once: Home, the timeline, this list, and every open browser. An episode that loses one of its events gets a new description and is missing from the lists until then.[^delete-disk]
 
 **Delete recording** removes the event and its video right away. It works like [deleting a range](/recording/timeline-playback#deleting-a-range) on the timeline: per minute, so other events in those minutes go too, and the most recent minutes can't be deleted yet.
 

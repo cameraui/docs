@@ -20,7 +20,7 @@ Beide Exporte wandeln die Aufnahmen einer MJPEG-Kamera nach H.264 um. Das dauert
 
 Ein Clip oder eine einzelne Datei wird gesendet, während sie aus den Aufnahmen gelesen wird: Der Download startet sofort, auf den Datenträger wird nichts geschrieben, und die MP4 lässt sich schon abspielen, während sie noch lädt. Ein ZIP wird Datei für Datei auf dem Datenträger mit den Aufnahmen zusammengestellt und braucht dort Platz für etwa das Doppelte seiner größten Datei. Eines, das der Aufnahme zu wenig Platz ließe, wird abgelehnt, ein kürzerer Zeitraum oder **Kleinste Dateien** hilft.
 
-Es laufen nur wenige Exporte gleichzeitig, und ein Download, der mehrere Minuten pausiert, wird abgebrochen. Aufnahmen, die ein laufender Export noch braucht, bleiben erhalten, bis er sie gelesen hat.
+Es laufen nur wenige Exporte gleichzeitig, und ein Download, der mehrere Minuten pausiert, wird abgebrochen. Aufnahmen, die ein laufender Export noch braucht, bleiben dafür erhalten. Dauert ein Download Stunden, können solche, deren Aufbewahrung abgelaufen ist, trotzdem gelöscht werden und fehlen dann im Export.
 
 ## Zeitraffer
 

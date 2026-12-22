@@ -58,6 +58,12 @@ Die **App-Sperre mit Face ID / Fingerabdruck** unter **Konto** in der Serverlist
 
 Auf dem iPhone kommst du mit einem Wisch vom linken Rand zurück, überall wo oben ein Zurück-Pfeil steht. Das geht auch, wenn du camera.ui zum Home-Bildschirm hinzugefügt hast.
 
+## iPhone Duo
+
+Im Querformat und auf dem zugeklappten Display teilen sich die Tab-Leiste und die Knöpfe einer Seite eine Spalte am Rand. Passen beide nicht hinein, klappt die Tab-Leiste auf den aktuellen Tab zusammen: Antippen öffnet sie.
+
+Halb gefaltet teilt sich die Seite einer Kamera am Knick. Verläuft er waagerecht, liegt das Video oben und die Timeline darunter. Wie ein Buch gehalten steht das Video links und die Timeline rechts. Aufnahmen, Kameras und Freigaben öffnest du über den Menü-Knopf unten in der Timeline.
+
 ## Updates
 
 Die Apps aktualisieren sich über den App Store und Google Play (auf iOS während der Beta: TestFlight), dazu kommen Over-the-Air-Updates der Oberfläche. Siehe [Aktualisieren](/de/install/updating).

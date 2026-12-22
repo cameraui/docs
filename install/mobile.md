@@ -58,6 +58,12 @@ An app signed in with your camera.ui account receives push notifications for eve
 
 On the iPhone, a swipe from the left edge goes back wherever the top bar shows a back arrow. This also works in camera.ui added to the home screen.
 
+## iPhone Duo
+
+In landscape and on the closed display, the tab bar and the buttons of a page share a column at the edge. When both don't fit, the tab bar folds into the current tab: tap it to open it.
+
+Half folded, a camera's page splits at the crease. With the crease running across, the video is above and the timeline below. Held like a book, the video is on the left and the timeline on the right. Recordings, cameras and shares open from the menu button at the bottom of the timeline.
+
 ## Updates
 
 The apps update through the App Store and Google Play (on iOS during the beta: TestFlight), plus over-the-air updates to the interface. See [Updating](/install/updating).

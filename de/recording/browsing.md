@@ -54,7 +54,7 @@ Der Stern auf einer Aufnahme- oder Episoden-Karte behält diesen Moment: Die aut
 
 ## Auswählen und löschen
 
-Admins können Ereignisse hier löschen: **Ereignis löschen** im Punkte-Menü einer Karte entfernt dieses Ereignis, der Punkte-Button in der Ecke startet den Auswahlmodus für mehrere oder alle geladenen. Episoden lassen sich mit auswählen, eine gelöschte Episode nimmt ihre Ereignisse mit. Gelöschte Ereignisse verschwinden überall auf einmal: Home, Timeline, diese Liste und jeder offene Browser.[^delete-disk]
+Admins können Ereignisse hier löschen: **Ereignis löschen** im Punkte-Menü einer Karte entfernt dieses Ereignis, der Punkte-Button in der Ecke startet den Auswahlmodus für mehrere oder alle geladenen. Episoden lassen sich mit auswählen, eine gelöschte Episode nimmt ihre Ereignisse mit. Gelöschte Ereignisse verschwinden überall auf einmal: Home, Timeline, diese Liste und jeder offene Browser. Verliert eine Episode eines ihrer Ereignisse, bekommt sie eine neue Beschreibung und fehlt bis dahin in den Listen.[^delete-disk]
 
 **Aufnahme löschen** entfernt das Ereignis samt Video sofort. Das funktioniert wie [Bereich löschen](/de/recording/timeline-playback#bereich-löschen) auf der Timeline: minutenweise, andere Ereignisse in diesen Minuten fallen also mit weg, und die letzten Minuten lassen sich noch nicht löschen.
 
