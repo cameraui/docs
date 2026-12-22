@@ -23,7 +23,7 @@ Ein Admin beendet ihn auch im Player, mit **Privatsphäre-Modus beenden**. In ei
 - **Live-Ansicht.** Player, [Freigaben](/de/cameras/shares), Cast und die Apps zeigen das Privatsphäre-Bild statt des Streams. Ein Stream, der beim Einschalten offen ist, endet.
 - **Snapshots.** Karten, die API, MQTT, Home Assistant und [HomeKit](/de/plugins/homekit#gut-zu-wissen) bekommen das Privatsphäre-Bild.
 - **Andere Apps.** Apps, die die Kamera über ihren RTSP-Restream, den [ONVIF](/de/cameras/onvif-export)- oder den [RTMP](/de/admin/streaming#rtmp)-Export lesen, etwa ein anderer NVR, behalten ihren Stream. Der Privatsphäre-Modus gilt für camera.ui, seine Apps und seine Plugins. Entferne die Kamera in der anderen App, wenn sie sie nicht sehen soll.
-- **Benachrichtigungen.** Sie kommen weiter, ohne Bild.
+- **Benachrichtigungen.** Admins bekommen sie weiter, ohne Bild. Andere Benutzer hören nur noch von der Klingel und anderen Sensoren wie Rauch, nicht von Erkennungen.
 - **Aufnahmen und Ereignisse.** Was die Kamera im Privatsphäre-Modus aufgenommen hat, sehen nur Admins. Andere Nutzer sehen aus dieser Zeit nichts in Timeline, Ereignissen, Episoden, Suche und Exporten, und auch der Assistent lässt sie für sie weg. Das bleibt, wenn der Privatsphäre-Modus endet.
 - **Erkennungssensoren.** Solange der Privatsphäre-Modus an ist, sehen andere Nutzer nicht, was die Bewegungs-, Objekt-, Gesichts-, Kennzeichen- und Audiosensoren der Kamera melden. Ihr Verlauf aus dieser Zeit bleibt für sie auch danach verborgen.
 

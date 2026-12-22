@@ -23,7 +23,7 @@ An admin ends it from the player too, with **End privacy mode**. In an automatio
 - **Live view.** Players, [share links](/cameras/shares), cast and the apps show the privacy picture instead of the stream. A stream that is open when privacy mode starts ends.
 - **Snapshots.** Cards, the API, MQTT, Home Assistant and [HomeKit](/plugins/homekit#good-to-know) get the privacy picture.
 - **Other apps.** Apps that read the camera through its RTSP restream, the [ONVIF](/cameras/onvif-export) or the [RTMP](/admin/streaming#rtmp) export, another NVR for example, keep their stream. Privacy mode covers camera.ui, its apps and its plugins. Remove the camera in the other app if it must not see it.
-- **Notifications.** They keep coming, without a picture.
+- **Notifications.** Admins keep getting them, without a picture. Other users only hear from the doorbell and other sensors such as smoke, not from detections.
 - **Recordings and events.** What the camera recorded while privacy mode was on is for admins only. Other users see nothing from that time in the timeline, events, episodes, search and exports, and the assistant leaves it out for them too. This stays after privacy mode ends.
 - **Detection sensors.** While privacy mode is on, other users don't see what the camera's motion, object, face, plate and audio sensors report. Their history from that time stays hidden from them after privacy mode ends.
 
