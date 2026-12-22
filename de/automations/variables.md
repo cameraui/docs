@@ -57,7 +57,7 @@ Ein Wert aus mehreren Teilen steht zusätzlich Feld für Feld bereit: eine PTZ-P
 
 ## Webhook
 
-Ein Webhook wird mit `POST` und einem JSON-Objekt bis 1 MB als Body aufgerufen, mit dem Header `Content-Type: application/json`. Formulardaten werden abgelehnt.
+Ein Webhook wird mit `POST` und einem JSON-Objekt als Body aufgerufen, mit dem Header `Content-Type: application/json`. Formularfelder gehen auch, ihre Werte kommen als Text an. Der Body darf bis zu 1 MB groß sein.
 
 | Variable | Wert |
 |---|---|

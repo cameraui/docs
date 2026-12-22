@@ -57,7 +57,7 @@ A value with several parts also appears field by field: a PTZ position as `senso
 
 ## Webhook
 
-A webhook is called with `POST` and a JSON object of up to 1 MB as body, with the header `Content-Type: application/json`. Form data is refused.
+A webhook is called with `POST` and a JSON object as body, with the header `Content-Type: application/json`. Form fields work too, their values arrive as text. The body can have up to 1 MB.
 
 | Variable | Value |
 |---|---|
