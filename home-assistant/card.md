@@ -76,6 +76,20 @@ size: auto
 
 Users without admin rights in camera.ui see the card without controls.
 
+## Glass look
+
+Every card has an **Appearance** option in its editor. **Glass** makes the card translucent, blurs what lies behind it and adds a soft shadow, in the light and the dark theme.
+
+```yaml
+type: custom:cameraui-sensor-card
+sensor: 3f2b8c1e-7a4d-4e2f-9b6a-1c5d8e0f2a7b
+appearance: glass
+```
+
+- **appearance.** `default` keeps the solid card, `glass` turns the look on for this card.
+
+It shows best on a dashboard with a picture or a gradient as its background, which you set in Home Assistant in the settings of the view or with a theme.
+
 ## Next steps
 
 - **[Home Assistant integration](/home-assistant/integration)** — entities, automations, card access and the media browser.

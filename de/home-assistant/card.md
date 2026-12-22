@@ -76,6 +76,20 @@ size: auto
 
 Nutzer ohne Admin-Rechte in camera.ui sehen die Karte ohne Bedienelemente.
 
+## Glas-Look
+
+Jede Karte hat im Editor die Option **Appearance**. **Glass** macht die Karte durchscheinend, zeichnet den Hintergrund dahinter weich und gibt ihr einen leichten Schatten, im hellen wie im dunklen Theme.
+
+```yaml
+type: custom:cameraui-sensor-card
+sensor: 3f2b8c1e-7a4d-4e2f-9b6a-1c5d8e0f2a7b
+appearance: glass
+```
+
+- **appearance.** `default` behält die deckende Karte, `glass` schaltet den Look für diese Karte ein.
+
+Am besten wirkt er auf einem Dashboard mit Bild oder Farbverlauf als Hintergrund. Den stellst du in Home Assistant in den Einstellungen der Ansicht oder über ein Theme ein.
+
 ## Nächste Schritte
 
 - **[Home-Assistant-Integration](/de/home-assistant/integration)** — Entitäten, Automationen, Kartenzugriff und der Medien-Browser.
