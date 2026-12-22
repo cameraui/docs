@@ -89,6 +89,7 @@ cameraui diagnose
 
 - **Docker.** `docker exec <container> cameraui diagnose`
 - **Proxmox.** `pct exec <CTID> -- docker exec cameraui cameraui diagnose`
+- **Home Assistant.** `docker exec $(docker ps -qf name=_camera_ui$) cameraui diagnose` in the Advanced SSH & Web Terminal app, with its protection mode off
 
 Without a sign-in it covers the machine and the video hardware. With `--username <admin>` or an admin API token in `--token` you get the full report of the running server, in Docker with `docker exec -it`. `-o report.txt` writes it to a file, `--json` prints it as JSON. The exit code is 1 when the check finds an error.
 
