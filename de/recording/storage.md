@@ -81,6 +81,8 @@ Um das Material zu behalten, lege eine leere Datei namens `.cameraui-keep` in de
 
 **Metrics → Speicher** zeigt die Belegung in der **Speicherübersicht** und pro Kamera in der Tabelle **Kameraspeicher**: Größe auf der Disk, gehaltene Tage Material, Aufnahme-Rate pro Tag, Modus und ihre eigenen Grenzen.
 
+Die Übersicht rechnet auch aus, wie viel Platz du brauchst. **Aufnahme pro Tag** ist, was alle aufnehmenden Kameras zusammen an einem durchschnittlichen Tag schreiben, **Bedarf für die Aufbewahrung**, was sie belegen, sobald das ganze Aufbewahrungs-Fenster gefüllt ist. Sind die Disk oder **Max Storage** dafür zu klein, sagt **Platz reicht für**, wie viele Tage passen. Ohne Aufbewahrungsgrenze zeigt sie nur die Menge pro Tag und die Tage. Alle drei sind Schätzungen und werden nach den ersten vollen Tagen genauer. **Platz reicht für** braucht das NVR-Plugin 1.9.2.
+
 **NVR-Nutzung** ist alles, was der NVR auf dieser Disk ablegt: die Aufnahmen mit ihrem Index und die Ereignis- und Suchdatenbanken daneben. **Andere** ist der Rest des belegten Platzes, andere Dateien auf der Disk und was das Dateisystem selbst braucht.
 
 Der Punkt vor jeder Kamera zeigt ihren Aufnahme-Zustand: grün, solange sie aufnimmt, blau, solange eine Kamera im Modus Event oder Ad-hoc auf das nächste Ereignis wartet, orange, wenn dein Tarif keinen [Kamera-Slot](/de/recording/#kamera-slots) mehr für sie hat, gelb, solange ihre Aufnahme pausiert ist, durch dich, den Privatsphäre-Modus oder weil die Kamera deaktiviert ist, grau bei ausgeschalteter Aufnahme. Rot heißt, sie sollte aufnehmen und tut es nicht: Die Kamera oder alle ihre aufgenommenen Streams sind nicht erreichbar, oder die Aufnahme pausiert.
