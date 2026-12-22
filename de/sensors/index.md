@@ -26,7 +26,7 @@ Löschst du eine Kamera, gehen ihre Kamera-Hardware-Sensoren mit. Ein eigenstän
 
 ## Geräte
 
-Ein Plugin kann die Sensoren eines physischen Geräts bündeln, etwa Kontakt und Temperatur eines Türsensors. Sie bleiben eigene Sensoren mit eigenen Kameras, Einstellungen und Verlauf, tragen aber den Gerätenamen vor ihrem eigenen: „Flur Temperatur“. Ein Sensor, der für das ganze Gerät steht, etwa der Kontakt eines Türsensors, heißt nur wie das Gerät. Ein Plugin bündelt die Sensoren, die es liefert, [virtuelle Sensoren](/de/sensors/virtual#in-ein-gerät-gruppieren) bündelst du selbst. Sensoren verschiedener Plugins teilen sich nie ein Gerät, und Kamera-Hardware gehört immer zu ihrer Kamera. Die Batterie eines Geräts zeigt ihren Ladestand in der Zeile des Geräts auf der **Sensoren**-Seite und geht als Batterie des Geräts mit nach HomeKit und Home Assistant.
+Ein Plugin kann die Sensoren eines physischen Geräts bündeln, etwa Kontakt und Temperatur eines Türsensors. Sie bleiben eigene Sensoren mit eigenen Kameras, Einstellungen und Verlauf, tragen aber den Gerätenamen vor ihrem eigenen: „Flur Temperatur“. Ein Sensor, der für das ganze Gerät steht, etwa der Kontakt eines Türsensors, heißt nur wie das Gerät. Ein Plugin bündelt die Sensoren, die es liefert, [virtuelle Sensoren](/de/sensors/virtual#in-ein-gerät-gruppieren) bündelst du selbst. Sensoren verschiedener Plugins teilen sich nie ein Gerät, und Kamera-Hardware gehört immer zu ihrer Kamera. Die Batterie eines Geräts zeigt ihren Ladestand in der Zeile des Geräts auf der **Sensoren**-Seite, am Handy nach dem Aufklappen, und geht als Batterie des Geräts mit nach HomeKit und Home Assistant.
 
 ## Sensoren einrichten und nutzen
 

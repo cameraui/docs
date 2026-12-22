@@ -26,7 +26,7 @@ Deleting a camera takes its camera-hardware sensors with it. A standalone sensor
 
 ## Devices
 
-A plugin can group the sensors of one physical device, such as the contact and temperature of a door sensor. They stay separate sensors with their own cameras, settings and history, but carry the device name in front of their own: "Hallway Temperature". A sensor that stands for the whole device, such as the contact of a door sensor, is called by the device name alone. A plugin groups the sensors it provides, and you group [virtual sensors](/sensors/virtual#group-into-a-device) yourself. Sensors of different plugins never share a device, and camera hardware always belongs to its camera. The battery of a device shows its charge on the device's row on the Sensors page and goes along as the device's battery to HomeKit and Home Assistant.
+A plugin can group the sensors of one physical device, such as the contact and temperature of a door sensor. They stay separate sensors with their own cameras, settings and history, but carry the device name in front of their own: "Hallway Temperature". A sensor that stands for the whole device, such as the contact of a door sensor, is called by the device name alone. A plugin groups the sensors it provides, and you group [virtual sensors](/sensors/virtual#group-into-a-device) yourself. Sensors of different plugins never share a device, and camera hardware always belongs to its camera. The battery of a device shows its charge on the device's row on the Sensors page, on a phone once you open the row, and goes along as the device's battery to HomeKit and Home Assistant.
 
 ## Setting up and using sensors
 
