@@ -28,7 +28,7 @@ Wähle innerhalb einer Kategorie einen **Sensor-Typ**. Die Zeile darunter zeigt,
 - **Kern.** Ein PTZ und eine Batterie, ein Haken bei einem anderen ersetzt den bisherigen.
 - **Zubehör.** Was einen Haken hat, erscheint an der Kamera, beliebig viele.
 
-**Sensor zuweisen** bringt einen übernommenen Sensor des gewählten Typs und Plugins an diese Kamera, etwa einen Belegungssensor aus Home Assistant. Der Knopf ist nur da, solange es so einen Sensor noch gibt. Einen noch nicht übernommenen fügst du zuerst auf der [Sensoren-Seite](#die-sensoren-seite) hinzu, dort nimmst du einen Sensor auch wieder von der Kamera.
+**Sensor zuweisen** bringt einen übernommenen Sensor des gewählten Typs und Plugins an diese Kamera, etwa einen Belegungssensor aus Home Assistant oder einen virtuellen. Der Knopf ist nur da, solange es so einen Sensor noch gibt. Einen noch nicht übernommenen fügst du zuerst auf der [Sensoren-Seite](#die-sensoren-seite) hinzu, dort nimmst du einen Sensor auch wieder von der Kamera.
 
 Ein Sensor, der neu an eine Kamera kommt, bekommt einen Haken, wenn ihm nichts Konkurrenz macht: Zubehör immer, PTZ, Batterie oder ein Detektor, wenn er der einzige seines Typs ist. Bei mehreren wartet die Kamera auf deine Wahl, und camera.ui ändert eine Wahl nie von sich aus. Ein Sensor, den die Kamera nutzt, erscheint in der **Sensoren**-Liste, wo du ihn umbenennen kannst.
 
