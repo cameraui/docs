@@ -14,7 +14,7 @@ Die Kameras-Seite listet Geräte, die **entdeckt** wurden und bereit zum Hinzuf�
 
 1. Öffne **Kameras**. Die Suche läuft automatisch. Erscheint eine Kamera nicht, wähle **Neu scannen**.
 2. Wähle eine Kamera unter **Entdeckt**. Gib bei Bedarf **Benutzername** und **Passwort** ein (einige Kameras nutzen eine PIN) und wähle **Verbinden**.
-3. **Kamera bestätigen** zeigt in drei Schritten, was camera.ui aus der Kamera gelesen hat: **Kamera** mit Name und Raum, [Betrieb](#betrieb) und **Quellen**. Passe sie bei Bedarf an, **Weiter** geht zum nächsten Schritt.
+3. **Kamera bestätigen** zeigt Schritt für Schritt, was camera.ui aus der Kamera gelesen hat: **Kamera** mit Name und Raum, [Betrieb](#betrieb), **Quellen** und [Plugins](#plugins). Passe sie bei Bedarf an, **Weiter** geht zum nächsten Schritt.
 4. Wähle im letzten Schritt **Kamera hinzufügen**. Die Kamera wandert zu **Verbundene Kameras** und ihre Einstellungen öffnen sich.
 
 Ein Plugin teilt camera.ui außerdem mit, ob eine Kamera mit Akku läuft, über eine Cloud streamt oder eine Klingel ist, und der Dialog startet damit.
@@ -35,7 +35,7 @@ Für Kameras, die nicht entdeckt werden, oder um Streams selbst einzurichten, w�
    - Der **Quellenname** folgt der Rolle, zum Beispiel `main` für Hohe Auflösung und `sub` für Niedrige Auflösung. Du kannst ihn ändern.
    - Füge die vollständige Stream-**URL** samt Protokoll ein, zum Beispiel `rtsp://user:pass@192.168.1.50:554/stream`. camera.ui erkennt das Protokoll aus der URL und zeigt unter dem Feld **Erkanntes Protokoll** an. Über die **(i)**-Schaltfläche neben dem Feld bekommst du protokollspezifische Hilfe, mit **Kameraquelle testen** ein Vorschaubild.
 4. Das **+** neben der URL gibt derselben Quelle eine weitere URL. Für eine zweite Quelle, zum Beispiel ein niedrig aufgelöster Stream fürs schnelle Scrubben, wähle **Weitere Quelle** unter den Quellen. Sie startet mit der nächsten freien Rolle.
-5. Wähle **Kamera hinzufügen**. Ihre Einstellungen öffnen sich.
+5. Wähle **Weiter**, such die [Plugins](#plugins) aus und wähle **Kamera hinzufügen**. Die Einstellungen der Kamera öffnen sich.
 
 Mit **Zurück** kommst du zum vorherigen Schritt.
 
@@ -80,6 +80,15 @@ Mit aktivem Hot Modus und Vorladen öffnet ein Stream nahezu sofort, egal ob die
 | Streams bereithalten | an | aus | aus |
 
 Eine Akku-Kamera, die über eine Cloud streamt, bekommt die Akku-Werte. Jeder Wert lässt sich im Dialog und später in den Einstellungen der Kamera ändern. **Streams bereithalten** schaltet Hot Modus und Vorladen für alle Quellen.
+
+## Plugins
+
+Der letzte Schritt listet die aktivierten Plugins, die mit der Kamera arbeiten können. Gibt es keine, entfällt er.
+
+- **Erkennung** ist vorausgewählt, je ein Plugin für Bewegung, Objekte und Geräusche. Sind mehrere für dieselbe Aufgabe installiert, ist es das, das die meisten deiner Kameras nutzen. Was das Plugin der Kamera schon selbst erkennt, bleibt aus.
+- **ONVIF**, **Home Assistant** und Hubs wie **HomeKit** bleiben aus, bis du sie einschaltest. ONVIF braucht danach in seinen Einstellungen noch Adresse und Zugangsdaten der Kamera.
+
+Ändern kannst du die Auswahl später in den Einstellungen der Kamera unter **Plugins → Mehr**, siehe [Sensoren einrichten](/de/sensors/setup).
 
 ## Verbindungs-Protokolle
 

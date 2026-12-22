@@ -14,7 +14,7 @@ The Cameras page lists devices that have been **discovered**, ready for you to a
 
 1. Open **Cameras**. Discovery runs automatically. If a camera doesn't appear, select **Rescan**.
 2. Select a camera under **Discovered**. If asked, enter **username** and **password** (a few cameras use a PIN) and select **Connect**.
-3. **Confirm camera** shows what camera.ui read from the camera in three steps: **Camera** with name and room, [Operation](#operation) and **Sources**. Adjust them if needed, **Next** moves on.
+3. **Confirm camera** shows what camera.ui read from the camera step by step: **Camera** with name and room, [Operation](#operation), **Sources** and [Plugins](#plugins). Adjust them if needed, **Next** moves on.
 4. On the last step select **Add camera**. The camera moves to **Adopted cameras** and its settings open.
 
 A plugin also tells camera.ui whether a camera runs on battery, streams through a cloud or is a doorbell, and the dialog starts from that.
@@ -35,7 +35,7 @@ For cameras that aren't discovered, or to set up streams yourself, select **Add 
    - The **Source name** follows the role, for example `main` for High Resolution and `sub` for Low Resolution. Change it if you like.
    - Paste the full stream **URL** including the protocol, for example `rtsp://user:pass@192.168.1.50:554/stream`. camera.ui detects the protocol from the URL and shows **Detected protocol** under the field. Use the **(i)** button next to the field for protocol-specific help, or **Test camera source** to preview a frame.
 4. The **+** next to the URL adds another URL to the same source. For a second source, for example a low-resolution stream for fast scrubbing, select **Another source** below the sources. It starts with the next free role.
-5. Select **Add camera**. Its settings open.
+5. Select **Next**, choose the [plugins](#plugins) and select **Add camera**. The camera's settings open.
 
 **Back** takes you to the previous step.
 
@@ -80,6 +80,15 @@ With hot mode and preload on, opening a stream is near-instant, whether the came
 | Keep streams ready | on | off | off |
 
 A battery camera that streams through a cloud gets the battery values. Each value can be changed in the dialog and later in the camera's settings. **Keep streams ready** switches hot mode and preload for all sources.
+
+## Plugins
+
+The last step lists the enabled plugins that can work with the camera. It is left out when there are none.
+
+- **Detection** is preselected, one plugin each for motion, objects and audio. With several installed for the same job, it is the one most of your cameras use. What the camera's own plugin already detects stays off.
+- **ONVIF**, **Home Assistant** and hubs such as **HomeKit** stay off until you turn them on. ONVIF then needs the camera's address and login in its settings.
+
+You can change the choice later under **Plugins → More** in the camera's settings, see [Set up sensors](/sensors/setup).
 
 ## Connection protocols
 
