@@ -8,7 +8,7 @@ Die semantische Suche lässt dich Momente in deinen Aufnahmen finden, indem du s
 
 ## Was du brauchst
 
-Die semantische Suche braucht ein KI-Backend, das **CLIP** bereitstellt (CoreML, OpenVINO oder ONNX), aktiviert an deinen Kameras. Während diese Kameras aufnehmen, macht camera.ui jede erkannte Person, jedes Fahrzeug und jedes Tier durchsuchbar. Ereignisse ohne eines davon, etwa reine Bewegung, tauchen in den Ergebnissen nicht auf.[^license]
+Die semantische Suche braucht ein KI-Backend, das **CLIP** bereitstellt (CoreML, OpenVINO, ONNX oder NCNN), aktiviert an deinen Kameras. Während diese Kameras aufnehmen, macht camera.ui jede erkannte Person, jedes Fahrzeug und jedes Tier durchsuchbar. Ereignisse ohne eines davon, etwa reine Bewegung, tauchen in den Ergebnissen nicht auf.[^license]
 
 ## Suchen
 

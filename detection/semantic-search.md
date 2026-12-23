@@ -8,7 +8,7 @@ Semantic search lets you find moments in your recordings by **describing them in
 
 ## What you need
 
-Semantic search needs an AI backend that provides **CLIP** (CoreML, OpenVINO, or ONNX) enabled on your cameras. As those cameras record, camera.ui makes every person, vehicle and animal it detects searchable. Events without one of those, like plain motion, won't show up in the results.[^license]
+Semantic search needs an AI backend that provides **CLIP** (CoreML, OpenVINO, ONNX, or NCNN) enabled on your cameras. As those cameras record, camera.ui makes every person, vehicle and animal it detects searchable. Events without one of those, like plain motion, won't show up in the results.[^license]
 
 ## Searching
 
