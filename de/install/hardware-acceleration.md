@@ -61,8 +61,8 @@ Zeigt ein Device hier `✗`, existiert aber auf dem Host, fehlt es in deiner Com
 |---|---|---|---|
 | Intel / AMD GPU | Video (VA-API/QSV) + OpenCL/Vulkan-Inferenz | im Kernel (i915/amdgpu) | `/dev/dri` |
 | NVIDIA GPU | Video (NVENC/NVDEC) + CUDA | NVIDIA-Treiber + Container Toolkit | über die Toolkit-Runtime |
-| Coral Edge TPU (PCIe/M.2) | Objekterkennung | gasket/apex (`coral`-Befehl) | `/dev/apex_0` |
-| Coral Edge TPU (USB) | Objekterkennung | keiner | `/dev/bus/usb` |
+| Coral Edge TPU (PCIe/M.2) | Objekt-, Gesichts- und Kennzeichen-Erkennung, Segmentierung | gasket/apex (`coral`-Befehl) | `/dev/apex_0` |
+| Coral Edge TPU (USB) | Objekt-, Gesichts- und Kennzeichen-Erkennung, Segmentierung | keiner | `/dev/bus/usb` |
 | Hailo-8 / Hailo-8L | Objekterkennung | hailo_pci + Firmware (`hailo`-Befehl) | `/dev/hailo0` |
 | Intel NPU (Core Ultra) | OpenVINO-Inferenz | `intel_vpu`-Kernelmodul + Firmware | `/dev/accel` (intel-Flavor) |
 | AMD ROCm | Compute | ROCm-Stack | `/dev/kfd` + `/dev/dri` |

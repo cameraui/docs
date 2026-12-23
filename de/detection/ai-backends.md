@@ -17,7 +17,7 @@ camera.ui liefert sechs KI-Backends als Plugins. Wähle das für deine Hardware 
 - **Coral.** Für eine Coral Edge TPU, mit CPU-Fallback. Nur Linux.
 - **Hailo.** Für einen Hailo-8- / Hailo-8L-Beschleuniger. Nur Linux.
 
-CoreML, OpenVINO, ONNX und NCNN liefern Objekt-, Gesichts- und Kennzeichen-Erkennung, die Personen-Wiedererkennung und die Segmentierung für die [Objektsuche](/de/detection/find-object) sowie CLIP für die [semantische Suche](/de/detection/semantic-search). Coral und Hailo sind Edge-AI-Beschleuniger-Backends, die nur Objekterkennung liefern (keine Gesichts- oder Kennzeichen-Erkennung, kein CLIP).
+CoreML, OpenVINO, ONNX und NCNN liefern Objekt-, Gesichts- und Kennzeichen-Erkennung, die Personen-Wiedererkennung und die Segmentierung für die [Objektsuche](/de/detection/find-object) sowie CLIP für die [semantische Suche](/de/detection/semantic-search). Coral liefert Objekt-, Gesichts- und Kennzeichen-Erkennung und die Segmentierung, den Text der Kennzeichen liest es auf der CPU. Für das Wiedererkennen von Gesichtern, die Personen-Wiedererkennung und CLIP brauchst du daneben eines der anderen vier. Hailo liefert nur Objekterkennung.
 
 
 ## Modelle und Confidence
