@@ -26,7 +26,7 @@ Melde dich von einem Gerät in deinem eigenen Netz mit `admin` / `admin` an. Der
 Das NVR-Plugin für Aufnahmen ist schon installiert, und der Einrichtungs-Assistent hat die Plugins installiert, die du dort gewählt hast. Hast du den Schritt übersprungen, füge diese unter **Plugins → Plugins suchen** hinzu:
 
 - **Eine Bewegungserkennung.** **Rust Motion** passt für die meisten.
-- **Ein KI-Backend** für deine Hardware: **CoreML** auf Apple Silicon, **OpenVINO** auf Intel, **NCNN** auf einem Raspberry Pi, **ONNX** auf allem anderen.
+- **Ein KI-Backend** für deine Hardware: **CoreML** auf Apple Silicon, **OpenVINO** auf Intel, **NCNN** auf einer AMD-GPU oder einem Raspberry Pi, **ONNX** auf allem anderen.
 
 Die übrigen Optionen stehen unter [Objekterkennung & KI-Backends](/de/detection/ai-backends).
 

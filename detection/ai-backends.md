@@ -13,7 +13,7 @@ camera.ui ships six AI backends as plugins. Pick the one for your hardware and e
 - **CoreML.** For Apple Silicon Macs; uses the GPU and Neural Engine.
 - **OpenVINO.** For Intel CPUs and GPUs.
 - **ONNX.** Cross-platform, on CPU or a supported GPU.
-- **NCNN.** A lightweight backend for supported hardware.
+- **NCNN.** For AMD GPUs, through Vulkan, and for the Raspberry Pi, on its CPU.
 - **Coral.** For a Coral Edge TPU, with a CPU fallback. Linux only.
 - **Hailo.** For a Hailo-8 / Hailo-8L accelerator. Linux only.
 
