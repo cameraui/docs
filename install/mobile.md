@@ -7,9 +7,9 @@ The iOS and Android apps are viewers for live view, recordings and notifications
 ## Download
 
 - **iOS / iPadOS.** Currently in **beta**. Join through [TestFlight](https://testflight.apple.com/join/wbzK69Wu): install Apple's TestFlight app, then open the invite link on your device.[^appstore]
-- **Android.** Currently in **open beta**. Install it from [Google Play](https://play.google.com/store/apps/details?id=com.cameraui.app), no invite needed.[^androidbeta]
+- **Android.** Install it from [Google Play](https://play.google.com/store/apps/details?id=com.cameraui.app).[^androidbeta]
 
-<!-- TODO: on release, swap the TestFlight link for the App Store listing and drop the beta wording for Android -->
+<!-- TODO: on release, swap the TestFlight link for the App Store listing -->
 
 | Platform | Requirement |
 |---|---|

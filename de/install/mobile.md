@@ -7,9 +7,9 @@ Die Apps für iOS und Android sind Viewer für Live-Ansicht, Aufnahmen und Benac
 ## Download
 
 - **iOS / iPadOS.** Derzeit in der **Beta**. Tritt über [TestFlight](https://testflight.apple.com/join/wbzK69Wu) bei: Apples TestFlight-App installieren, dann den Einladungslink auf dem Gerät öffnen.[^appstore]
-- **Android.** Derzeit in der **offenen Beta**. Installiere die App über [Google Play](https://play.google.com/store/apps/details?id=com.cameraui.app), eine Einladung ist nicht nötig.[^androidbeta]
+- **Android.** Installiere die App über [Google Play](https://play.google.com/store/apps/details?id=com.cameraui.app).[^androidbeta]
 
-<!-- TODO: on release, swap the TestFlight link for the App Store listing and drop the beta wording for Android -->
+<!-- TODO: on release, swap the TestFlight link for the App Store listing -->
 
 | Plattform | Voraussetzung |
 |---|---|
