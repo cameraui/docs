@@ -18,7 +18,7 @@
   },
   "devDependencies": {
     "@types/markdown-it-footnote": "^3.0.4",
-    "markdown-it-footnote": "^4.0.0",
+    "markdown-it-footnote": "^4.1.0",
     "mermaid": "11.17.2",
     "updates": "^20.1.0",
     "vitepress": "^1.6.4",
