@@ -8,7 +8,7 @@ title: Export & download
 
 <Shot src="/img/recording/export-trim.png" alt="Trimming a clip on the timeline" />
 
-On the [timeline](/recording/timeline-playback), drag the trim handles to the start and end, then export an **MP4**. The download button asks for **Best quality** or **Smallest files** and shows the size of each. Smallest files takes the lowest stream the camera records. A quality from a [recording on request](/recording/#recording-on-request) is used when it covers the whole selection. If the camera records only one, the download starts right away. A selection of more than 24 hours is exported like in the dialog below, as one MP4 per day in a ZIP.
+On the [timeline](/recording/timeline-playback), drag the trim handles to the start and end, then export an **MP4**. The download button asks for **Best quality** or **Smallest files** and shows the size of each. Smallest files takes the lowest stream the camera records. Best quality takes the highest one that covers the whole selection, also from a [recording on request](/recording/#recording-on-request). A quality with longer holes is left out, so nothing is missing from the file. If the camera records only one, the download starts right away. A selection of more than 24 hours is exported like in the dialog below, as one MP4 per day in a ZIP.
 
 ## Export multiple recordings
 
