@@ -12,7 +12,7 @@ A local disk, or a symlink to one, is fine. A **network share (NAS, SMB, NFS) is
 
 The disk has to keep up with constant writing. Portable 2.5-inch USB drives (mostly SMR) can stall for a minute or longer under it. camera.ui bridges a short stall in memory, a longer one costs minutes of recording and shows in the [timeline](/recording/timeline-playback#when-a-camera-was-not-recording). A desktop or NAS drive (CMR) or an SSD keeps up.
 
-A pool of local disks with mergerfs works. With `cache.files=off`, the default since mergerfs 2.41, these databases only open with mergerfs 2.41 or newer on Linux 6.6 or newer. Otherwise the NVR plugin logs `disk I/O error: no such device` on start. Use `cache.files=partial` there.
+A pool of local disks with mergerfs works. If the NVR plugin logs `disk I/O error: no such device` on start, update it to 1.9.4 or newer, or set `cache.files=partial` in mergerfs.
 
 If a disk of the pool is missing when the NVR plugin starts, the log names the file concerned and says that a disk may be missing. The plugin then removes no leftovers from that file until the disk is back. If the message comes back at every start with all disks in place, that stays so. Nothing breaks, the leftovers only take space.
 
