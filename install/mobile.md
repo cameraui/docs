@@ -6,10 +6,8 @@ The iOS and Android apps are viewers for live view, recordings and notifications
 
 ## Download
 
-- **iOS / iPadOS.** Currently in **beta**. Join through [TestFlight](https://testflight.apple.com/join/wbzK69Wu): install Apple's TestFlight app, then open the invite link on your device.[^appstore]
+- **iOS / iPadOS.** Install it from the [App Store](https://apps.apple.com/app/id6763879474).
 - **Android.** Install it from [Google Play](https://play.google.com/store/apps/details?id=com.cameraui.app).[^androidbeta]
-
-<!-- TODO: on release, swap the TestFlight link for the App Store listing -->
 
 | Platform | Requirement |
 |---|---|
@@ -66,10 +64,9 @@ Half folded, a camera's page splits at the crease. With the crease running acros
 
 ## Updates
 
-The apps update through the App Store and Google Play (on iOS during the beta: TestFlight), plus over-the-air updates to the interface. See [Updating](/install/updating).
+The apps update through the App Store and Google Play, plus over-the-air updates to the interface. See [Updating](/install/updating).
 
 If the server or its NVR plugin is older than the app needs, the app shows **Update recommended** with the version it needs and the one installed. Update server and plugin on the [Updates page](/install/updating#the-updates-page). **Got it** hides the notice for these versions.
 
 [^license]: An active camera.ui subscription covers recording (NVR) and the features built on it, such as playback, export, face recognition, semantic search, and AI descriptions, plus push notifications. Live view and real-time detection are free.
-[^appstore]: The app moves to the App Store with the public release.
 [^androidbeta]: For beta builds, turn on **Beta updates** under **Settings → System** in the app.

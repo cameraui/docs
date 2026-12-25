@@ -6,10 +6,8 @@ Die Apps für iOS und Android sind Viewer für Live-Ansicht, Aufnahmen und Benac
 
 ## Download
 
-- **iOS / iPadOS.** Derzeit in der **Beta**. Tritt über [TestFlight](https://testflight.apple.com/join/wbzK69Wu) bei: Apples TestFlight-App installieren, dann den Einladungslink auf dem Gerät öffnen.[^appstore]
+- **iOS / iPadOS.** Installiere die App über den [App Store](https://apps.apple.com/app/id6763879474).
 - **Android.** Installiere die App über [Google Play](https://play.google.com/store/apps/details?id=com.cameraui.app).[^androidbeta]
-
-<!-- TODO: on release, swap the TestFlight link for the App Store listing -->
 
 | Plattform | Voraussetzung |
 |---|---|
@@ -66,10 +64,9 @@ Halb gefaltet teilt sich die Seite einer Kamera am Knick. Verläuft er waagerech
 
 ## Updates
 
-Die Apps aktualisieren sich über den App Store und Google Play (auf iOS während der Beta: TestFlight), dazu kommen Over-the-Air-Updates der Oberfläche. Siehe [Aktualisieren](/de/install/updating).
+Die Apps aktualisieren sich über den App Store und Google Play, dazu kommen Over-the-Air-Updates der Oberfläche. Siehe [Aktualisieren](/de/install/updating).
 
 Ist der Server oder sein NVR-Plugin älter, als die App braucht, zeigt sie **Update empfohlen** mit der nötigen und der installierten Version. Server und Plugin aktualisierst du auf der [Updates-Seite](/de/install/updating#die-updates-seite). **Verstanden** blendet den Hinweis für diese Versionen aus.
 
 [^license]: Ein aktives camera.ui-Abo deckt Aufnahmen (NVR) und die darauf aufbauenden Funktionen ab, etwa Wiedergabe, Export, Gesichtserkennung, semantische Suche und KI-Beschreibungen, dazu Push-Benachrichtigungen. Live-Ansicht und Echtzeit-Erkennung sind kostenlos.
-[^appstore]: Mit dem öffentlichen Release wechselt die App in den App Store.
 [^androidbeta]: Für Beta-Builds aktivierst du in der App unter **Einstellungen → System** die Option **Beta-Updates**.
