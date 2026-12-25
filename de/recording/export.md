@@ -8,7 +8,7 @@ title: Export & Download
 
 <Shot src="/img/recording/export-trim.png" alt="Einen Clip auf der Timeline zuschneiden" />
 
-Zieh auf der [Timeline](/de/recording/timeline-playback) die Trim-Griffe auf Anfang und Ende und exportiere eine **MP4**. Die Download-Schaltfläche fragt nach **Beste Qualität** oder **Kleinste Dateien** und zeigt die Größe von beiden. Kleinste Dateien nimmt den niedrigsten Stream, den die Kamera aufzeichnet. Zeichnet sie nur einen auf, startet der Download sofort. Eine Auswahl über mehr als 24 Stunden wird wie im Dialog unten exportiert, als eine MP4 pro Tag in einem ZIP.
+Zieh auf der [Timeline](/de/recording/timeline-playback) die Trim-Griffe auf Anfang und Ende und exportiere eine **MP4**. Die Download-Schaltfläche fragt nach **Beste Qualität** oder **Kleinste Dateien** und zeigt die Größe von beiden. Kleinste Dateien nimmt den niedrigsten Stream, den die Kamera aufzeichnet. Eine Qualität aus einer [Aufnahme auf Anfrage](/de/recording/#aufnahme-auf-anfrage) wird genommen, wenn sie die ganze Auswahl abdeckt. Zeichnet die Kamera nur einen auf, startet der Download sofort. Eine Auswahl über mehr als 24 Stunden wird wie im Dialog unten exportiert, als eine MP4 pro Tag in einem ZIP.
 
 ## Mehrere Aufnahmen exportieren
 
