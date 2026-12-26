@@ -13,8 +13,8 @@ title: Live-Ansicht
 - **Wiedergabe / Pause** des Live-Streams.
 - **Stumm / Stummschalten aufheben** bei Kameras mit Audio.
 - **Gegensprechen**, um über die Kamera zu sprechen (siehe unten).
-- **Vollbild** und **Bild-in-Bild**, um das Video in ein schwebendes Fenster zu lösen. Im Vollbild schalten die Punkte in der Steuerleiste **Shortcuts**, die **Zeitleiste** über dem Video und die **Bild-in-Bild Quelle**. Auf einem hochkant gehaltenen Handy sitzt die Zeitleiste am unteren Bildschirmrand, unter dem Bild.
-- **Digitaler Zoom** per Scrollen oder Pinch, bis 5×, mit Minimap. Im Zoom ziehst du zum Verschieben. Der Ausschnitt bleibt beim Scrubben auf der Zeitleiste erhalten, bis du ins Bild doppelklickst oder wieder herauszoomst.
+- **Vollbild** und **Bild-in-Bild**, um das Video in ein schwebendes Fenster zu lösen. Im Vollbild schalten die Punkte in der Steuerleiste **Shortcuts**, die **Zeitleiste** über dem Video und die **Bild-in-Bild Quelle**. Die Zeitleiste sitzt am unteren Bildschirmrand und liegt unter dem Bild, wenn dort Platz ist, etwa auf einem hochkant gehaltenen Handy oder bei einer sehr breiten Kamera. Verdeckt sie das Bild, wandert die Steuerleiste nach oben.
+- **Digitaler Zoom** per Scrollen oder Pinch, bis 5×, mit Minimap. Im Zoom ziehst du zum Verschieben. Im Vollbild wächst das Bild dabei in den freien Platz auf dem Bildschirm, und die Steuerleiste erscheint wieder, wenn du herauszoomst. Der Ausschnitt bleibt beim Scrubben auf der Zeitleiste erhalten, bis du ins Bild doppelklickst oder wieder herauszoomst.
 - **Qualität** wechselt die Quellen-Auflösung (**Hohe**, **Mittlere** oder **Niedrige Auflösung**).
 - **Kamera öffnen** öffnet die volle Kameraseite mit Aufnahmen und Zeitleiste.
 
