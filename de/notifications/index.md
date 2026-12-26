@@ -28,6 +28,8 @@ Die durchgestrichene Glocke neben den Einstellungen in der ganzen Liste schaltet
 
 Die durchgestrichene Glocke in den Details eines Kamera-Alarms schaltet nur diese Kamera 1 Stunde stumm.
 
+Auch eine [Automation](/de/automations/) kann Push ausschalten, für alle, eine Kamera oder einen Nutzer. Push bleibt dann aus, bis eine Automation ihn wieder einschaltet, auch wenn du die Automation löschst. Die Zeile über der Liste zeigt das an, und **Wieder einschalten** beendet es. Für alle und für Kameras kann das nur ein Admin.
+
 ## Push aufs Handy bekommen
 
 Push aufs Handy braucht alles davon. Fehlt eines, landen Alarme nur in der In-App-Glocke:

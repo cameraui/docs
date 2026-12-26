@@ -28,6 +28,8 @@ The crossed-out bell next to the settings in the full list mutes your alerts for
 
 The crossed-out bell in the details of a camera alert mutes only that camera for 1 hour.
 
+An [automation](/automations/) can turn push off too, for everyone, one camera or one user. It stays off until an automation turns it back on, also when you delete the automation. The line above the list says so, and **Unmute** ends it. For everyone and for cameras only an admin can do that.
+
 ## Getting push on your phone
 
 Phone push needs all of these. If one is missing, alerts only land in the in-app bell:
