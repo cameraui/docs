@@ -16,7 +16,7 @@ Reolink AI, Eufy, ONVIF-Ereignisse und Plugins, die Erkennungen melden, sagen ca
 - **Alarmzonen** schrumpfen zu einer Typenauswahl. "Fahrzeuge in der Einfahrt" geht bei so einer Kamera nicht, "Fahrzeuge" schon.
 - **Linien** greifen nie, eine Überquerung braucht Tracking und es gibt nichts zu verfolgen.
 
-Zwei Auswege. Lass camera.ui für die Kamera erkennen: Wähle ein [KI-Backend](/de/detection/ai-backends) als ihren Objekt-Sensor statt der kameraeigenen Erkennung, sofern deine Hardware den zusätzlichen Stream trägt. Oder behalte die Kamera als Sensor und nimm ein [Objekt-Assistenz](/de/detection/ai-backends#objekt-assistenz)-Plugin dazu, das die gemeldeten Objekte im Bild findet. So oder so hat die Erkennung ab dann eine Box und jede Zone wirkt wie hier beschrieben. Mit Objekt-Assistenz entscheiden Objekt- und Alarmzonen, sobald die Assistenz das Objekt gefunden hat, und die Benachrichtigung wartet darauf, höchstens 5 Sekunden. Ein Objekt, das sie nur außerhalb findet, bleibt ohne Benachrichtigung in der Zeitleiste, und läuft es später in die Zone, erfährst du es trotzdem. Findet die Assistenz nichts, zählt die Meldung der Kamera und die Benachrichtigung geht raus. Eine Benachrichtigung auf [Immediate](/de/notifications/#worüber-jede-kamera-dich-alarmiert) geht vorher raus, auch von außerhalb der Zone. Kameras, die Koordinaten mitschicken, sind nicht betroffen.
+Zwei Auswege. Lass camera.ui für die Kamera erkennen: Wähle ein [KI-Backend](/de/detection/ai-backends) als ihren Objekt-Sensor statt der kameraeigenen Erkennung, sofern deine Hardware den zusätzlichen Stream trägt. Oder behalte die Kamera als Sensor und nimm ein [Objekt-Assistenz](/de/detection/ai-backends#objekt-assistenz)-Plugin dazu, das die gemeldeten Objekte im Bild findet. So oder so hat die Erkennung ab dann eine Box und jede Zone wirkt wie hier beschrieben. Mit Objekt-Assistenz entscheiden Objekt- und Alarmzonen, sobald die Assistenz das Objekt gefunden hat, und die Benachrichtigung wartet darauf, höchstens 5 Sekunden. Ein Objekt, das sie nur außerhalb findet, bleibt ohne Benachrichtigung in der Zeitleiste, und läuft es später in die Zone, erfährst du es trotzdem. Findet die Assistenz nichts, zählt die Meldung der Kamera und die Benachrichtigung geht raus. Eine Benachrichtigung auf [Sofort](/de/notifications/#worüber-jede-kamera-dich-alarmiert) geht vorher raus, auch von außerhalb der Zone. Kameras, die Koordinaten mitschicken, sind nicht betroffen.
 :::
 
 ## Den Editor öffnen
@@ -144,7 +144,7 @@ Nicht verdeckt:
 - Die Aufnahme auf der Disk und alles, was du daraus exportierst oder herunterlädst.
 - Video-Clips in Push-Benachrichtigungen.
 - RTSP und alles, was darauf zugreift: HomeKit live und HomeKit-Aufnahmen, der Home-Assistant-Stream und andere Apps.
-- Bild-im-Bild, das das nackte Video aus der Seite heraushebt und den schwarzen Bereich zurücklässt.
+- Bild-in-Bild, das das nackte Video aus der Seite heraushebt und den schwarzen Bereich zurücklässt.
 
 Soll ein Bereich gar nicht gefilmt werden, richte die Kamera anders aus, oder nutze die Privatsphärenmaske der Kamera selbst, falls sie eine hat: die schwärzt den Bereich, bevor das Bild bei camera.ui ankommt.
 

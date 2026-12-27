@@ -218,7 +218,7 @@ Setup adds a **camera.ui** entry to the Home Assistant sidebar that embeds the f
 
 ## Dashboard cards
 
-Three cards come with the integration and register themselves: a camera, a camview view, and a strip of recent events. See [Dashboard cards](/home-assistant/card) for their options.
+Four cards come with the integration and register themselves: a camera, a camview view, a strip of recent events and a sensor. See [Dashboard cards](/home-assistant/card) for their options.
 
 ### Card access
 

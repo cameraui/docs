@@ -40,5 +40,5 @@ One server connects to your cameras, records, runs detection and serves the web 
 - **[Recording (NVR)](/recording/)** — configure 24/7 and event recording
 - **[Detection & AI](/detection/)** — set up motion and object detection
 
-[^license]: An active camera.ui subscription covers recording (NVR) and the features built on it, such as playback, export, face recognition, semantic search, and AI descriptions, plus push notifications. Live view and real-time detection are free.
+[^license]: An active camera.ui subscription covers recording (NVR) and the features built on it, such as playback, export, face recognition, semantic search, and AI descriptions, plus push notifications. Live view, real-time detection and [a few important pushes](/notifications/#push-without-a-subscription) are free.
 [^smarthome]: Google Home and Alexa support is planned.

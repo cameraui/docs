@@ -18,7 +18,7 @@ Aufnahmen kommen vom **camera.ui NVR**-Plugin (standardmäßig installiert) und 
 1. Öffne **Einstellungen → Aufnahmen**, klicke in der Karte **Lizenz & Cloud** auf das **Cloud-Icon** und melde dich mit deinem camera.ui-Konto an. Ist der Server noch nicht registriert, registriert ihn der Dialog zuerst bei deinem Konto und macht dann mit der Anmeldung weiter.
 2. Deine Lizenz aktiviert sich dann automatisch. Aktualisiert sich der Status nicht, nutze den **Refetch License**-Button.
 
-Endet die Anmeldung mit **Server-Limit deines Tarifs erreicht**, hält noch ein anderer Server die Lizenz, zum Beispiel eine frühere Testinstallation. Entferne diesen Server im [Cloud-Dashboard](/de/remote/cloud#das-cloud-dashboard) und melde dich erneut an.
+Endet die Anmeldung mit **Das Server-Limit deines Tarifs ist erreicht**, hält noch ein anderer Server die Lizenz, zum Beispiel eine frühere Testinstallation. Entferne diesen Server im [Cloud-Dashboard](/de/remote/cloud#das-cloud-dashboard) und melde dich erneut an.
 
 Eine Lizenz läuft immer nur auf einer Installation eines Servers. Meldet sich eine andere Installation an, stoppt die erste die Aufnahme und zeigt einen Hinweis. Meldest du dich dort wieder an, wandert die Lizenz zurück. Ein Server, den du im Cloud-Dashboard entfernst, stoppt die Aufnahme.
 

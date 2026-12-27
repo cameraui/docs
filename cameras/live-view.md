@@ -45,7 +45,7 @@ You set the streaming mode per camera in its [settings](/cameras/settings), wher
 - **Auto** starts WebRTC and MSE together and keeps whichever connects first, so a network that blocks WebRTC still gets a picture. After falling back to MSE it tries WebRTC again in the background now and then and takes over once it connects. When the camera's codec cannot travel over WebRTC it goes straight to MSE.
 - **WebRTC** gives the lowest latency.
 - **MSE** is a broadly compatible fallback.
-- **webrtc/tcp** sends WebRTC over TCP only. Pick it in the camera settings if some networks block the ports WebRTC normally uses. It is not available from the player button.
+- **WebRTC over TCP** sends WebRTC over TCP only. Pick it in the camera settings if some networks block the ports WebRTC normally uses. It is not available from the player button.
 
 The setting applies to the camera view. The small players elsewhere, the zone editor, shortcut previews, the floor plan hover and the event dialog, always run on Auto.
 

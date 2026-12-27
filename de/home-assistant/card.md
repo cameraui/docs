@@ -16,7 +16,7 @@ Richte zuerst die [Integration](/de/home-assistant/integration) ein. Sie meldet 
 
 Wer sie nutzen darf, ist eine Option der Integration: standardmäßig **nur Administratoren**, wahlweise alle Home-Assistant-Benutzer. Siehe [Kartenzugriff](/de/home-assistant/integration#kartenzugriff).
 
-## camera.ui Camera
+## camera.ui Kamera
 
 Eine Kamera, entweder als Snapshot-Kachel wie auf der Startseite oder als vollständiger Live-Player.
 
@@ -35,7 +35,7 @@ click: popup
 - **controls** und **toolbar.** Schalten die Player-Steuerung oder die Leiste darüber ab.
 - **detection_indicator.** Schaltet die Markierung ab, die aufleuchtet, während die Kamera etwas erkennt.
 
-## camera.ui View
+## camera.ui Ansicht
 
 Eine Camview-Ansicht als Widget: die dort angeordneten Kameras, im selben Layout.
 
@@ -48,7 +48,7 @@ view: Garten
 - **rearrange.** Auf `false` setzen, um den Anordnen-Button auszublenden, damit sich das Layout vom Dashboard aus nicht ändern lässt.
 - **activity_mode.** `per-camera` (Standard) übernimmt den Modus, den die Ansicht in Camview hat, oder ohne den den eigenen [Aktivitätsmodus](/de/cameras/live-view#aktivitätsmodus-immer-an-und-standby) jeder Kamera. `always-on`, `activity` oder `standby` setzt einen Modus für die ganze Ansicht. Eine Kachel mit eigenem Modus oder auf Snapshots in der Ansicht behält das.
 
-## camera.ui Events
+## camera.ui Ereignisse
 
 Der Streifen mit den letzten Ereignissen und Vorschaubildern. Ein Klick öffnet das Ereignis.
 
@@ -78,7 +78,7 @@ Benutzer ohne Admin-Rechte in camera.ui sehen die Karte ohne Bedienelemente.
 
 ## Glas-Look
 
-Jede Karte hat im Editor die Option **Appearance**. **Glass** macht die Karte durchscheinend, zeichnet den Hintergrund dahinter weich und gibt ihr einen leichten Schatten, im hellen wie im dunklen Theme.
+Jede Karte hat im Editor die Option **Aussehen**. **Glas** macht die Karte durchscheinend, zeichnet den Hintergrund dahinter weich und gibt ihr einen leichten Schatten, im hellen wie im dunklen Theme.
 
 ```yaml
 type: custom:cameraui-sensor-card
@@ -93,5 +93,5 @@ Am besten wirkt er auf einem Dashboard mit Bild oder Farbverlauf als Hintergrund
 ## Nächste Schritte
 
 - **[Home-Assistant-Integration](/de/home-assistant/integration)** — Entitäten, Automationen, Kartenzugriff und der Medien-Browser.
-- **[Camview](/de/cameras/camview)** — die Ansichten bauen, die die View-Karte zeigt.
+- **[Camview](/de/cameras/camview)** — die Ansichten bauen, die die Ansichtskarte zeigt.
 - **[Steuerung & Status](/de/sensors/controls#karten)** — was die Sensorkarten tun.

@@ -45,7 +45,7 @@ Den Streaming-Modus legst du pro Kamera in ihren [Einstellungen](/de/cameras/set
 - **Auto** startet WebRTC und MSE gleichzeitig und behält, was zuerst zustande kommt, ein Netz, das WebRTC blockiert, bekommt also trotzdem ein Bild. Nach dem Wechsel auf MSE versucht es WebRTC ab und zu im Hintergrund erneut und übernimmt, sobald es verbindet. Kann der Codec der Kamera nicht über WebRTC laufen, geht es direkt auf MSE.
 - **WebRTC** bietet die geringste Latenz.
 - **MSE** ist ein breit kompatibler Fallback.
-- **webrtc/tcp** überträgt WebRTC nur über TCP. Wähle das in den Kamera-Einstellungen, wenn Netzwerke die Ports blockieren, die WebRTC sonst nutzt. Über den Button im Player ist es nicht erreichbar.
+- **WebRTC über TCP** überträgt WebRTC nur über TCP. Wähle das in den Kamera-Einstellungen, wenn Netzwerke die Ports blockieren, die WebRTC sonst nutzt. Über den Button im Player ist es nicht erreichbar.
 
 Die Einstellung gilt für die Kameraansicht. Die kleinen Player an anderen Stellen, der Zonen-Editor, Shortcut-Vorschauen, das Livebild im Grundriss und der Ereignis-Dialog laufen immer auf Auto.
 
@@ -59,7 +59,7 @@ Jede Kamera hat einen **Aktivitätsmodus**, der steuert, wann ihr Stream läuft:
 - **Standby** lässt den Stream aus, bis du aufs Video klickst. Er stoppt wenige Sekunden nach deinem letzten Klick oder nach dem ersten Bild wieder, je nachdem, was später kommt. Solange Gegensprechen, PTZ-Steuerung, Vollbild oder Bild-in-Bild aktiv sind oder ein Menü des Players offen ist, bleibt er an.
 - **Aktivität** lässt den Stream laufen, während Aktivität herrscht, und ruhen, wenn nicht.
 
-Die Einstellung gilt für die Kameraansicht und für die [Home-Assistant-Kamerakarte](/de/home-assistant/card#camera-ui-camera) im Modus `live`. [Camview](/de/cameras/camview) und die Home-Assistant-[Ansichtskarte](/de/home-assistant/card#camera-ui-view) folgen ihr ebenfalls, solange dort kein Modus für die ganze Ansicht gesetzt ist. Die kleinen Player an anderen Stellen bleiben immer an: Zonen-Editor, Shortcut-Vorschauen, Livebild im Grundriss und Ereignis-Dialog.
+Die Einstellung gilt für die Kameraansicht und für die [Home-Assistant-Kamerakarte](/de/home-assistant/card#camera-ui-kamera) im Modus `live`. [Camview](/de/cameras/camview) und die Home-Assistant-[Ansichtskarte](/de/home-assistant/card#camera-ui-ansicht) folgen ihr ebenfalls, solange dort kein Modus für die ganze Ansicht gesetzt ist. Die kleinen Player an anderen Stellen bleiben immer an: Zonen-Editor, Shortcut-Vorschauen, Livebild im Grundriss und Ereignis-Dialog.
 
 In jedem Modus stoppt ein Player, den du aus dem sichtbaren Bereich scrollst, nach etwa 10 Sekunden und zeigt sein letztes Bild, bis du zurückscrollst. Dann startet er wieder. Gegensprechen, PTZ-Steuerung, Vollbild, Bild-in-Bild und ein offenes Menü des Players halten ihn am Laufen, wie bei Standby.
 

@@ -36,9 +36,9 @@ Ein Server mit ausgeschaltetem Cloud-Zugriff steht in der Liste, lässt sich abe
 
 Verliert einer deiner eigenen Server länger als zehn Minuten die Verbindung zur Cloud, etwa nach einem Stromausfall, bekommen deine Handys einen Push und einen weiteren, sobald er wieder da ist. **Offline-Meldung ausschalten** im Menü neben dem Server stellt das ab, **Offline-Meldung einschalten** wieder an. Bei der Desktop-App ist die Meldung standardmäßig aus, weil der Server dort fehlt, sobald der Computer schläft. Sie kommt nur für Server mit eingeschaltetem Cloud-Zugriff.
 
-**Entfernen** im Menü neben einem Server nimmt ihn aus deinem Konto, auch wenn du den Server selbst nicht mehr erreichst. Damit wird sein Platz in deinem Tarif frei, und ein neuer Server, der bei **Server-Limit deines Tarifs erreicht** hängen geblieben ist, lässt sich danach verbinden. Bei einem mit dir geteilten Server beendet das nur deinen eigenen Zugriff.
+**Entfernen** im Menü neben einem Server nimmt ihn aus deinem Konto, auch wenn du den Server selbst nicht mehr erreichst. Damit wird sein Platz in deinem Tarif frei, und ein neuer Server, der bei **Das Server-Limit deines Tarifs ist erreicht** hängen geblieben ist, lässt sich danach verbinden. Bei einem mit dir geteilten Server beendet das nur deinen eigenen Zugriff.
 
-Deine Kontoseite hinter dem runden Knopf oben hat eine eigene **Sprache**. Sie gilt auch für E-Mails und Pushes, die die Cloud dir schickt, **Wie das Gerät** richtet sich nach Browser oder Handy. Deine Server ändern sich dadurch nicht, ihre Sprache steht unter [**Einstellungen → Erscheinungsbild**](/de/admin/settings).
+Deine Kontoseite hinter dem runden Knopf oben hat eine eigene **Sprache**. Sie gilt auch für E-Mails und Pushes, die die Cloud dir schickt. Mit **Sprache des Geräts** richten sich die Seiten nach Browser oder Handy, E-Mails und Pushes nach dem Gerät, mit dem du dich zuletzt angemeldet hast. Deine Server ändern sich dadurch nicht, ihre Sprache steht unter [**Einstellungen → Erscheinungsbild**](/de/admin/settings).
 
 ## Ausschalten
 

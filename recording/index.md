@@ -18,7 +18,7 @@ Recording comes from the **camera.ui NVR** plugin, which is installed by default
 1. Open **Settings → Recordings** and, in the **License & cloud** card, click the **cloud icon** and sign in with your camera.ui account. If the server is not registered yet, the dialog registers it with your account first and then continues with the sign-in.
 2. Your license then activates automatically. If the status doesn't update, use the **Refetch License** button.
 
-If signing in ends with **Server limit reached for your plan**, the license is still held by another server, an earlier test install for example. Remove that server in the [cloud dashboard](/remote/cloud#the-cloud-dashboard) and sign in again.
+If signing in ends with **Server limit of your plan reached**, the license is still held by another server, an earlier test install for example. Remove that server in the [cloud dashboard](/remote/cloud#the-cloud-dashboard) and sign in again.
 
 A license runs on one installation of a server at a time. If another installation signs in, the first one stops recording and shows a notice. Signing in there again moves the license back. A server you remove in the cloud dashboard stops recording.
 

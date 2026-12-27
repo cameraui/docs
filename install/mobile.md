@@ -50,7 +50,7 @@ An app signed in with your camera.ui account receives push notifications for eve
 
 ## App lock
 
-**App lock with Face ID / Fingerprint** under **Account** in the app's server list asks for biometrics (or the device passcode as fallback) at every start, and again after a few minutes in the background. A brief switch away doesn't re-prompt. It is independent of biometric sign-in.
+**App lock with Face ID or fingerprint** under **Account** in the app's server list asks for biometrics (or the device passcode as fallback) at every start, and again after a few minutes in the background. A brief switch away doesn't re-prompt. It is independent of biometric sign-in.
 
 ## Going back
 
@@ -68,5 +68,5 @@ The apps update through the App Store and Google Play, plus over-the-air updates
 
 If the server or its NVR plugin is older than the app needs, the app shows **Update recommended** with the version it needs and the one installed. Update server and plugin on the [Updates page](/install/updating#the-updates-page). **Got it** hides the notice for these versions.
 
-[^license]: An active camera.ui subscription covers recording (NVR) and the features built on it, such as playback, export, face recognition, semantic search, and AI descriptions, plus push notifications. Live view and real-time detection are free.
+[^license]: An active camera.ui subscription covers recording (NVR) and the features built on it, such as playback, export, face recognition, semantic search, and AI descriptions, plus push notifications. Live view, real-time detection and [a few important pushes](/notifications/#push-without-a-subscription) are free.
 [^androidbeta]: For beta builds, turn on **Beta updates** under **Settings → System** in the app.

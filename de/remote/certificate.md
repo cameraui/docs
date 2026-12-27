@@ -12,7 +12,7 @@ Die mobilen Apps, die [Apple-TV-App](/de/install/tv) und entfernte Worker prüfe
 
 Dein Zertifikat wird nur ausgeliefert, wenn ein Client nach einem Namen fragt, den es abdeckt. Alles andere, jede Verbindung über eine IP-Adresse eingeschlossen, bekommt weiterhin das interne.
 
-Das interne Zertifikat deckt `127.0.0.1` ab, die privaten Netzwerkadressen der Maschine und das, was du unter **Einstellungen → Fernzugriff → Netzwerk** ausgewählt hast: die Serveradressen und die lokale Adresse. Eine öffentliche Adresse kommt nur hinein, wenn du sie dort auswählst. Eine Änderung dort stellt das Zertifikat neu aus, eine im Browser gespeicherte Ausnahme für das alte greift dann nicht mehr und die Warnung kommt zurück. Geräte, die das [heruntergeladene Zertifikat](/de/admin/system#zertifikate) installiert haben, vertrauen dem Server weiter, denn die Zertifizierungsstelle bleibt bis zu einer [Wiederherstellung aus einem Backup](/de/admin/backup#wiederherstellen) dieselbe.
+Das interne Zertifikat deckt `127.0.0.1` ab, die privaten Netzwerkadressen der Maschine und das, was du unter **Einstellungen → Fernzugriff → Netzwerk** ausgewählt hast: die Server-Adressen und die lokale Adresse. Eine öffentliche Adresse kommt nur hinein, wenn du sie dort auswählst. Eine Änderung dort stellt das Zertifikat neu aus, eine im Browser gespeicherte Ausnahme für das alte greift dann nicht mehr und die Warnung kommt zurück. Geräte, die das [heruntergeladene Zertifikat](/de/admin/system#zertifikate) installiert haben, vertrauen dem Server weiter, denn die Zertifizierungsstelle bleibt bis zu einer [Wiederherstellung aus einem Backup](/de/admin/backup#wiederherstellen) dieselbe.
 
 ## Eigenes Zertifikat hochladen
 

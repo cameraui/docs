@@ -28,7 +28,7 @@ Eine Aufnahme-Karte, die Leiste einer Kamera und ein Alarm in der [Benachrichtig
 
 ## Mit einem Gespräch arbeiten
 
-Fahr über eine Nachricht für ihre Aktionen. Eine Frage lässt sich bearbeiten und neu senden, was alles danach verwirft. Eine Antwort lässt sich neu erzeugen, kopieren oder zusammen mit ihrer Frage löschen. **Ab hier abzweigen** kopiert das Gespräch bis zu dieser Stelle in ein neues. Eine gestoppte oder an der Längengrenze des Modells abgeschnittene Antwort bietet **Weiter**. Blockiert der Anbieter eine Antwort, steht dort ein Hinweis. Du kannst die nächste Nachricht tippen, während eine Antwort noch läuft; sie wartet unter dem Textfeld und geht raus, sobald die Antwort fertig ist.
+Fahr über eine Nachricht für ihre Aktionen. Eine Frage lässt sich bearbeiten und neu senden, was alles danach verwirft. Eine Antwort lässt sich neu erzeugen, kopieren oder zusammen mit ihrer Frage löschen. **Ab hier abzweigen** kopiert das Gespräch bis zu dieser Stelle in ein neues. Eine gestoppte oder an der Längengrenze des Modells abgeschnittene Antwort bietet **Fortfahren**. Blockiert der Anbieter eine Antwort, steht dort ein Hinweis. Du kannst die nächste Nachricht tippen, während eine Antwort noch läuft; sie wartet unter dem Textfeld und geht raus, sobald die Antwort fertig ist.
 
 In der Liste der Gespräche hältst du eines gedrückt oder klickst es mit rechts an, um es anzuheften, umzubenennen oder zu löschen. Angeheftete Gespräche stehen oben unter **Angeheftet** und werden nie entfernt, um Platz für neue zu machen.
 

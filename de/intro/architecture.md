@@ -74,5 +74,5 @@ Zusätzliche Maschinen können als **Worker** mitarbeiten. Ein Worker dekodiert 
 Von außerhalb deines Netzwerks nutzt du camera.ui Cloud, einen Cloudflare-Tunnel, eine eigene Domain oder Port-Forwarding. Alles davon ist optional. Siehe [Fernzugriff](/de/remote/).
 
 [^detect]: Erkennung benötigt ein Detection-Plugin, das zu deiner Hardware passt (CoreML, ONNX, OpenVINO, NCNN oder einen Edge-Beschleuniger wie Coral oder Hailo). Siehe [Erkennung & KI](/de/detection/).
-[^license]: Ein aktives camera.ui-Abo deckt Aufnahmen (NVR) und die darauf aufbauenden Funktionen ab, etwa Wiedergabe, Export, Gesichtserkennung, semantische Suche und KI-Beschreibungen, dazu Push-Benachrichtigungen. Live-Ansicht und Echtzeit-Erkennung sind kostenlos.
+[^license]: Ein aktives camera.ui-Abo deckt Aufnahmen (NVR) und die darauf aufbauenden Funktionen ab, etwa Wiedergabe, Export, Gesichtserkennung, semantische Suche und KI-Beschreibungen, dazu Push-Benachrichtigungen. Live-Ansicht, Echtzeit-Erkennung und [wenige wichtige Pushes](/de/notifications/#push-ohne-abo) sind kostenlos.
 [^cloud-optional]: camera.ui Cloud ist optional. In deinem eigenen Netzwerk verbinden sich die Apps direkt mit deinem Server. Siehe [Von außen erreichen](#von-außen-erreichen).

@@ -36,7 +36,8 @@ Phone push needs all of these. If one is missing, alerts only land in the in-app
 
 1. **The native app.** Push to a phone goes to the [mobile app](/install/mobile) from the App Store or Play Store. A browser or the web app (PWA) uses [push in the browser](#push-in-the-browser) instead.
 2. **camera.ui Cloud.** Push is delivered through [camera.ui Cloud](/remote/cloud), so the server needs it enabled and [paired](/remote/pairing) to your account. The app opens the server through that account, a server added with [Connect directly](/install/mobile#directly) gets no push. Without a subscription only [a few important alerts](#push-without-a-subscription) reach the phone.
-3. **Turned on.** In the app, open **Settings → Notifications** and turn the master switch on. Once the app may send notifications, the phone signs up for push with the server by itself. If you removed the phone from the device list, tap **Sync this device** to get push again.
+3. **The NVR signed in.** The NVR plugin sends the pushes. Open **Settings → Recordings** and sign in with your camera.ui account in the **License & cloud** card, also without a subscription.
+4. **Turned on.** In the app, open **Settings → Notifications** and turn the master switch on. Once the app may send notifications, the phone signs up for push with the server by itself. If you removed the phone from the device list, tap **Sync this device** to get push again.
 
 **Push ends with the sign-in.** When you sign out of the app, or its session ends elsewhere through **Sign out other devices** or a new password, that phone gets no push from this server until you sign in again.
 

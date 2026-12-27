@@ -36,9 +36,9 @@ A server with cloud access turned off is listed but can't be opened: turn on **E
 
 When a server you own loses its connection to the cloud for more than ten minutes, for example after a power cut, your phones get a push, and another one once it is back. **Turn off offline alert** in the menu next to the server stops them, **Turn on offline alert** brings them back. The alert is off by default for the desktop app, which is gone whenever the computer sleeps. It only comes for servers with cloud access turned on.
 
-**Remove** in the menu next to a server takes it off your account, also when you can no longer reach the server itself. That frees its place in your plan, so a new server that stopped at **Server limit reached for your plan** can connect afterwards. On a server shared with you, it only ends your own access.
+**Remove** in the menu next to a server takes it off your account, also when you can no longer reach the server itself. That frees its place in your plan, so a new server that stopped at **Server limit of your plan reached** can connect afterwards. On a server shared with you, it only ends your own access.
 
-Your account page, behind the round button at the top, has its own **Language**. It also applies to the emails and pushes the cloud sends you, **Same as device** follows the browser or phone. Your servers don't change with it, their language is under [**Settings → Appearance**](/admin/settings).
+Your account page, behind the round button at the top, has its own **Language**. It also applies to the emails and pushes the cloud sends you. With **Device language** the pages follow the browser or phone, emails and pushes the device you last signed in with. Your servers don't change with it, their language is under [**Settings → Appearance**](/admin/settings).
 
 ## Turning it off
 

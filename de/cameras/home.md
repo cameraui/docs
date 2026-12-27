@@ -46,7 +46,7 @@ Ist eine Kamera offline oder antwortet langsam, behält die Karte das letzte Bil
 
 Das Abzeichen oben rechts auf einer Karte zeigt, wie alt ihr Bild ist, und zählt sekündlich hoch.
 
-Es steht `now` in der ersten Sekunde, danach Sekunden (`14s`), Minuten (`3min`), Stunden (`2h`), Tage (`5d`), Monate (`2m`) und Jahre (`1y`).
+In der ersten Sekunde steht dort `jetzt`, danach das Alter, zum Beispiel `45 Sek.`, `5 Min.`, `12 Std.` oder `6 Tg.`.
 
 Der Wert springt bei jedem neuen Bild zurück, ein kleiner Spinner neben dem Alter zeigt die Aktualisierung. Solange eine Karte offen ist, bleibt er bei **Regelmäßig** etwa im Bereich des Intervalls und bei **Beim Ansehen** im Bereich des eingestellten Alters. Klettert er deutlich darüber, liefert die Kamera nicht, meist weil sie nicht erreichbar ist. Bei **Nur auf Anfrage** ist ein hoher Wert bis zum nächsten Bild normal.[^badge]
 

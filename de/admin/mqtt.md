@@ -152,7 +152,7 @@ Alle außer den `binary_sensor`-, `sensor`- und `event`-Entitäten lassen sich a
 
 ### Bereiche und Verfügbarkeit
 
-Legt Home Assistant das Gerät einer Kamera oder eines Sensors mit Raum an, kommt es in den Bereich mit diesem Namen. Geräte, die es schon gibt, behalten ihren Bereich oder bleiben ohne. Der Raum Default bleibt außen vor.
+Legt Home Assistant das Gerät einer Kamera oder eines Sensors mit Raum an, kommt es in den Bereich mit diesem Namen. Geräte, die es schon gibt, behalten ihren Bereich oder bleiben ohne. Der Raum **Standard** bleibt außen vor.
 
 Entitäten sind nur verfügbar, solange sowohl camera.ui als auch die Kamera online sind. Die Entitäten eines Sensors brauchen camera.ui und das Gerät des Sensors, und die eigenen Sensoren einer Kamera gehen mit ihrer Kamera offline. Status und Privatsphäre-Modus sind die Ausnahmen: Sie folgen allein camera.ui, Status kann die Kamera so weiterhin als offline melden.
 

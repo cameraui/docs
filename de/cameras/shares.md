@@ -20,7 +20,7 @@ Wähle **Erstellen**. camera.ui gibt dir einen **Share-Link** und einen **Zugang
 
 Die Zuschauer-Seite startet ohne Ton. Die Person kann ihn einschalten und bei Kameras mit Gegensprechen über den Mikrofon-Button zurücksprechen.
 
-Im Hintergrund stoppt die Zuschauer-Seite den Stream und startet ihn bei der Rückkehr neu, außer er läuft im Bild-in-Bild. Nach einem Verbindungsabbruch verbindet sie sich von selbst neu. Wer über dem Limit von **Max. Zuschauer** liegt, sieht **Maximale Anzahl an Zuschauern erreicht**, und die Seite versucht es weiter, bis ein Platz frei wird.
+Im Hintergrund stoppt die Zuschauer-Seite den Stream und startet ihn bei der Rückkehr neu, außer er läuft im Bild-in-Bild. Nach einem Verbindungsabbruch verbindet sie sich von selbst neu. Wer über dem Limit von **Max. Zuschauer** liegt, sieht **Gerade schauen zu viele Personen zu**, und die Seite versucht es weiter, bis ein Platz frei wird.
 
 ::: tip Erfordert camera.ui Cloud
 Teilen setzt voraus, dass dein Server mit **camera.ui Cloud** verbunden ([Einstellungen → Fernzugriff](/de/remote/cloud)) und online ist. Die Cloud hostet den Link und hilft dem Zuschauer, deinen Server zu finden. Das Video läuft **Ende-zu-Ende-verschlüsselt** zwischen Zuschauer und deinem Server, direkt oder, mit eingeschaltetem [Relay](/de/remote/#webrtc) und ohne direkten Weg, über das Relay.
@@ -30,4 +30,4 @@ Teilen setzt voraus, dass dein Server mit **camera.ui Cloud** verbunden ([Einste
 
 ## Freigaben verwalten
 
-Der **Freigaben**-Tab einer Kamera listet ihre aktiven Share-Links: Bezeichnung, geteilte Quelle, Erstellzeitpunkt, Ablauf und wie viele Zuschauer gerade zusehen, gemessen am Limit. Der Link lässt sich erneut kopieren, der Zugangscode nicht mehr abrufen. Wähle **Widerrufen**, um eine Freigabe sofort zu beenden: Wer gerade zusieht, wird getrennt und sieht **Dieser Share-Link ist abgelaufen**. Eine abgelaufene Freigabe endet genauso.
+Der **Freigaben**-Tab einer Kamera listet ihre aktiven Share-Links: Bezeichnung, geteilte Quelle, Erstellzeitpunkt, Ablauf und wie viele Zuschauer gerade zusehen, gemessen am Limit. Der Link lässt sich erneut kopieren, der Zugangscode nicht mehr abrufen. Wähle **Widerrufen**, um eine Freigabe sofort zu beenden: Wer gerade zusieht, wird getrennt und sieht **Dieser Link ist abgelaufen**. Eine abgelaufene Freigabe endet genauso.

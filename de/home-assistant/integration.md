@@ -43,7 +43,7 @@ Die Einrichtung prüft den Token gegen den Server: ein abgelehnter Token ergibt 
 
 Die Integration legt **ein Home Assistant Gerät pro Kamera** an und hält die Liste aktuell. Sie liest die Kameraliste alle 60 Sekunden neu, und eine Kamera, die du in camera.ui entfernst, wird automatisch aus Home Assistant entfernt.
 
-Legt Home Assistant das Gerät einer Kamera oder eines Sensors mit Raum an, kommt es in den Bereich mit diesem Namen, den Home Assistant bei Bedarf anlegt. Geräte, die es schon gibt, behalten ihren Bereich oder bleiben ohne. Der Raum Default bleibt außen vor.
+Legt Home Assistant das Gerät einer Kamera oder eines Sensors mit Raum an, kommt es in den Bereich mit diesem Namen, den Home Assistant bei Bedarf anlegt. Geräte, die es schon gibt, behalten ihren Bereich oder bleiben ohne. Der Raum **Standard** bleibt außen vor.
 
 ### Kameras
 
@@ -146,9 +146,9 @@ action:
 
 Jedes Kameragerät bietet drei Trigger im Automatisierungs-Editor, passend zu den Zuständen `start`, `end` und `recognized` des [Event-Bus](#der-event-bus):
 
-- **Detection started.** Eine Erkennung hat an der Kamera begonnen.
-- **Detection ended.** Die Erkennung ist beendet.
-- **Object recognized.** Ein Gesicht, Kennzeichen oder eine Klassifizierung wurde während einer Erkennung erkannt.
+- **Erkennung gestartet.** Eine Erkennung hat an der Kamera begonnen.
+- **Erkennung beendet.** Die Erkennung ist beendet.
+- **Erkennung (Gesicht/Kennzeichen).** Ein Gesicht, Kennzeichen oder eine Klassifizierung wurde während einer Erkennung erkannt.
 
 Für ein neues Objekt-Label während einer Erkennung (`object`) gibt es keinen Geräte-Trigger, nutze dafür den Event-Bus.
 
@@ -218,7 +218,7 @@ Die Einrichtung fügt der Home Assistant Seitenleiste einen **camera.ui**-Eintra
 
 ## Dashboard-Karten
 
-Drei Karten kommen mit der Integration und melden sich selbst an: eine Kamera, eine Camview-Ansicht und ein Streifen mit den letzten Ereignissen. Ihre Optionen stehen unter [Dashboard-Karten](/de/home-assistant/card).
+Vier Karten kommen mit der Integration und melden sich selbst an: eine Kamera, eine Camview-Ansicht, ein Streifen mit den letzten Ereignissen und ein Sensor. Ihre Optionen stehen unter [Dashboard-Karten](/de/home-assistant/card).
 
 ### Kartenzugriff
 

@@ -74,5 +74,5 @@ Extra machines can join as **workers**. A worker decodes some cameras, or runs a
 From outside your network you can use camera.ui Cloud, a Cloudflare tunnel, a custom domain or port-forwarding. All are optional. See [Remote access](/remote/).
 
 [^detect]: Detection needs a detection plugin that matches your hardware (CoreML, ONNX, OpenVINO, NCNN, or an edge accelerator like Coral or Hailo). See [Detection & AI](/detection/).
-[^license]: An active camera.ui subscription covers recording (NVR) and the features built on it, such as playback, export, face recognition, semantic search, and AI descriptions, plus push notifications. Live view and real-time detection are free.
+[^license]: An active camera.ui subscription covers recording (NVR) and the features built on it, such as playback, export, face recognition, semantic search, and AI descriptions, plus push notifications. Live view, real-time detection and [a few important pushes](/notifications/#push-without-a-subscription) are free.
 [^cloud-optional]: camera.ui Cloud is optional. On your own network the apps connect to your server directly. See [Reaching it from outside](#reaching-it-from-outside).

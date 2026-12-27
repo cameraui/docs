@@ -40,5 +40,5 @@ Ein Server verbindet sich mit deinen Kameras, nimmt auf, führt die Erkennung au
 - **[Aufnahmen (NVR)](/de/recording/)** — 24/7- und Ereignis-Aufnahme konfigurieren
 - **[Erkennung & KI](/de/detection/)** — Bewegungs- und Objekterkennung einrichten
 
-[^license]: Ein aktives camera.ui-Abo deckt Aufnahmen (NVR) und die darauf aufbauenden Funktionen ab, etwa Wiedergabe, Export, Gesichtserkennung, semantische Suche und KI-Beschreibungen, dazu Push-Benachrichtigungen. Live-Ansicht und Echtzeit-Erkennung sind kostenlos.
+[^license]: Ein aktives camera.ui-Abo deckt Aufnahmen (NVR) und die darauf aufbauenden Funktionen ab, etwa Wiedergabe, Export, Gesichtserkennung, semantische Suche und KI-Beschreibungen, dazu Push-Benachrichtigungen. Live-Ansicht, Echtzeit-Erkennung und [wenige wichtige Pushes](/de/notifications/#push-ohne-abo) sind kostenlos.
 [^smarthome]: Unterstützung für Google Home und Alexa ist geplant.

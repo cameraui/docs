@@ -50,7 +50,7 @@ Eine mit deinem camera.ui-Konto angemeldete App erhält Push-Benachrichtigungen 
 
 ## App-Sperre
 
-Die **App-Sperre mit Face ID / Fingerabdruck** unter **Konto** in der Serverliste der App verlangt bei jedem Start eine biometrische Prüfung (ersatzweise den Geräte-Passcode), und erneut nach ein paar Minuten im Hintergrund. Kurzes Wegwechseln fragt nicht neu. Sie ist unabhängig von der biometrischen Anmeldung.
+Die **App-Sperre mit Face ID oder Fingerabdruck** unter **Konto** in der Serverliste der App verlangt bei jedem Start eine biometrische Prüfung (ersatzweise den Geräte-Passcode), und erneut nach ein paar Minuten im Hintergrund. Kurzes Wegwechseln fragt nicht neu. Sie ist unabhängig von der biometrischen Anmeldung.
 
 ## Zurück wischen
 
@@ -68,5 +68,5 @@ Die Apps aktualisieren sich über den App Store und Google Play, dazu kommen Ove
 
 Ist der Server oder sein NVR-Plugin älter, als die App braucht, zeigt sie **Update empfohlen** mit der nötigen und der installierten Version. Server und Plugin aktualisierst du auf der [Updates-Seite](/de/install/updating#die-updates-seite). **Verstanden** blendet den Hinweis für diese Versionen aus.
 
-[^license]: Ein aktives camera.ui-Abo deckt Aufnahmen (NVR) und die darauf aufbauenden Funktionen ab, etwa Wiedergabe, Export, Gesichtserkennung, semantische Suche und KI-Beschreibungen, dazu Push-Benachrichtigungen. Live-Ansicht und Echtzeit-Erkennung sind kostenlos.
+[^license]: Ein aktives camera.ui-Abo deckt Aufnahmen (NVR) und die darauf aufbauenden Funktionen ab, etwa Wiedergabe, Export, Gesichtserkennung, semantische Suche und KI-Beschreibungen, dazu Push-Benachrichtigungen. Live-Ansicht, Echtzeit-Erkennung und [wenige wichtige Pushes](/de/notifications/#push-ohne-abo) sind kostenlos.
 [^androidbeta]: Für Beta-Builds aktivierst du in der App unter **Einstellungen → System** die Option **Beta-Updates**.

@@ -73,7 +73,7 @@ See **[Import from Home Assistant](/home-assistant/import)** for setup.
 
 ## The dashboard cards
 
-Three cards put a camera, a camview view or the recent events on your dashboards, and a click opens the camera.ui dialog with the timeline. The integration registers them.
+Four cards put a camera, a camview view, the recent events or a sensor on your dashboards. A click on a camera or an event opens the camera.ui dialog with the timeline. The integration registers them.
 
 See **[Dashboard cards](/home-assistant/card)** for the options.
 

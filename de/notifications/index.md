@@ -36,7 +36,8 @@ Push aufs Handy braucht alles davon. Fehlt eines, landen Alarme nur in der In-Ap
 
 1. **Die native App.** Push aufs Handy geht an die [Mobile-App](/de/install/mobile) aus dem App Store oder Play Store. Ein Browser oder die Web-App (PWA) nutzt stattdessen [Push im Browser](#push-im-browser).
 2. **camera.ui Cloud.** Push wird über [camera.ui Cloud](/de/remote/cloud) zugestellt, der Server braucht sie also aktiviert und mit deinem Konto [gekoppelt](/de/remote/pairing). Die App öffnet den Server über dieses Konto, ein mit [Direkt verbinden](/de/install/mobile#direkt) hinzugefügter Server bekommt keinen Push. Ohne Abo kommen nur [wenige wichtige Alarme](#push-ohne-abo) aufs Handy.
-3. **Eingeschaltet.** Öffne in der App **Einstellungen → Benachrichtigungen** und schalte den Hauptschalter ein. Sobald die App Benachrichtigungen senden darf, meldet sich das Handy von selbst beim Server für Push an. Hast du das Handy aus der Geräteliste entfernt, tippe auf **Dieses Gerät synchronisieren**, um wieder Push zu bekommen.
+3. **Der NVR angemeldet.** Die Pushes verschickt das NVR-Plugin. Öffne **Einstellungen → Aufnahmen** und melde dich in der Karte **Lizenz & Cloud** mit deinem camera.ui-Konto an, auch ohne Abo.
+4. **Eingeschaltet.** Öffne in der App **Einstellungen → Benachrichtigungen** und schalte den Hauptschalter ein. Sobald die App Benachrichtigungen senden darf, meldet sich das Handy von selbst beim Server für Push an. Hast du das Handy aus der Geräteliste entfernt, tippe auf **Dieses Gerät synchronisieren**, um wieder Push zu bekommen.
 
 **Push endet mit der Anmeldung.** Meldest du dich in der App ab oder endet ihre Sitzung anderswo über **Andere Geräte abmelden** oder ein neues Passwort, bekommt dieses Handy keinen Push mehr von diesem Server, bis du dich wieder anmeldest.
 

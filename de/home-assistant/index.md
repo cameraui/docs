@@ -73,7 +73,7 @@ Siehe **[Import aus Home Assistant](/de/home-assistant/import)** für die Einric
 
 ## Die Dashboard-Karten
 
-Drei Karten bringen eine Kamera, eine Camview-Ansicht oder die letzten Ereignisse auf deine Dashboards, ein Klick öffnet den camera.ui-Dialog mit der Zeitleiste. Die Integration meldet sie an.
+Vier Karten bringen eine Kamera, eine Camview-Ansicht, die letzten Ereignisse oder einen Sensor auf deine Dashboards. Ein Klick auf eine Kamera oder ein Ereignis öffnet den camera.ui-Dialog mit der Zeitleiste. Die Integration meldet sie an.
 
 Siehe **[Dashboard-Karten](/de/home-assistant/card)** für die Optionen.
 

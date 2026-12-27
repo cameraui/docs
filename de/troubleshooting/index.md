@@ -8,7 +8,7 @@ Die häufigsten Probleme und wo du nachsiehst. Die **[Logs](/de/admin/logs)** ze
 
 ## Eine Kamera verbindet sich nicht
 
-- Prüfe die **[Quellen](/de/cameras/settings)** der Kamera. Der Sources-Tab zeigt für jeden Stream den Live-Status, die erkannten Codecs und die URL.
+- Prüfe die **[Quellen](/de/cameras/settings)** der Kamera. Der Tab **Quellen** zeigt für jeden Stream den Live-Status, die erkannten Codecs und die URL.
 - Stelle sicher, dass **Stream-URL und Zugangsdaten** stimmen. Teste die RTSP-URL in einem Player wie VLC, um die Kamera selbst auszuschließen.
 - Bestätige, dass die Kamera im **selben Netzwerk** wie der Server ist oder von ihm erreichbar.
 - Prüfe bei Marken- oder Discovery-basierten Kameras das passende **[Protokoll](/de/cameras/protocols)** oder [Plugin](/de/plugins/).
@@ -16,7 +16,7 @@ Die häufigsten Probleme und wo du nachsiehst. Die **[Logs](/de/admin/logs)** ze
 ## Live-Ansicht ist schwarz oder spielt nicht
 
 - Ein roter Kreis oben rechts im Player heißt, die Live-Ansicht ist nicht verfügbar. Fahr mit der Maus darüber oder tippe darauf, dann siehst du den Grund, den die Streaming-Engine gemeldet hat.
-- Prüfe den **Codec** der Quelle im Sources-Tab; sehr ungewöhnliche Codecs brauchen eventuell Transcoding.
+- Prüfe den **Codec** der Quelle im Tab **Quellen**; sehr ungewöhnliche Codecs brauchen eventuell Transcoding.
 - Probiere einen anderen **Streaming-Modus** in den [Interface-Einstellungen](/de/cameras/settings) der Kamera.
 - Aktiviere **[Hot-Modus und Vorladen](/de/cameras/add-camera#quellen-optionen)** für die Quelle, für schnelleres, zuverlässigeres Öffnen.
 
@@ -35,7 +35,7 @@ Das OpenVINO-Plugin loggt `libOpenCL.so.1: cannot open shared object file`, wenn
 
 - Prüfe die **[Benachrichtigungseinstellungen](/de/notifications/)** auf dem Gerät: Hauptschalter, Ruhezeiten und ob das Gerät registriert ist.
 - Prüfe die Benachrichtigungseinstellungen der **Kamera**: welche Objekte, Geräusche und Sensoren sie meldet.
-- Für **Push aufs Handy** brauchst du die native [Mobile-App](/de/install/mobile) (ein Browser bekommt keinen Push), eingerichtete [camera.ui Cloud](/de/remote/cloud) und eingeschaltete Benachrichtigungen unter **Einstellungen → Benachrichtigungen**. Ist Push verstummt, zeigt die App meist einen Hinweis mit einem **Beheben**-Button, der das Handy wieder einrichtet. Eine veraltete App bekommt keinen Push: aktualisiere sie und öffne sie einmal. Siehe [Push aufs Handy bekommen](/de/notifications/#push-aufs-handy-bekommen).
+- Für **Push aufs Handy** brauchst du die native [Mobile-App](/de/install/mobile), eingerichtete [camera.ui Cloud](/de/remote/cloud), den unter **Einstellungen → Aufnahmen** angemeldeten NVR und eingeschaltete Benachrichtigungen unter **Einstellungen → Benachrichtigungen**. Ein Browser nutzt stattdessen [Push im Browser](/de/notifications/#push-im-browser). Ist Push verstummt, zeigt die App meist einen Hinweis mit einem **Beheben**-Button, der das Handy wieder einrichtet. Eine veraltete App bekommt keinen Push: aktualisiere sie und öffne sie einmal. Siehe [Push aufs Handy bekommen](/de/notifications/#push-aufs-handy-bekommen).
 
 ## Aufnahme funktioniert nicht
 

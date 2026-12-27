@@ -46,7 +46,7 @@ If a camera is offline or slow to answer, the card keeps the last picture it had
 
 The badge in the top right corner of a card shows how old its picture is, counting up every second.
 
-It reads `now` for the first second, then seconds (`14s`), minutes (`3min`), hours (`2h`), days (`5d`), months (`2m`), and years (`1y`).
+It reads `now` for the first second, then the age, for example `45 sec`, `5 min`, `12 hr` or `6 days`.
 
 The badge resets with every new picture, and a small spinner next to the age shows the update. While a card is open it stays around the interval on **Regularly** and around the age you set on **When viewed**. A badge climbing well past that means the camera is not delivering, usually because it is unreachable. On **Only on request** a high value is normal until the next picture is taken.[^badge]
 

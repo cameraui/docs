@@ -20,7 +20,7 @@ Select **Create**. camera.ui gives you a **Share link** and an **Access code**. 
 
 The viewer page starts with the sound off. The recipient can turn it on, and on cameras with two-way audio, use the microphone button to talk back.
 
-In the background the viewer page stops the stream and starts it again on return, unless it plays in picture-in-picture. After a dropped connection it reconnects by itself. Someone over the **Max viewers** limit sees **Maximum number of viewers reached**, and the page keeps trying until a seat is free.
+In the background the viewer page stops the stream and starts it again on return, unless it plays in picture-in-picture. After a dropped connection it reconnects by itself. Someone over the **Max viewers** limit sees **Too many people are watching right now**, and the page keeps trying until a seat is free.
 
 ::: tip Requires camera.ui Cloud
 Sharing needs your server connected to **camera.ui Cloud** ([Settings → Remote access](/remote/cloud)) and online. The cloud hosts the link and helps the viewer find your server. The video travels **end-to-end encrypted** between the viewer and your server, directly or, with the [relay](/remote/#webrtc) switched on and no direct path, through the relay.
@@ -30,4 +30,4 @@ Sharing needs your server connected to **camera.ui Cloud** ([Settings → Remote
 
 ## Managing shares
 
-A camera's **Shares** tab lists its active share links: the label, the shared source, when each was created, when it expires, and how many people are watching against the viewer limit. The link can be copied again, the access code can't be retrieved. Select **Revoke** to end a share immediately: everyone watching is cut off and sees **This share link has expired**. A share that runs out ends the same way.
+A camera's **Shares** tab lists its active share links: the label, the shared source, when each was created, when it expires, and how many people are watching against the viewer limit. The link can be copied again, the access code can't be retrieved. Select **Revoke** to end a share immediately: everyone watching is cut off and sees **This link has expired**. A share that runs out ends the same way.
