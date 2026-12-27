@@ -35,7 +35,7 @@ Auch eine [Automation](/de/automations/) kann Push ausschalten, für alle, eine 
 Push aufs Handy braucht alles davon. Fehlt eines, landen Alarme nur in der In-App-Glocke:
 
 1. **Die native App.** Push aufs Handy geht an die [Mobile-App](/de/install/mobile) aus dem App Store oder Play Store. Ein Browser oder die Web-App (PWA) nutzt stattdessen [Push im Browser](#push-im-browser).
-2. **camera.ui Cloud.** Push wird über [camera.ui Cloud](/de/remote/cloud) zugestellt, der Server braucht sie also aktiviert und mit deinem Konto [gekoppelt](/de/remote/pairing). Die App öffnet den Server über dieses Konto, ein mit [Direkt verbinden](/de/install/mobile#direkt) hinzugefügter Server bekommt keinen Push. Außerdem ist ein aktives Abo nötig.
+2. **camera.ui Cloud.** Push wird über [camera.ui Cloud](/de/remote/cloud) zugestellt, der Server braucht sie also aktiviert und mit deinem Konto [gekoppelt](/de/remote/pairing). Die App öffnet den Server über dieses Konto, ein mit [Direkt verbinden](/de/install/mobile#direkt) hinzugefügter Server bekommt keinen Push. Ohne Abo kommen nur [wenige wichtige Alarme](#push-ohne-abo) aufs Handy.
 3. **Eingeschaltet.** Öffne in der App **Einstellungen → Benachrichtigungen** und schalte den Hauptschalter ein. Sobald die App Benachrichtigungen senden darf, meldet sich das Handy von selbst beim Server für Push an. Hast du das Handy aus der Geräteliste entfernt, tippe auf **Dieses Gerät synchronisieren**, um wieder Push zu bekommen.
 
 **Push endet mit der Anmeldung.** Meldest du dich in der App ab oder endet ihre Sitzung anderswo über **Andere Geräte abmelden** oder ein neues Passwort, bekommt dieses Handy keinen Push mehr von diesem Server, bis du dich wieder anmeldest.
@@ -43,6 +43,16 @@ Push aufs Handy braucht alles davon. Fehlt eines, landen Alarme nur in der In-Ap
 **Push repariert sich nach einer Neuinstallation selbst.** Neu installieren, App-Daten löschen oder ein neues Handy setzt den Push-Token zurück, und die App registriert sich im Hintergrund neu beim Server. Klappt das nicht (etwa weil die Benachrichtigungs-Berechtigung aus ist), erscheint auf jedem Bildschirm ein Hinweis **Push-Nachrichten kommen nicht mehr an** mit einem **Beheben**-Button. **Erneut synchronisieren** unter **Einstellungen → Benachrichtigungen** tut dasselbe. Die Zeile **Dieses Gerät** verlangt nur dann eine Synchronisierung, wenn der Server dieses Handy wirklich nicht kennt.
 
 **Stummschalten aus dem Push.** Halte einen Kamera-Push gedrückt und wähle **Diese Kamera 1 Stunde stummschalten** oder **Alle Kameras 1 Stunde stummschalten**. Beides gilt für dieses Handy und den Server, von dem der Push kam, Alarme über camera.ui selbst kommen weiter an. Willst du die Knöpfe in den Pushes eines Servers nicht, schalte dort unter **Allgemein** in den [Benachrichtigungseinstellungen](#deine-benachrichtigungs-einstellungen) **Stumm-Knöpfe** aus.
+
+### Push ohne Abo
+
+Diese Alarme kommen auch ohne Abo aufs Handy, alles andere bleibt in der Glocke und im Browser:
+
+- **Gefahr zu Hause.** Ein [Sensor](#sensor-benachrichtigungen) für Rauch, Kohlenmonoxid, Gas, Hitze oder Wasser schlägt an.
+- **Fernzugriff.** Er ist ausgefallen oder wieder da, oder der Server muss neu mit der camera.ui Cloud verbunden werden.
+- **Aus der Cloud.** Neue Anmeldungen, geteilte Server und [ein Server, der offline ist](/de/remote/cloud#das-cloud-dashboard).
+
+Diese Alarme sind ein Zusatz und brauchen eine funktionierende Internetverbindung. Einen Rauchmelder mit eigener Sirene ersetzen sie nicht.
 
 ## Push im Browser
 
@@ -130,7 +140,7 @@ Der Alarm trägt Namen und Raum des Sensors, ein Tipp darauf öffnet den Verlauf
 
 **Kritische Alarme**, etwa ein Türklingel-Läuten oder ein Alarm, werden sofort zugestellt und ignorieren sowohl die Sperrzeit als auch die Ruhezeiten.
 
-[^license]: Push-Benachrichtigungen an die Mobile-Apps erfordern ein aktives camera.ui-Abo.
+[^license]: Push-Benachrichtigungen an die Mobile-Apps erfordern ein aktives camera.ui-Abo, bis auf [wenige wichtige Alarme](#push-ohne-abo).
 [^device]: Die Zeile **Dieses Gerät** und die Karte **Live-Bild bei Ereignissen** sind die Ausnahme. Sie betreffen nur das Handy, den Computer oder den Browser, an dem du gerade bist.
 [^popup]: Nur solange die App läuft. Unter Windows und Linux beendet Schließen des Fensters die App, außer [In den Tray schließen](/de/install/desktop#das-tray-symbol) ist an.
 [^admin]: Den Bereich mit den System-Benachrichtigungen sehen nur Admins.

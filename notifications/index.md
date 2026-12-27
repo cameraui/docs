@@ -35,7 +35,7 @@ An [automation](/automations/) can turn push off too, for everyone, one camera o
 Phone push needs all of these. If one is missing, alerts only land in the in-app bell:
 
 1. **The native app.** Push to a phone goes to the [mobile app](/install/mobile) from the App Store or Play Store. A browser or the web app (PWA) uses [push in the browser](#push-in-the-browser) instead.
-2. **camera.ui Cloud.** Push is delivered through [camera.ui Cloud](/remote/cloud), so the server needs it enabled and [paired](/remote/pairing) to your account. The app opens the server through that account, a server added with [Connect directly](/install/mobile#directly) gets no push. It also needs an active subscription.
+2. **camera.ui Cloud.** Push is delivered through [camera.ui Cloud](/remote/cloud), so the server needs it enabled and [paired](/remote/pairing) to your account. The app opens the server through that account, a server added with [Connect directly](/install/mobile#directly) gets no push. Without a subscription only [a few important alerts](#push-without-a-subscription) reach the phone.
 3. **Turned on.** In the app, open **Settings → Notifications** and turn the master switch on. Once the app may send notifications, the phone signs up for push with the server by itself. If you removed the phone from the device list, tap **Sync this device** to get push again.
 
 **Push ends with the sign-in.** When you sign out of the app, or its session ends elsewhere through **Sign out other devices** or a new password, that phone gets no push from this server until you sign in again.
@@ -43,6 +43,16 @@ Phone push needs all of these. If one is missing, alerts only land in the in-app
 **Push repairs itself after a reinstall.** Reinstalling the app, clearing its data or a new phone resets the push token, and the app re-registers with the server in the background. If it can't (the phone's notification permission is off, say), a **Push notifications stopped working** note with a **Fix** button appears on any screen. **Re-sync** in **Settings → Notifications** does the same. The **This device** row only asks for a sync when the server really doesn't know this phone.
 
 **Mute from the push.** Press and hold a camera push and pick **Mute this camera for 1 hour** or **Mute all cameras for 1 hour**. Both apply to this phone and to the server the push came from, and alerts about camera.ui itself still come through. To drop the buttons from one server's pushes, turn off **Mute buttons** under **General** in its [notification settings](#your-notification-settings).
+
+### Push without a subscription
+
+These reach your phone without a subscription too, everything else stays in the bell and in the browser:
+
+- **Danger at home.** A smoke, carbon monoxide, gas, heat or water [sensor](#sensor-notifications) that goes off.
+- **Remote access.** It is down or back, or the server has to be connected to camera.ui Cloud again.
+- **From the cloud.** New sign-ins, shared servers and [a server that is offline](/remote/cloud#the-cloud-dashboard).
+
+These alerts are an extra and need a working internet connection. They don't replace a smoke detector with its own siren.
 
 ## Push in the browser
 
@@ -130,7 +140,7 @@ The alert carries the sensor's name and room, and tapping it opens the sensor's 
 
 **Critical alerts**, like a doorbell ring or an alarm, are delivered immediately and ignore both the cooldown and quiet hours.
 
-[^license]: Push notifications to the mobile apps require an active camera.ui subscription.
+[^license]: Push notifications to the mobile apps require an active camera.ui subscription, except for [a few important alerts](#push-without-a-subscription).
 [^device]: The **This device** row and the **Live View on Events** card are the exception. They only affect the phone, computer or browser you are on.
 [^popup]: Only while the app runs. On Windows and Linux, closing the window quits the app unless [Close to tray](/install/desktop#the-tray-icon) is on.
 [^admin]: Only admins see the system notifications section.
