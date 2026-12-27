@@ -58,7 +58,7 @@ Abmelden schaltet Push für diesen Browser aus. Das gilt auch, wenn seine Sitzun
 
 ## Push bleibt privat
 
-Alarme werden Ende-zu-Ende-verschlüsselt, bevor sie deinen Server verlassen. camera.ui Cloud, Google und Apple leiten sie nur weiter und können sie nicht lesen. Bilder und Clips, auch mit **Video in Push**, lädt dein Handy direkt von deinem Server, die Cloud sieht also nie ein Bild.
+Alarme werden Ende-zu-Ende-verschlüsselt, bevor sie deinen Server verlassen. camera.ui Cloud, Google und Apple leiten sie nur weiter und können sie nicht lesen. Hinweise, die camera.ui Cloud selbst schickt, sind nicht so verschlüsselt: eine neue Anmeldung, ein geteilter Server oder [ein Server, der offline ist](/de/remote/cloud#das-cloud-dashboard). Bilder und Clips, auch mit **Video in Push**, lädt dein Handy direkt von deinem Server, die Cloud sieht also nie ein Bild.
 
 ## Deine Benachrichtigungs-Einstellungen
 

@@ -58,7 +58,7 @@ Signing out turns push off for that browser. The same happens when its session e
 
 ## Push stays private
 
-Alerts are end-to-end encrypted before they leave your server. camera.ui Cloud, Google and Apple only forward them and cannot read them. Your phone loads pictures and clips, also with **Video in Push**, straight from your own server, so the cloud never sees a frame.
+Alerts are end-to-end encrypted before they leave your server. camera.ui Cloud, Google and Apple only forward them and cannot read them. Alerts that camera.ui Cloud sends itself are not encrypted this way: a new sign-in, a shared server or [a server that is offline](/remote/cloud#the-cloud-dashboard). Your phone loads pictures and clips, also with **Video in Push**, straight from your own server, so the cloud never sees a frame.
 
 ## Your notification settings
 

@@ -34,6 +34,8 @@ Das Dashboard listet deine registrierten Server beim Namen, dort wählst du eine
 
 Ein Server mit ausgeschaltetem Cloud-Zugriff steht in der Liste, lässt sich aber nicht öffnen: schalte **Aktiviert** in seiner **Cloud**-Karte ein. Ein Server, der länger offline ist, zeigt, wann er zuletzt online war.
 
+Verliert einer deiner eigenen Server länger als zehn Minuten die Verbindung zur Cloud, etwa nach einem Stromausfall, bekommen deine Handys einen Push und einen weiteren, sobald er wieder da ist. **Offline-Meldung ausschalten** im Menü neben dem Server stellt das ab, **Offline-Meldung einschalten** wieder an. Bei der Desktop-App ist die Meldung standardmäßig aus, weil der Server dort fehlt, sobald der Computer schläft. Sie kommt nur für Server mit eingeschaltetem Cloud-Zugriff.
+
 **Entfernen** im Menü neben einem Server nimmt ihn aus deinem Konto, auch wenn du den Server selbst nicht mehr erreichst. Damit wird sein Platz in deinem Tarif frei, und ein neuer Server, der bei **Server-Limit deines Tarifs erreicht** hängen geblieben ist, lässt sich danach verbinden. Bei einem mit dir geteilten Server beendet das nur deinen eigenen Zugriff.
 
 ## Ausschalten
