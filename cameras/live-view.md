@@ -13,10 +13,10 @@ Open any camera to watch it live.
 - **Play / pause** the live stream.
 - **Mute / unmute** for cameras with audio.
 - **Two-way audio** to speak through the camera (see below).
-- **Fullscreen** and **Picture-in-Picture** to pop the video into a floating window. In fullscreen the dots in the control bar switch **Shortcuts**, the **Timeline** over the video and the **PiP source** overlay. The timeline sits at the bottom of the screen, and below the picture where there is room, on a phone held upright or with a very wide camera. Where it covers the picture, the control bar moves to the top.
-- **Digital zoom** by scrolling or pinching, up to 5×, with a minimap. Drag to pan when zoomed in. In fullscreen the picture grows into the free part of the screen, and the controls come back when you zoom out. The crop holds while you scrub the timeline, until you double-click the picture or zoom back out.
+- **Fullscreen** and **Picture-in-Picture** to pop the video into a floating window. In fullscreen the dots in the control bar switch **Shortcuts**, the **Timeline** over the video and the **PiP source** overlay. The timeline sits at the bottom of the screen, and below the picture where there is room, on a phone held upright or with a very wide camera. Where it covers the picture, the control bar moves to the top. On a touch screen a swipe down closes fullscreen.
+- **Digital zoom** by scrolling or pinching, up to 5×, with a minimap. Drag to pan when zoomed in. In fullscreen the zoomed picture fills the screen, on a phone up to the edges beside the notch, and the controls come back when you zoom out. The crop holds while you scrub the timeline, until you double-click the picture or zoom back out.
 - **Quality** switches the source resolution (**High**, **Mid**, or **Low resolution**).
-- **Open camera** opens the full camera page with recordings and the timeline.
+- **Open camera** opens the full camera page with recordings and the timeline. In fullscreen it is in the dots menu.
 
 On a touch screen a tap shows the controls, they hide again a few seconds after your last touch.
 

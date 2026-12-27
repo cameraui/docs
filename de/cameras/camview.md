@@ -86,7 +86,7 @@ Klicke auf eine Kachel, um sie auf die ganze Ansicht zu vergrößern, und klicke
 
 Auf dem Handy stehen die Kacheln in einer Spalte und sind schon so breit wie der Bildschirm. Dort öffnet der zweite Tipp deshalb die Kameraseite, mit Zeitleiste, Zoom und Steuerung. Quer gehalten zeigt das Handy das Raster, und eine Kachel vergrößert sich wie oben beschrieben.
 
-Der Vollbild-Button in der Steuerleiste einer Kachel zeigt diese Kamera allein. Dort bieten die Punkte in der Steuerleiste zusätzlich **Shortcuts** und eine **Zeitleiste** für diese Kamera. Spielst du dort Aufnahmen ab, übernehmen die anderen Kameras beim Verlassen des Vollbilds denselben Zeitpunkt.
+Der Vollbild-Button in der Steuerleiste einer Kachel zeigt diese Kamera allein. Dort bieten die Punkte in der Steuerleiste zusätzlich **Shortcuts**, eine **Zeitleiste** für diese Kamera und **Kamera öffnen**. Spielst du dort Aufnahmen ab, übernehmen die anderen Kameras beim Verlassen des Vollbilds denselben Zeitpunkt.
 
 ## Wiedergabe über das ganze Raster
 
