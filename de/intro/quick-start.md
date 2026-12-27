@@ -15,7 +15,7 @@ Die Desktop-App öffnet camera.ui von selbst. Sonst öffne `https://<server-ip>:
 
 ## 2. Anmelden
 
-Melde dich von einem Gerät in deinem eigenen Netz mit `admin` / `admin` an. Der Einrichtungs-Assistent fragt nach Theme und Sprache, dann nach deinem eigenen Benutzernamen und Passwort, die das Standard-Konto ersetzen. Danach meldest du dich mit dem neuen Konto an. Siehe [Erste Schritte](/de/intro/getting-started).
+Melde dich von einem Gerät in deinem eigenen Netz mit `admin` / `admin` an. Der Einrichtungs-Assistent fragt nach Design und Sprache, dann nach deinem eigenen Benutzernamen und Passwort, die das Standard-Konto ersetzen. Danach meldest du dich mit dem neuen Konto an. Siehe [Erste Schritte](/de/intro/getting-started).
 
 ## 3. Kamera hinzufügen
 
@@ -34,7 +34,7 @@ Die übrigen Optionen stehen unter [Objekterkennung & KI-Backends](/de/detection
 
 Aufnahmen und die mobilen Apps laufen über ein camera.ui-Konto, das du unter [cloud.cameraui.com](https://cloud.cameraui.com/) anlegst.
 
-1. **Einstellungen → Remote Zugriff → Server registrieren**, dann anmelden. Danach bietet der Server an, den Cloud-Zugriff einzuschalten, den die [mobilen Apps](/de/remote/pairing) brauchen.
+1. **Einstellungen → Fernzugriff → Server registrieren**, dann anmelden. Danach bietet der Server an, den Cloud-Zugriff einzuschalten, den die [mobilen Apps](/de/remote/pairing) brauchen.
 2. **Einstellungen → Aufnahmen**, Karte **Lizenz & Cloud**: auf das Cloud-Icon klicken und anmelden. Die Lizenz aktiviert sich von selbst.
 
 Siehe [Aufnahmen aktivieren](/de/recording/#aufnahmen-aktivieren).
@@ -45,7 +45,7 @@ Siehe [Aufnahmen aktivieren](/de/recording/#aufnahmen-aktivieren).
 
 ## 7. Aufnahme prüfen
 
-Mit aktiver Lizenz nimmt jede Kamera rund um die Uhr in allen Stream-Qualitäten auf, solange dein Tarif einen freien Kamera-Slot hat. Soll nur bei Ereignissen aufgenommen werden, stell die Kamera in ihren Aufnahme-Einstellungen auf **Event**. Siehe [Aufnahme-Modi](/de/recording/#aufnahme-modi).
+Mit aktiver Lizenz nimmt jede Kamera rund um die Uhr in allen Stream-Qualitäten auf, solange dein Tarif einen freien Kamera-Slot hat. Soll nur bei Ereignissen aufgenommen werden, stell die Kamera in ihren Aufnahme-Einstellungen auf **Ereignis**. Siehe [Aufnahmemodi](/de/recording/#aufnahmemodi).
 
 ## Nächste Schritte
 

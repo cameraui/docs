@@ -4,17 +4,17 @@ title: Sign-in through a proxy
 
 # Sign-in through a proxy
 
-Behind Authelia, Authentik, oauth2-proxy or another login proxy, camera.ui can take over the user the proxy signed in and skip its own login form. The proxy names the user in a header, and camera.ui signs in the account with exactly that username, capitals included. It creates no accounts: everyone the proxy lets through needs an account in **Settings → [Users](/admin/users)**.
+Behind Authelia, Authentik, oauth2-proxy or another login proxy, camera.ui can take over the user the proxy signed in and skip its own sign-in form. The proxy names the user in a header, and camera.ui signs in the account with exactly that username, capitals included. It creates no accounts: everyone the proxy lets through needs an account in **Settings → [Users](/admin/users)**.
 
 ## Setup
 
-Under **Settings → Remote Access**, switch on **Enabled** in the **Sign-in through a proxy** card, fill in the fields and save:
+Under **Settings → Remote access**, switch on **Enabled** in the **Sign-in through a proxy** card, fill in the fields and save:
 
 - **Port.** The port the proxy connects to.
 - **Header.** The header with the username, `Remote-User` unless you change it.
 - **Proxy addresses.** Where the proxy connects from, as IP addresses or ranges like `10.0.0.0/24`.
 - **Secret.** At least 16 characters the proxy sends as `X-Proxy-Secret` on every request. A stored secret stays hidden, an empty field keeps it and the button next to it removes it.
-- **Logout page.** The proxy's logout page, see [Signing out](#signing-out).
+- **Sign-out page.** The proxy's sign-out page, see [Signing out](#signing-out).
 
 The port needs proxy addresses, a secret or both, and with both set a request has to pass both. camera.ui opens a separate plain HTTP port for the proxy, bound to the same address as the main port. Point the proxy at that port instead of the main port, `http://10.0.0.27:8082` for port 8082, with WebSockets and long timeouts as on [Reverse proxy](/remote/reverse-proxy). Only this port reads the header. Sent to the main port, the plain HTTP port or through camera.ui Cloud, it does nothing.
 
@@ -22,7 +22,7 @@ In Docker, environment variables can set the fields instead: `CAMERA_UI_PROXY_AU
 
 ## Which header
 
-| Proxy | Header | Logout page |
+| Proxy | Header | Sign-out page |
 |---|---|---|
 | Authelia | `Remote-User` | `https://auth.example.com/logout` |
 | Authentik | `X-authentik-username` | `https://nvr.example.com/outpost.goauthentik.io/sign_out` |
@@ -41,13 +41,13 @@ Whoever connects from a trusted address, or with the secret, can sign in as any 
 
 ## In the app
 
-The browser opens camera.ui signed in. All browsers of one user share one session, listed as **Reverse proxy** under **Logged in users**. A request without the header gets the normal login form. A page on another website that calls camera.ui, a dashboard say, is signed in only when that website is listed under **Allowed websites**, see [Other websites](/remote/reverse-proxy#other-websites).
+The browser opens camera.ui signed in. All browsers of one user share one session, listed as **Reverse proxy** under **Signed-in users**. A request without the header gets the normal sign-in form. A page on another website that calls camera.ui, a dashboard say, is signed in only when that website is listed under **Allowed websites**, see [Other websites](/remote/reverse-proxy#other-websites).
 
 If the proxy names a user camera.ui doesn't have, the browser shows an error instead of the app and the log names the username. Since camera.ui finds the account by its username, the account settings show the username but don't let you change it while you are signed in through the proxy. If an admin renames the account, change the name on the proxy side too.
 
 ## Signing out
 
-Without a **Logout page**, the menu has no **Logout**, since the proxy would sign you back in at once. With one, **Logout** ends the camera.ui session and opens that page, which ends the session at the proxy.
+Without a **Sign-out page**, the menu has no **Sign out**, since the proxy would sign you back in at once. With one, **Sign out** ends the camera.ui session and opens that page, which ends the session at the proxy.
 
 ## Next steps
 

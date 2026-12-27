@@ -24,7 +24,7 @@ Eine Lizenz läuft immer nur auf einer Installation eines Servers. Meldet sich e
 
 Mit aktiver Lizenz nehmen neue Kameras von selbst auf, solange ein Kamera-Slot frei ist: durchgehend, in allen Stream-Qualitäten. Eine Akku- oder Cloud-Kamera startet stattdessen in **Ad-hoc**, siehe [Betrieb](/de/cameras/add-camera#betrieb). Modus, Qualitäten und An/Aus stehen in den Aufnahme-Einstellungen der Kamera.
 
-Aufnehmen geht mit H.264, H.265 und MJPEG. Eine MJPEG-Kamera nimmt ihre Bilder so auf, wie sie sie sendet. Das braucht ein [Mehrfaches an Speicher](/de/recording/storage#grobe-dimensionierung) gegenüber H.264, und ein Bild, das breiter oder höher als 2040 Pixel ist, wird mittig auf 2040 beschnitten. Eine Kamera mit einem anderen Codec nimmt nichts auf, und ihre Timeline zeigt dazu einen Aufnahmefehler. Wie du eine solche Kamera auf dem Server transkodierst, steht unter [Live-Ansicht](/de/cameras/live-view#streaming-modi).
+Aufnehmen geht mit H.264, H.265 und MJPEG. Eine MJPEG-Kamera nimmt ihre Bilder so auf, wie sie sie sendet. Das braucht ein [Mehrfaches an Speicher](/de/recording/storage#grobe-dimensionierung) gegenüber H.264, und ein Bild, das breiter oder höher als 2040 Pixel ist, wird mittig auf 2040 beschnitten. Eine Kamera mit einem anderen Codec nimmt nichts auf, und ihre Zeitleiste zeigt dazu einen Aufnahmefehler. Wie du eine solche Kamera auf dem Server transkodierst, steht unter [Live-Ansicht](/de/cameras/live-view#streaming-modi).
 
 ### Kamera-Slots
 
@@ -40,19 +40,19 @@ Kündigen kannst du jederzeit in deinem Konto oder ohne Anmeldung unter [billing
 
 Ohne Internet läuft die Lizenz eine Weile weiter. Bevor etwas stoppt, zeigt **Einstellungen → Aufnahmen** das Datum, und Admins bekommen eine Benachrichtigung. Eine Verbindung zu cameraui.com bringt alles zurück, ein meist offline laufender Server sollte also ab und zu online gehen.
 
-## Aufnahme-Modi
+## Aufnahmemodi
 
-<Shot src="/img/recording/recording-modes.png" alt="Aufnahme-Modus-Einstellungen" />
+<Shot src="/img/recording/recording-modes.png" alt="Aufnahmemodus-Einstellungen" />
 
 Jede Kamera nimmt in einem von drei Modi auf, einstellbar in ihren Aufnahme-Einstellungen:
 
-- **Continuous.** Nimmt rund um die Uhr auf. Braucht am meisten Speicher.
-- **Event.** Nimmt nur auf, wenn etwas passiert (Bewegung, ein Objekt, ein Sensor). Ein **Pre-Buffer** behält ein paar Sekunden vor jedem Auslöser.
+- **Durchgehend.** Nimmt rund um die Uhr auf. Braucht am meisten Speicher.
+- **Ereignis.** Nimmt nur auf, wenn etwas passiert (Bewegung, ein Objekt, ein Sensor). Ein **Vorpuffer** behält ein paar Sekunden vor jedem Trigger.
 - **Ad-hoc.** Verbindet sich nur mit der Kamera, wenn ein Ereignis auslöst. Für Kameras, die keine Ereignisse mehr senden, während ein Stream offen ist, etwa manche Batterie-Kameras.
 
 ## Qualität
 
-Nimm eine oder mehrere Stream-Qualitäten auf: **high**, **mid**, **low**. Den Low-Stream mit aufzunehmen macht das Scrubben der [Timeline](/de/recording/timeline-playback) schnell.
+Nimm eine oder mehrere Stream-Qualitäten auf: **Hohe Auflösung**, **Mittlere Auflösung**, **Niedrige Auflösung**. Den Stream mit niedriger Auflösung mit aufzunehmen macht das Scrubben der [Zeitleiste](/de/recording/timeline-playback) schnell.
 
 ## Aufnahme auf Anfrage
 
@@ -63,7 +63,7 @@ Die Kamera braucht ihre Aufnahme an. Während sie aufnimmt, zeigt die Zeitleiste
 ## Weiter
 
 - **[Speicher & Aufbewahrung](/de/recording/storage)** — wo Aufnahmen liegen und wie lange sie behalten werden.
-- **[Timeline & Wiedergabe](/de/recording/timeline-playback)** — Material durchsehen.
+- **[Zeitleiste & Wiedergabe](/de/recording/timeline-playback)** — Material durchsehen.
 - **[Export & Download](/de/recording/export)** — einen Clip speichern.
 - **[Durchsuchen & Filter](/de/recording/browsing)** — vergangene Ereignisse finden.
 

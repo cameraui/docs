@@ -33,7 +33,7 @@ Andere Apps holen sich jeden Kamerastream über RTSP, standardmäßig auf Port 2
 
 ## WebRTC
 
-**Port** ist der Port, über den die Live-Ansicht per WebRTC verbindet, standardmäßig 2004. **Adressen** ergänzt Adressen mit Port, die die Apps zusätzlich probieren, etwa einen Hostnamen oder eine zweite IP. `stun:2004` ergänzt die öffentliche Adresse des Servers. **Relay über cameraui.com** und die **STUN-Server** und **TURN-Server** derselben Karte erklärt [Remote-Zugriff](/de/remote/#webrtc).
+**Port** ist der Port, über den die Live-Ansicht per WebRTC verbindet, standardmäßig 2004. **Adressen** ergänzt Adressen mit Port, die die Apps zusätzlich probieren, etwa einen Hostnamen oder eine zweite IP. `stun:2004` ergänzt die öffentliche Adresse des Servers. **Relay über cameraui.com** und die **STUN-Server** und **TURN-Server** derselben Karte erklärt [Fernzugriff](/de/remote/#webrtc).
 
 ## Weitere Ports
 

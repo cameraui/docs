@@ -23,9 +23,9 @@ Das Standardmodell antwortet überall, wo nichts anderes gewählt ist: in Gespr�
 
 **Deaktivieren** im selben Menü schaltet ein Modell aus, ohne es zu löschen, die Liste zeigt es dann ausgegraut und mit **Aus**. Bis es wieder aktiviert ist, antwortet überall das Standardmodell, wo es gewählt war: in Gesprächen, Profilen, geplanten Prompts, Textalarmen und für Plugins. Das Standardmodell selbst lässt sich nicht ausschalten, lege vorher ein anderes als Standard fest.
 
-Ein Modell lässt sich Admins vorbehalten: **Für Nutzer verfügbar** in seinem Dialog ausschalten, die Liste zeigt es dann als **Nur Admins**. Was Nutzer ausführen, läuft dann auf dem Standardmodell oder auf dem ersten Modell, das ihnen offensteht. Gibt es keins, gilt der Assistent für sie als nicht eingerichtet.
+Ein Modell lässt sich Admins vorbehalten: **Für Benutzer verfügbar** in seinem Dialog ausschalten, die Liste zeigt es dann als **Nur Admins**. Was Benutzer ausführen, läuft dann auf dem Standardmodell oder auf dem ersten Modell, das ihnen offensteht. Gibt es keins, gilt der Assistent für sie als nicht eingerichtet.
 
-**Bilder an das Modell senden** ist ein Schalter pro Modell. Eingeschaltet geht ein Schnappschuss, den der Assistent macht, oder ein Ereignisbild aus den Aufnahmen an das Modell, damit es beschreiben kann, was es sieht, bei einem Cloud-Anbieter verlässt das Bild damit deine Maschine. Im Chat werden die Bilder immer gezeigt, egal ob das Modell sie bekommt.
+**Bilder an das Modell senden** ist ein Schalter pro Modell. Eingeschaltet geht ein Snapshot, den der Assistent macht, oder ein Ereignisbild aus den Aufnahmen an das Modell, damit es beschreiben kann, was es sieht, bei einem Cloud-Anbieter verlässt das Bild damit deine Maschine. Im Chat werden die Bilder immer gezeigt, egal ob das Modell sie bekommt.
 
 ### Kleine Modelle und das Kontextfenster
 
@@ -35,10 +35,10 @@ Ein Modell lässt sich Admins vorbehalten: **Für Nutzer verfügbar** in seinem 
 
 ### Modelle ohne Werkzeuge oder Bilder
 
-Für den Nutzer wird nichts abgeschaltet: Jedes Modell lässt sich wählen, der Assistent passt sich an und sagt, was fehlt.
+Für den Benutzer wird nichts abgeschaltet: Jedes Modell lässt sich wählen, der Assistent passt sich an und sagt, was fehlt.
 
 - **Keine Werkzeuge.** Das Modell kann nur plaudern; Fragen zu Kameras, Aufnahmen oder Einstellungen bleiben unbeantwortet.
-- **Keine Bilder.** Schnappschüsse und Ereignisbilder erscheinen weiter im Chat, das Modell bekommt stattdessen den Text der Werkzeugergebnisse.
+- **Keine Bilder.** Snapshots und Ereignisbilder erscheinen weiter im Chat, das Modell bekommt stattdessen den Text der Werkzeugergebnisse.
 
 Manche Modelle bestehen beide Tests und rufen Werkzeuge trotzdem unzuverlässig auf, etwa mit erfundenen Ids. Kommen Antworten leer oder falsch zurück, probiere ein größeres Modell.
 
@@ -50,16 +50,16 @@ Plugins können deine Modelle ebenfalls nutzen, das NVR-Plugin für [Ereignisbes
 
 **Nachdenken** legt fest, wie lange das Modell überlegt, bevor es antwortet. *Modellstandard* schickt nichts mit und überlässt es dem Anbieter, *Aus* bittet um eine direkte Antwort, *Kurz* und *Gründlich* fordern kurzes oder langes Überlegen. Die Einstellung wird auf das abgebildet, was der jeweilige Anbieter anbietet, und ein Modell ohne Reasoning ignoriert sie. Teilt das Modell sein Überlegen mit, zeigt die Antwort einen ausklappbaren Block **Denkt nach**.
 
-Unter jeder Antwort steht eine kleine Zeile mit den gesendeten und empfangenen Tokens, der Dauer, der Ausgabegeschwindigkeit und, bei einem Modell mit bekanntem Listenpreis, geschätzten Kosten. **Verbrauch** summiert das pro Nutzer oder Plugin, Modell und Monat: Chats, geplante Prompts, Suchen in **Aufnahmen** und den kurzen Aufruf, der Fakten zum Merken heraussucht. Die Schätzung nutzt öffentliche Listenpreise und die Tokens, die der Anbieter gemeldet hat; es zählt die Rechnung deines Anbieters. Sie kennt OpenAI, Anthropic, Gemini, OpenRouter und die Cloud-Modelle von Ollama, dazu Mistral, DeepSeek, xAI, Groq, Z.ai und Qwen, wenn du sie als OpenAI-kompatiblen Server verbindest. Für ein unbekanntes Modell, oder wenn du einen anderen Tarif hast, trägst du im Modell-Dialog einen eigenen **Preis pro 1 Million Tokens** ein. Er gilt ab der nächsten Antwort. **Zurücksetzen** unter der Tabelle löscht den erfassten Verbrauch aller Nutzer und Plugins.
+Unter jeder Antwort steht eine kleine Zeile mit den gesendeten und empfangenen Tokens, der Dauer, der Ausgabegeschwindigkeit und, bei einem Modell mit bekanntem Listenpreis, geschätzten Kosten. **Verbrauch** summiert das pro Benutzer oder Plugin, Modell und Monat: Chats, geplante Prompts, Suchen in **Aufnahmen** und den kurzen Aufruf, der Fakten zum Merken heraussucht. Die Schätzung nutzt öffentliche Listenpreise und die Tokens, die der Anbieter gemeldet hat; es zählt die Rechnung deines Anbieters. Sie kennt OpenAI, Anthropic, Gemini, OpenRouter und die Cloud-Modelle von Ollama, dazu Mistral, DeepSeek, xAI, Groq, Z.ai und Qwen, wenn du sie als OpenAI-kompatiblen Server verbindest. Für ein unbekanntes Modell, oder wenn du einen anderen Tarif hast, trägst du im Modell-Dialog einen eigenen **Preis pro 1 Million Tokens** ein. Er gilt ab der nächsten Antwort. **Zurücksetzen** unter der Tabelle löscht den erfassten Verbrauch aller Benutzer und Plugins.
 
 Die Karte **Verhalten** begrenzt einen Lauf:
 
 - **Modellrunden pro Frage.** Wie oft das Modell Werkzeuge aufrufen und erneut überlegen darf, bevor es antworten muss. Standard 8.
 - **Werkzeugaufrufe pro Frage.** Harter Stopp gegen ein Modell, das in einer Schleife hängt. Standard 25.
 - **Kontextbudget.** Wie viel von einem langen Gespräch das Modell sieht. Ein Ollama-Modell ohne eigenes Kontextfenster bekommt ein Fenster dieser Größe plus Reserve für die Anweisungen und die Antwort, höchstens 32.768 Tokens. Ollama reserviert den Speicher für das ganze Fenster, auf schwacher Hardware also niedriger setzen, oder im Modell-Dialog ein größeres Fenster eintragen, wenn der Rechner den Speicher hat. Ohne Fenster nutzt Ollama seinen Standard von 4k, schneidet die Anweisungen ab, und der Assistent behauptet dann, er könne deine Kameras nicht ansehen.
-- **Gespräche pro Nutzer** und **Bilder pro Gespräch.** Was der Verlauf auf der Platte belegt. Die ältesten fallen zuerst weg, angeheftete Gespräche bleiben und zählen nicht mit. Standard 50 und 24.
+- **Gespräche pro Benutzer** und **Bilder pro Gespräch.** Was der Verlauf auf der Platte belegt. Die ältesten fallen zuerst weg, angeheftete Gespräche bleiben und zählen nicht mit. Standard 50 und 24.
 - **Zusätzliche Anweisungen.** Ergänzen die eingebauten Anweisungen, für Hausregeln und Kamera-Hinweise, etwa welche Kamera auf die Straße zeigt.
-- **Fakten über Nutzer merken.** Lässt den Assistenten Fakten wie Namen über Gespräche hinweg behalten. Standardmäßig an, und jeder Nutzer sieht und löscht seine eigene Liste im Chat. Ein Modell mit einem Fenster unter 16k Tokens merkt sich nur, was du ihm ausdrücklich sagst, nichts, was es selbst aufschnappt.
+- **Fakten über Benutzer merken.** Lässt den Assistenten Fakten wie Namen über Gespräche hinweg behalten. Standardmäßig an, und jeder Benutzer sieht und löscht seine eigene Liste im Chat. Ein Modell mit einem Fenster unter 16k Tokens merkt sich nur, was du ihm ausdrücklich sagst, nichts, was es selbst aufschnappt.
 
 **Auf Standard zurücksetzen** stellt diese Werte wieder her, die zusätzlichen Anweisungen bleiben.
 
@@ -79,13 +79,13 @@ Die Werkzeuge des Assistenten gibt es auch über das Model Context Protocol, sod
 
 <Shot src="/img/admin/assistant-mcp.png" alt="Die MCP-Karte mit Endpunkt und fertigem Einrichtungsbefehl für den gewählten Client" />
 
-Standardmäßig werden nur lesende Werkzeuge angeboten: Kameras, Schnappschüsse, Systemstatus, Aufnahmen, die Leseseite der API. **Änderungen erlauben** nimmt die Werkzeuge dazu, die etwas ändern. camera.ui kann über MCP nicht nachfragen, dafür ist der Client zuständig; Claude Code und Claude Desktop fragen vor jedem Werkzeugaufruf. Die Werkzeuge folgen der Rolle des angemeldeten Benutzers, ein Nutzerkonto sieht nie Admin-Werkzeuge. Der Endpunkt ist unabhängig vom Chat-Modell und funktioniert auch, wenn kein Modell eingerichtet ist.
+Standardmäßig werden nur lesende Werkzeuge angeboten: Kameras, Snapshots, Systemstatus, Aufnahmen, die Leseseite der API. **Änderungen erlauben** nimmt die Werkzeuge dazu, die etwas ändern. camera.ui kann über MCP nicht nachfragen, dafür ist der Client zuständig; Claude Code und Claude Desktop fragen vor jedem Werkzeugaufruf. Die Werkzeuge folgen der Rolle des angemeldeten Benutzers, ein Benutzerkonto sieht nie Admin-Werkzeuge. Der Endpunkt ist unabhängig vom Chat-Modell und funktioniert auch, wenn kein Modell eingerichtet ist.
 
 Ein Client, der in der Cloud läuft, etwa ein Connector auf claude.ai, braucht eine Adresse deines Servers, die aus dem Internet erreichbar ist und gleich bleibt: einen [Named Tunnel von Cloudflare](/de/remote/cloudflare) oder deine [eigene Domain](/de/remote/custom-domain). Die Adresse eines Quick Tunnels ändert sich, und der Client verliert damit die Verbindung.
 
 ## Externe MCP-Server
 
-Andere Systeme mit MCP-Server können dem Assistenten ihre Werkzeuge leihen. Füge einen unter **Externe MCP-Server** mit Namen, URL und Zugangstoken hinzu; das Token liegt verschlüsselt. Der Zustand neben dem Namen zeigt, ob der Server geantwortet hat und wie viele Werkzeuge er anbietet. **Selbstsigniertes Zertifikat akzeptieren** ist für Server im eigenen Netzwerk da. Die Werkzeuge eines Servers sind Admins vorbehalten, bis **Für Nutzer verfügbar** für ihn eingeschaltet ist. Bevor ein Werkzeug eines solchen Servers läuft, bestätigt der Nutzer es, außer der Server markiert es als nur lesend. Viele Server markieren gar nichts, Home Assistant zum Beispiel. Unter **Werkzeuge** hat der Tab des Servers das Feld **Ohne Nachfrage ausführen**: Die dort gewählten Werkzeuge laufen ohne Bestätigung, auch in geplanten Prompts und Automationen. Wähle also nur Werkzeuge, die lesen. Im Chat bilden diese Werkzeuge eine eigene Gruppe, die sich pro Gespräch abschalten lässt.
+Andere Systeme mit MCP-Server können dem Assistenten ihre Werkzeuge leihen. Füge einen unter **Externe MCP-Server** mit Namen, URL und Zugangstoken hinzu; das Token liegt verschlüsselt. Der Zustand neben dem Namen zeigt, ob der Server geantwortet hat und wie viele Werkzeuge er anbietet. **Selbstsigniertes Zertifikat akzeptieren** ist für Server im eigenen Netzwerk da. Die Werkzeuge eines Servers sind Admins vorbehalten, bis **Für Benutzer verfügbar** für ihn eingeschaltet ist. Bevor ein Werkzeug eines solchen Servers läuft, bestätigt der Benutzer es, außer der Server markiert es als nur lesend. Viele Server markieren gar nichts, Home Assistant zum Beispiel. Unter **Werkzeuge** hat der Tab des Servers das Feld **Ohne Nachfrage ausführen**: Die dort gewählten Werkzeuge laufen ohne Bestätigung, auch in geplanten Prompts und Automationen. Wähle also nur Werkzeuge, die lesen. Im Chat bilden diese Werkzeuge eine eigene Gruppe, die sich pro Gespräch abschalten lässt.
 
 Für Home Assistant die Integration **Model Context Protocol Server** aktivieren, im Home-Assistant-Profil ein langlebiges Zugangstoken anlegen und `http://<home-assistant>:8123/api/mcp` als URL eintragen. Der Assistent kann dann Zustände lesen und Lichter, Szenen und Klima über die Werkzeuge von Home Assistant schalten, und er kann sie in Automationen einbauen.
 

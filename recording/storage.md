@@ -69,7 +69,7 @@ Set your own value when the recordings share a disk with other data, otherwise t
 
 ## Footage from removed cameras
 
-When you remove a camera, **Delete recordings and events too** in the confirmation deletes its recordings and all its events, favorites included. Without it, or when you unassign the NVR from a camera, its recordings stay on disk. They still count towards **Max Storage** and are aged out and cleaned up like an active camera's. The **Camera Storage** table below keeps listing them, a removed camera as **Removed camera**, and **Delete recordings** in the menu of its row deletes them.
+When you remove a camera, **Delete recordings and events too** in the confirmation deletes its recordings and all its events, favorites included. Without it, or when you unassign the NVR from a camera, its recordings stay on disk. They still count towards **Max Storage** and are aged out and cleaned up like an active camera's. The **Camera storage** table below keeps listing them, a removed camera as **Removed camera**, and **Delete recordings** in the menu of its row deletes them.
 
 To keep that footage, put an empty file named `.cameraui-keep` into the camera's folder in your recordings directory. camera.ui then leaves the folder alone: not counted, not aged out, not touched when space runs low.[^keepmarker]
 
@@ -79,11 +79,11 @@ To keep that footage, put an empty file named `.cameraui-keep` into the camera's
 
 <Shot src="/img/recording/storage-stats.png" alt="Storage usage statistics" />
 
-**Metrics → Storage** shows disk usage in the **Storage Overview** and, in the **Camera Storage** table, per camera: size on disk, days of footage held, recording rate per day, mode, and its own limits.
+**Metrics → Storage** shows disk usage in the **Storage overview** and, in the **Camera storage** table, per camera: size on disk, days of footage held, recording rate per day, mode, and its own limits.
 
-The overview also works out how much space you need. **Recorded per Day** is what all recording cameras write together on an average day, **Needed for the Retention** what they take up once the whole retention window is filled. If the disk or **Max Storage** is too small for that, **Space Lasts For** says how many days fit. Without a retention limit it shows only the daily amount and the days. All three are estimates and get better after the first full days. **Space Lasts For** needs NVR plugin 1.9.2.
+The overview also works out how much space you need. **Recorded per day** is what all recording cameras write together on an average day, **Needed for the retention** what they take up once the whole retention window is filled. If the disk or **Max Storage** is too small for that, **Space lasts for** says how many days fit. Without a retention limit it shows only the daily amount and the days. All three are estimates and get better after the first full days. **Space lasts for** needs NVR plugin 1.9.2.
 
-**NVR Usage** is everything the NVR keeps on that disk: the recordings with their index and the event and search databases next to them. **Other** is the rest of the used space, other files on the disk and what the filesystem takes for itself. **Locked** is the part of the NVR usage that is [locked](/recording/timeline-playback#locking-a-range) and stays past the retention. The table shows it per camera, click the amount to see the locks and unlock them. The line and the column only appear while something is locked, and need NVR plugin 1.9.4 or newer.
+**NVR usage** is everything the NVR keeps on that disk: the recordings with their index and the event and search databases next to them. **Other** is the rest of the used space, other files on the disk and what the filesystem takes for itself. **Locked** is the part of the NVR usage that is [locked](/recording/timeline-playback#locking-a-range) and stays past the retention. The table shows it per camera, click the amount to see the locks and unlock them. The line and the column only appear while something is locked, and need NVR plugin 1.9.4 or newer.
 
 The dot in front of each camera shows its recording state: green while it records, blue while a camera in Event or Ad-hoc mode waits for the next event, orange when your plan has no [camera slot](/recording/#camera-slots) left for it, yellow while its recording is paused, by you, by privacy mode or because the camera is disabled, grey when recording is off. Red means it should record and doesn't: the camera or all its recorded streams are unreachable, or recording has paused.
 

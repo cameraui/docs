@@ -9,14 +9,14 @@ Zonen markieren Teile des Kamerabilds und geben diesem Bereich eine Aufgabe. Es 
 Eine Regel zieht sich durch alle: **Eine Art schränkt erst ein, wenn es sie gibt.** Ohne Bewegungszone zählt Bewegung überall, ohne Objektzone zählt jeder Objekttyp überall, ohne Alarmzone darf alles Erkannte dich alarmieren.
 
 ::: warning Kameras, die selbst erkennen
-Reolink AI, Eufy, ONVIF-Events und Plugins, die Erkennungen melden, sagen camera.ui **was** sie gesehen haben, meist ohne zu sagen **wo**. Ohne Box gibt es nichts zu verorten, keine Zone kann so eine Meldung bewerten, und es gelten nur noch die Typenlisten:
+Reolink AI, Eufy, ONVIF-Ereignisse und Plugins, die Erkennungen melden, sagen camera.ui **was** sie gesehen haben, meist ohne zu sagen **wo**. Ohne Box gibt es nichts zu verorten, keine Zone kann so eine Meldung bewerten, und es gelten nur noch die Typenlisten:
 
 - **Bewegungszonen** begrenzen sie nicht. Ihre Bewegung zählt überall auf dieser Kamera.
 - **Objektzonen** verwerfen weiterhin die Typen, die du weggelassen hast, die Fläche wirkt aber nicht.
 - **Alarmzonen** schrumpfen zu einer Typenauswahl. "Fahrzeuge in der Einfahrt" geht bei so einer Kamera nicht, "Fahrzeuge" schon.
 - **Linien** greifen nie, eine Überquerung braucht Tracking und es gibt nichts zu verfolgen.
 
-Zwei Auswege. Lass camera.ui für die Kamera erkennen: Wähle ein [KI-Backend](/de/detection/ai-backends) als ihren Objekt-Sensor statt der kameraeigenen Erkennung, sofern deine Hardware den zusätzlichen Stream trägt. Oder behalte die Kamera als Sensor und nimm ein [Objekt-Assistenz](/de/detection/ai-backends#objekt-assistenz)-Plugin dazu, das die gemeldeten Objekte im Bild findet. So oder so hat die Erkennung ab dann eine Box und jede Zone wirkt wie hier beschrieben. Mit Objekt-Assistenz entscheiden Objekt- und Alarmzonen, sobald die Assistenz das Objekt gefunden hat, und die Benachrichtigung wartet darauf, höchstens 5 Sekunden. Ein Objekt, das sie nur außerhalb findet, bleibt ohne Benachrichtigung in der Timeline, und läuft es später in die Zone, erfährst du es trotzdem. Findet die Assistenz nichts, zählt die Meldung der Kamera und die Benachrichtigung geht raus. Eine Benachrichtigung auf [Immediate](/de/notifications/#worüber-jede-kamera-dich-alarmiert) geht vorher raus, auch von außerhalb der Zone. Kameras, die Koordinaten mitschicken, sind nicht betroffen.
+Zwei Auswege. Lass camera.ui für die Kamera erkennen: Wähle ein [KI-Backend](/de/detection/ai-backends) als ihren Objekt-Sensor statt der kameraeigenen Erkennung, sofern deine Hardware den zusätzlichen Stream trägt. Oder behalte die Kamera als Sensor und nimm ein [Objekt-Assistenz](/de/detection/ai-backends#objekt-assistenz)-Plugin dazu, das die gemeldeten Objekte im Bild findet. So oder so hat die Erkennung ab dann eine Box und jede Zone wirkt wie hier beschrieben. Mit Objekt-Assistenz entscheiden Objekt- und Alarmzonen, sobald die Assistenz das Objekt gefunden hat, und die Benachrichtigung wartet darauf, höchstens 5 Sekunden. Ein Objekt, das sie nur außerhalb findet, bleibt ohne Benachrichtigung in der Zeitleiste, und läuft es später in die Zone, erfährst du es trotzdem. Findet die Assistenz nichts, zählt die Meldung der Kamera und die Benachrichtigung geht raus. Eine Benachrichtigung auf [Immediate](/de/notifications/#worüber-jede-kamera-dich-alarmiert) geht vorher raus, auch von außerhalb der Zone. Kameras, die Koordinaten mitschicken, sind nicht betroffen.
 :::
 
 ## Den Editor öffnen
@@ -82,7 +82,7 @@ Sobald eine Kamera eine Alarmzone hat, entscheiden die Zonen über ihre Alarme:
 - Derselbe Typ außerhalb dieser Zone bleibt still.
 - Ein Typ, den keine Alarmzone führt, bleibt überall an dieser Kamera still.
 
-Mit einer Alarmzone über der Einfahrt mit `person` und `vehicle` landet jemand auf der Straße weiterhin auf der Timeline und in der Aufnahme, aber nur die Einfahrt alarmiert. `animal` steht dann auf keiner Zone, Tiere alarmieren an dieser Kamera also nicht mehr. Gib einem Typ eine Zone über das ganze Bild, wenn er überall weiter alarmieren soll.
+Mit einer Alarmzone über der Einfahrt mit `person` und `vehicle` landet jemand auf der Straße weiterhin auf der Zeitleiste und in der Aufnahme, aber nur die Einfahrt alarmiert. `animal` steht dann auf keiner Zone, Tiere alarmieren an dieser Kamera also nicht mehr. Gib einem Typ eine Zone über das ganze Bild, wenn er überall weiter alarmieren soll.
 
 Eine Alarmzone ohne ausgewählte Typen alarmiert bei jedem Typ, der darin ist.
 
@@ -159,7 +159,7 @@ Manchmal kann camera.ui den schwarzen Bereich nicht zeichnen, etwa bei einem Har
 
 Eine Linie erkennt, wenn etwas sie überquert. **Überquerungsrichtung** legt fest, wann sie auslöst:
 
-- **A ↔ B beide Richtungen** löst in beide Richtungen aus.
+- **A ↔ B, beide Richtungen** löst in beide Richtungen aus.
 - **A → B** oder **B → A** löst bei einer Überquerung in eine Richtung aus.
 
 <Shot src="/img/cameras/zone-editor-lines.png" alt="Zonen-Editor im Tab Linien, mit einer Linie über einer Toreinfahrt" />

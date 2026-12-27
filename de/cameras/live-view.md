@@ -11,16 +11,16 @@ title: Live-Ansicht
 ## Player-Steuerung
 
 - **Wiedergabe / Pause** des Live-Streams.
-- **Stumm / Stummschalten aufheben** bei Kameras mit Audio.
+- **Stummschalten / Stummschaltung aufheben** bei Kameras mit Audio.
 - **Gegensprechen**, um über die Kamera zu sprechen (siehe unten).
-- **Vollbild** und **Bild-in-Bild**, um das Video in ein schwebendes Fenster zu lösen. Im Vollbild schalten die Punkte in der Steuerleiste **Shortcuts**, die **Zeitleiste** über dem Video und die **Bild-in-Bild Quelle**. Die Zeitleiste sitzt am unteren Bildschirmrand und liegt unter dem Bild, wenn dort Platz ist, etwa auf einem hochkant gehaltenen Handy oder bei einer sehr breiten Kamera. Verdeckt sie das Bild, wandert die Steuerleiste nach oben.
+- **Vollbild** und **Bild-in-Bild**, um das Video in ein schwebendes Fenster zu lösen. Im Vollbild schalten die Punkte in der Steuerleiste **Shortcuts**, die **Zeitleiste** über dem Video und die **Bild-in-Bild-Quelle**. Die Zeitleiste sitzt am unteren Bildschirmrand und liegt unter dem Bild, wenn dort Platz ist, etwa auf einem hochkant gehaltenen Handy oder bei einer sehr breiten Kamera. Verdeckt sie das Bild, wandert die Steuerleiste nach oben.
 - **Digitaler Zoom** per Scrollen oder Pinch, bis 5×, mit Minimap. Im Zoom ziehst du zum Verschieben. Im Vollbild wächst das Bild dabei in den freien Platz auf dem Bildschirm, und die Steuerleiste erscheint wieder, wenn du herauszoomst. Der Ausschnitt bleibt beim Scrubben auf der Zeitleiste erhalten, bis du ins Bild doppelklickst oder wieder herauszoomst.
 - **Qualität** wechselt die Quellen-Auflösung (**Hohe**, **Mittlere** oder **Niedrige Auflösung**).
 - **Kamera öffnen** öffnet die volle Kameraseite mit Aufnahmen und Zeitleiste.
 
 Auf einem Touchscreen zeigt ein Tipp die Steuerung, sie verschwindet wieder ein paar Sekunden nach deiner letzten Berührung.
 
-Beim Durchsehen von Aufnahmen bietet der Player außerdem Zurückspulen, Vorspulen und Wiedergabegeschwindigkeit. Siehe [Timeline & Wiedergabe](/de/recording/timeline-playback).
+Beim Durchsehen von Aufnahmen bietet der Player außerdem Zurückspulen, Vorspulen und Wiedergabegeschwindigkeit. Siehe [Zeitleiste & Wiedergabe](/de/recording/timeline-playback).
 
 ## Erkennungsboxen
 
@@ -30,13 +30,13 @@ Ein Objekt, das sich niedergelassen hat, ein geparktes Auto in der Einfahrt oder
 
 ## Gegensprechen
 
-Die **Gegensprechanlage**-Schaltfläche sendet dein Mikrofon an den Lautsprecher der Kamera, bei Kameras mit Zwei-Wege-Audio.
+Die Schaltfläche **Gegensprechen** sendet dein Mikrofon an den Lautsprecher der Kamera, bei Kameras, die Gegensprechen unterstützen.
 
 ## Zweiter Stream als Overlay
 
-Wenn eine Quelle in den [Kamera-Einstellungen](/de/cameras/settings) (Tab „Quellen“) eine **Bild-in-Bild Quelle** hat, bekommt der Player den Button **PiP ein-/ausblenden**. Der zweite Stream wird dann klein über dem Video angezeigt. Ein Klick auf das Overlay tauscht die beiden Streams.
+Wenn eine Quelle in den [Kamera-Einstellungen](/de/cameras/settings) (Tab „Quellen“) eine **Bild-in-Bild-Quelle** hat, bekommt der Player den Button **PiP ein-/ausblenden**. Der zweite Stream wird dann klein über dem Video angezeigt. Ein Klick auf das Overlay tauscht die beiden Streams.
 
-Die Bild-in-Bild Quelle kann auch ein Stream einer anderen Kamera sein, die Liste gruppiert sie nach Kamera. Das passt für ein zweites Objektiv desselben Geräts, etwa das Tele-Objektiv einer Dual-Lens-Kamera, das als eigene Kamera angelegt ist. Ein Klick auf dieses Overlay öffnet die andere Kamera mit ihrer Zeitleiste und ihren Aufnahmen, beim Durchsehen von Aufnahmen am selben Zeitpunkt, und die Kamera, von der du kommst, wird ihr Overlay.
+Die Bild-in-Bild-Quelle kann auch ein Stream einer anderen Kamera sein, die Liste gruppiert sie nach Kamera. Das passt für ein zweites Objektiv desselben Geräts, etwa das Tele-Objektiv einer Dual-Lens-Kamera, das als eigene Kamera angelegt ist. Ein Klick auf dieses Overlay öffnet die andere Kamera mit ihrer Zeitleiste und ihren Aufnahmen, beim Durchsehen von Aufnahmen am selben Zeitpunkt, und die Kamera, von der du kommst, wird ihr Overlay.
 
 ## Streaming-Modi
 
@@ -51,11 +51,11 @@ Die Einstellung gilt für die Kameraansicht. Die kleinen Player an anderen Stell
 
 Eine **MJPEG**-Kamera läuft in jedem Modus als MJPEG, im Browser, in den Mobil-Apps und in der Apple-TV-App. Das Bild kommt als einzelne JPEG-Frames, der Ton, sofern die Kamera welchen hat, über MSE. Die [Aufnahme](/de/recording/) nimmt MJPEG so auf, wie es kommt.
 
-## Aktivitätsmodus: Immer An und Standby
+## Aktivitätsmodus: Immer an und Standby
 
 Jede Kamera hat einen **Aktivitätsmodus**, der steuert, wann ihr Stream läuft:
 
-- **Immer An** hält den Stream live, solange der Player im Bild ist.
+- **Immer an** hält den Stream live, solange der Player im Bild ist.
 - **Standby** lässt den Stream aus, bis du aufs Video klickst. Er stoppt wenige Sekunden nach deinem letzten Klick oder nach dem ersten Bild wieder, je nachdem, was später kommt. Solange Gegensprechen, PTZ-Steuerung, Vollbild oder Bild-in-Bild aktiv sind oder ein Menü des Players offen ist, bleibt er an.
 - **Aktivität** lässt den Stream laufen, während Aktivität herrscht, und ruhen, wenn nicht.
 

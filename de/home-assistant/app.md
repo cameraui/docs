@@ -73,7 +73,7 @@ Das **camera.ui Worker**-App macht diese Home-Assistant-Maschine zu einem [Worke
 
 Richte es zuerst am Master ein, dann hier:
 
-1. Aktivier am **Master** die Worker und setz die Master-Adresse, dann erzeug einen einmaligen Pairing-Code. Das Erzeugen eines Codes und das Pairing schlagen fehl, solange die Worker dort nicht aktiviert sind. Siehe [Workers](/de/admin/workers).
+1. Aktivier am **Master** die Worker und setz die Master-Adresse, dann erzeug einen einmaligen Pairing-Code. Das Erzeugen eines Codes und das Koppeln schlagen fehl, solange die Worker dort nicht aktiviert sind. Siehe [Worker](/de/admin/workers).
 2. Installier das **camera.ui Worker**-App auf dieser Maschine.
 3. Setz **master_address** auf die IP oder den Hostnamen des Masters und **pairing_code** auf den eben erzeugten Code.
 4. Start das App. Es tauscht den Code beim ersten Verbinden gegen eigene Zugangsdaten und verbindet sich danach von selbst wieder, der Code wird also nur einmal eingegeben.
@@ -89,6 +89,6 @@ Richte es zuerst am Master ein, dann hier:
 ## Nächste Schritte
 
 - **[Hardwarebeschleunigung](/de/install/hardware-acceleration)** — wie die Streaming-Engine GPU und Beschleuniger nutzt und wie du es prüfst.
-- **[Workers](/de/admin/workers)** — Master, Worker und Pairing.
+- **[Worker](/de/admin/workers)** — Master, Worker und Pairing.
 - **[Worker-Zuweisungen](/de/admin/worker-assignments)** — welche Kameras und Plugins auf einem Worker laufen, und die Ausfallsicherung.
 - **[Docker](/de/install/docker)** — den Server außerhalb von Home Assistant betreiben, inklusive NVIDIA-Setups.

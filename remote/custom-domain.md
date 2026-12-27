@@ -4,7 +4,7 @@ title: Custom domain
 
 # Custom domain
 
-In **Settings → Remote Access**, set the **direct connection** method to **Custom domain** and enter the **URL** where the server is reachable, for example `https://nvr.example.com`.
+In **Settings → Remote access**, set the **direct connection** method to **Custom domain** and enter the **URL** where the server is reachable, for example `https://nvr.example.com`.
 
 The server must already be reachable at that address through your own DNS and a reverse proxy or port forwarding: camera.ui only records the address, it does not change your network. Forwarding a port sends traffic to **3443**, and the server answers it with its own self-signed certificate, so browsers and apps show a warning. A reverse proxy with a real certificate avoids that, and [Certificate](/remote/certificate) covers uploading one to camera.ui itself. [Reverse proxy](/remote/reverse-proxy) covers what a proxy has to forward.
 

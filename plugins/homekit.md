@@ -43,7 +43,7 @@ If your home stays on iOS 26 or older, set **HomeKit path** under **Video** to *
 
 ### Remote view on slow connections
 
-Away from home, a camera with a second [source](/cameras/add-camera#sources-and-roles) in **Low Resolution** or **Mid Resolution** also offers a small picture from it:
+Away from home, a camera with a second [source](/cameras/add-camera#sources-and-roles) in **Low resolution** or **Mid resolution** also offers a small picture from it:
 
 - **Secure Video.** The Home app picks the picture by the bitrate each source really sends, which camera.ui measures while the source runs, and switches to the small picture on slow connections such as LTE. A small source that is not HEVC is transcoded on the server while someone watches it, unless its **Transcoding** is set to **Never**. Without a small source, the main stream still shows over mobile data when the connection carries it. With **Allow high bitrate for remote view** off, the iPhone never takes a main stream above about 1.7 Mbit/s over mobile data.
 - **Classic services.** Remote view starts on the small picture, transcoded to H.264 when needed, and moves to the main stream without a break once the connection holds.
@@ -149,7 +149,7 @@ The plugin's own settings hold the same for the bridge under **Bridge**: its QR 
 - If Secure Video can't be set up for a camera, it runs on the classic services until the next start, and the log says why.
 - A sensor shows **No Response** in Home while its plugin is stopped, its device can't be reached or, for a camera's own sensor, the camera is offline. So does a command the device turns down, and the sensor keeps its state. A TV keeps its last state.
 - Names you give in Home stay after a restart: cameras with their light, siren, motion sensor and doorbell, sensors on the bridge and TVs. Renaming the camera, sensor or TV in camera.ui replaces the name from Home.
-- Cameras, TVs and the bridge listen on the **Server addresses** under **Settings → Remote Access → Network**, or for a plugin on a worker on the addresses set with **Edit Worker** (see [Worker assignments](/admin/worker-assignments#plugins)). With none set they listen on all of them; if streams stutter or fail, pick the wired LAN address. An address that does not exist on the machine is skipped, and the log names it with the addresses it found.
+- Cameras, TVs and the bridge listen on the **Server addresses** under **Settings → Remote access → Network**, or for a plugin on a worker on the addresses set with **Edit worker** (see [Worker assignments](/admin/worker-assignments#plugins)). With none set they listen on all of them; if streams stutter or fail, pick the wired LAN address. An address that does not exist on the machine is skipped, and the log names it with the addresses it found.
 - The pairings are kept in the plugin's settings on the main server, so cameras, TVs and the bridge stay paired when the plugin moves to a worker or back.
 - A backup restored as a **Copy** (see [Restoring](/admin/backup#restoring)) gives the bridge, the cameras and the TVs new pairing codes, so they don't answer for the original server. Add them to Home again on the copy. A **Move** keeps the pairings.
 

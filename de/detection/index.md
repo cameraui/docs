@@ -48,6 +48,6 @@ flowchart LR
 
 Erkennung wird von [Plugins](/de/plugins/) bereitgestellt, die du pro Kamera aktivierst: eine **Bewegungs-Engine** und ein **KI-Backend**, das zu deiner Hardware passt. Du wählst und justierst sie in den [Einstellungen](/de/cameras/settings) einer Kamera, siehe [Sensoren einrichten](/de/sensors/setup).
 
-Jede Erkennung wird Teil eines **Ereignisses**. Siehe [Events & Erkennungen](/de/detection/events-and-detections) für deren Aufbau und [Aufnahmen (NVR)](/de/recording/) zum Durchsehen.
+Jede Erkennung wird Teil eines **Ereignisses**. Siehe [Ereignisse & Erkennungen](/de/detection/events-and-detections) für deren Aufbau und [Aufnahmen (NVR)](/de/recording/) zum Durchsehen.
 
 Die Erkennungsmodelle selbst lernen aus Frames, die die Community beschriftet und beisteuert. Siehe [Modelltraining](/de/detection/training).

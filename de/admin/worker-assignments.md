@@ -4,7 +4,7 @@ title: Worker-Zuweisungen
 
 # Worker-Zuweisungen
 
-Kameras und Plugins laufen auf der Maschine, der du sie unter **Workers** zuweist. Der Statuspunkt am Anfang jeder Zeile zeigt, wo die Kamera oder das Plugin gerade läuft, etwa während der Installation auf einem Worker, beim Warten auf einen, der neu startet, oder auf dem Hauptserver während einer [Ausfallsicherung](#ausfallsicherung). Sein Tooltip nennt den Zustand und den Grund. Änderungen in beiden Tabellen gelten erst, wenn du unter der Tabelle auf **Speichern** klickst. Die Einstellungen der Kamera zeigen dasselbe unter **Frame Worker**, beim Plugin der Statuspunkt auf seiner Karte.
+Kameras und Plugins laufen auf der Maschine, der du sie unter **Worker** zuweist. Der Statuspunkt am Anfang jeder Zeile zeigt, wo die Kamera oder das Plugin gerade läuft, etwa während der Installation auf einem Worker, beim Warten auf einen, der neu startet, oder auf dem Hauptserver während einer [Ausfallsicherung](#ausfallsicherung). Sein Tooltip nennt den Zustand und den Grund. Änderungen in beiden Tabellen gelten erst, wenn du unter der Tabelle auf **Speichern** klickst. Die Einstellungen der Kamera zeigen dasselbe unter **Frame Worker**, beim Plugin der Statuspunkt auf seiner Karte.
 
 ## Kameras
 
@@ -22,7 +22,7 @@ Ein Plugin auf einem Worker nutzt die Netzwerkadressen des Workers, nicht die **
 
 Manche Plugins liefern das Kamerabild von ihrer eigenen Maschine, Reolink zum Beispiel. Auf einem Worker schickt der Worker dieses Video an den HTTPS-Port des Masters, freigegeben werden muss dafür nichts.
 
-Das NVR-Plugin speichert seine Aufnahmen auf der Maschine, auf der es läuft, auf einem Worker also auf dessen Platte. Aufnahmen aus einer Zeit, in der es woanders lief, etwa während einer [Ausfallsicherung](#ausfallsicherung), bleiben auf jener Maschine; die Timeline markiert diese Zeit mit einem Band, das die Maschine nennt.
+Das NVR-Plugin speichert seine Aufnahmen auf der Maschine, auf der es läuft, auf einem Worker also auf dessen Platte. Aufnahmen aus einer Zeit, in der es woanders lief, etwa während einer [Ausfallsicherung](#ausfallsicherung), bleiben auf jener Maschine; die Zeitleiste markiert diese Zeit mit einem Band, das die Maschine nennt.
 
 ## Ausfallsicherung
 

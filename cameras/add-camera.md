@@ -19,7 +19,7 @@ The Cameras page lists devices that have been **discovered**, ready for you to a
 
 A plugin also tells camera.ui whether a camera runs on battery, streams through a cloud or is a doorbell, and the dialog starts from that.
 
-**Hide** in a device's menu hides it, **Show hidden devices** brings it back. The dots at the bottom right select in both lists, to remove several adopted cameras or hide several discovered devices at once.
+**Hide** in a device's menu hides it, **Show … hidden devices** brings it back. The dots at the bottom right select in both lists, to remove several adopted cameras or hide several discovered devices at once.
 
 <Shot src="/img/cameras/discovered-devices.png" alt="Cameras page with discovered devices" />
 <Shot src="/img/cameras/connect-dialog.png" alt="Connect dialog with username and password" />
@@ -31,8 +31,8 @@ For cameras that aren't discovered, or to set up streams yourself, select **Add 
 1. Give the camera a **Name**, change the **Room** if needed, and select **Next**.
 2. Check [Operation](#operation) and select **Next**.
 3. Under **Sources**, set up at least one stream:
-   - Pick a **Source role**: **High Resolution**, **Mid Resolution**, or **Low Resolution** for streaming, or **Snapshot** for stills. At least one streaming role is required.
-   - The **Source name** follows the role, for example `main` for High Resolution and `sub` for Low Resolution. Change it if you like.
+   - Pick a **Source role**: **High resolution**, **Mid resolution**, or **Low resolution** for streaming, or **Snapshot** for stills. At least one streaming role is required.
+   - The **Source name** follows the role, for example `main` for High resolution and `sub` for Low resolution. Change it if you like.
    - Paste the full stream **URL** including the protocol, for example `rtsp://user:pass@192.168.1.50:554/stream`. camera.ui detects the protocol from the URL and shows **Detected protocol** under the field. Use the **(i)** button next to the field for protocol-specific help, or **Test camera source** to preview a frame.
 4. The **+** next to the URL adds another URL to the same source. For a second source, for example a low-resolution stream for fast scrubbing, select **Another source** below the sources. It starts with the next free role.
 5. Select **Next**, choose the [plugins](#plugins) and select **Add camera**. The camera's settings open.
@@ -49,7 +49,7 @@ The **NVR** plugin, if installed and enabled, is activated for every new camera 
 
 A camera can have several **sources**, each with a **role**:
 
-- **High / Mid / Low Resolution** are streaming tiers. camera.ui uses the one that fits the situation, such as a low-resolution stream in a multi-camera grid and a high-resolution one at full screen.
+- **High / Mid / Low resolution** are streaming tiers. camera.ui uses the one that fits the situation, such as a low-resolution stream in a multi-camera grid and a high-resolution one at full screen.
 - **Snapshot** provides still images.
 
 One source is enough; a lower-resolution stream makes grids and playback lighter. Each source needs its own name within the camera; a name already in use is rejected with a note under the field. Once a source is saved its name is fixed.
@@ -74,7 +74,7 @@ With hot mode and preload on, opening a stream is near-instant, whether the came
 
 | | Mains, local | Battery | Cloud |
 |---|---|---|---|
-| Activity mode | Always On | Standby | Standby |
+| Activity mode | Always on | Standby | Standby |
 | New picture | Regularly | Only on request | When viewed |
 | Recording mode | Continuous | Ad-hoc | Ad-hoc |
 | Keep streams ready | on | off | off |

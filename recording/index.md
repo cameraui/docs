@@ -15,7 +15,7 @@ Subscriptions aren't open yet. While camera.ui is in preview, recording is free 
 
 Recording comes from the **camera.ui NVR** plugin, which is installed by default, and runs on a subscription tied to your camera.ui account. To turn it on:
 
-1. Open **Settings → Recordings** and, in the **License & Cloud** card, click the **cloud icon** and sign in with your camera.ui account. If the server is not registered yet, the dialog registers it with your account first and then continues with the sign-in.
+1. Open **Settings → Recordings** and, in the **License & cloud** card, click the **cloud icon** and sign in with your camera.ui account. If the server is not registered yet, the dialog registers it with your account first and then continues with the sign-in.
 2. Your license then activates automatically. If the status doesn't update, use the **Refetch License** button.
 
 If signing in ends with **Server limit reached for your plan**, the license is still held by another server, an earlier test install for example. Remove that server in the [cloud dashboard](/remote/cloud#the-cloud-dashboard) and sign in again.
@@ -28,7 +28,7 @@ Recording takes H.264, H.265 and MJPEG. An MJPEG camera records its pictures as 
 
 ### Camera slots
 
-The **License** card in **Settings → Recordings** shows how many recording slots your plan includes, how many cameras are active, and how many currently use a slot. In the browser and the desktop app, **Manage plan** in the **License & Cloud** card opens your plan in a new tab. With several servers, you also split its slots between them there.
+The **License** card in **Settings → Recordings** shows how many recording slots your plan includes, how many cameras are active, and how many currently use a slot. In the browser and the desktop app, **Manage plan** in the **License & cloud** card opens your plan in a new tab. With several servers, you also split its slots between them there.
 
 A camera without a free slot keeps detecting, its events and its live view, but does not record, so check the **License** card if footage is missing from one camera. Turning off recording on a camera frees its slot for another. To stop recording for a while without giving up the slot, use **Pause recording** in the camera's recording settings.
 
@@ -36,7 +36,7 @@ When more cameras have recording on than your plan has slots, the **Recording sl
 
 If your subscription or trial ends, recording stops and playback, export, face recognition and search ask for a valid license. Recordings stay on disk and come back when the license is valid again. [Retention and storage limits](/recording/storage) keep running, so older footage is still deleted, favorites excepted. Export what you want to keep before the end date. Three days before a trial ends, you get a reminder by email.
 
-You can cancel at any time in your account or without a login at [billing.cameraui.com/cancel](https://billing.cameraui.com/cancel). The plan runs until the end of the billing period. After its first year, a yearly plan ends one month after you cancel, and you get back what you paid for the time after.
+You can cancel at any time in your account or without signing in at [billing.cameraui.com/cancel](https://billing.cameraui.com/cancel). The plan runs until the end of the billing period. After its first year, a yearly plan ends one month after you cancel, and you get back what you paid for the time after.
 
 Without internet the license keeps working for a while. Before anything stops, **Settings → Recordings** shows the date and admins get a notification. One connection to cameraui.com brings everything back, so let a server that is mostly offline go online now and then.
 
@@ -52,7 +52,7 @@ Each camera records in one of three modes, set in its recording settings:
 
 ## Quality
 
-Record one or more stream qualities: **high**, **mid**, **low**. Also recording the low stream makes scrubbing the [timeline](/recording/timeline-playback) fast.
+Record one or more stream qualities: **High resolution**, **Mid resolution**, **Low resolution**. Also recording the low stream makes scrubbing the [timeline](/recording/timeline-playback) fast.
 
 ## Recording on request
 

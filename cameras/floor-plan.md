@@ -4,7 +4,7 @@ title: Floor plan
 
 # Floor plan
 
-The floor plan is a drawing of your home with the cameras and sensors on it, under **Floor Plan** in the menu. Everyone can look at it, drawing needs admin.
+The floor plan is a drawing of your home with the cameras and sensors on it, under **Floor plan** in the menu. Everyone can look at it, drawing needs admin.
 
 It is live: a camera lights up while it sees something, sensors show their state, and admins can operate them right on the plan. The drawing is also read by camera.ui itself. It knows which rooms connect, how long it takes to walk from one camera to the next, and which sensor sits at which door.
 

@@ -47,7 +47,7 @@ Wähle auf Linux den [Docker-Flavor](/de/install/docker), der zu deiner GPU pass
 
 ## Speicher für Aufnahmen
 
-Wie viel Platz [Aufnahmen](/de/recording/storage) brauchen, hängt von Kameraanzahl, Auflösung und Bitrate, [Aufnahme-Modus](/de/recording/) und der Aufbewahrungsdauer ab.
+Wie viel Platz [Aufnahmen](/de/recording/storage) brauchen, hängt von Kameraanzahl, Auflösung und Bitrate, [Aufnahmemodus](/de/recording/) und der Aufbewahrungsdauer ab.
 
 Nutze für Aufnahmen eine **dedizierte lokale Disk**, getrennt von der System-Disk und keine Netzwerkfreigabe (NAS). Durchgehende Aufnahme schreibt permanent, und im Aufnahmeordner liegen außerdem die Datenbanken, die deine Ereignisse indizieren, die Netzwerkfreigaben nicht zuverlässig sperren können. Siehe [Speicher & Aufbewahrung](/de/recording/storage#wo-aufnahmen-liegen).
 

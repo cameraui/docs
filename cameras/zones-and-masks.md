@@ -159,7 +159,7 @@ Sometimes camera.ui cannot paint the black area, for example on a hardware frame
 
 A line detects when something crosses it. **Crossing direction** picks when it fires:
 
-- **A ↔ B both ways** triggers in either direction.
+- **A ↔ B, both ways** triggers in either direction.
 - **A → B** or **B → A** triggers on a crossing in one direction.
 
 <Shot src="/img/cameras/zone-editor-lines.png" alt="Zone editor in the Lines tab, with a line across a gateway" />

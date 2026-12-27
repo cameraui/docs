@@ -6,7 +6,7 @@ camera.ui ist **server-zentral**: Ein einzelner Server, der auf deiner Hardware 
 
 Der camera.ui-Server bringt alles mit, was er zum Laufen braucht: die Weboberfläche, eine eingebaute **Streaming-Engine** (unser eigener go2rtc-Build) für Live-Video und eine eigene **Video-Verarbeitung** zum Dekodieren und Aufnehmen. Deine Einstellungen, Kameras, Benutzer und Ereignisse liegen in einer kleinen **lokalen Datenbank** auf derselben Maschine.
 
-Es gibt keine externe Datenbank, und für den Betrieb eines Servers ist kein Cloud-Account nötig. [Remote-Zugriff](/de/remote/) ist optional.
+Es gibt keine externe Datenbank, und für den Betrieb eines Servers ist kein Cloud-Konto nötig. [Fernzugriff](/de/remote/) ist optional.
 
 ## Das große Ganze
 
@@ -25,7 +25,7 @@ flowchart LR
 
   cam --> g
   api --> viewers[Viewer<br/>Web · Desktop · Mobile]
-  api -. optional .-> remote[Remote-Zugriff<br/>Cloud · Tunnel]
+  api -. optional .-> remote[Fernzugriff<br/>Cloud · Tunnel]
   remote -. von überall .-> viewers
 ```
 
@@ -61,7 +61,7 @@ Wie Viewer den Server erreichen:
 
 - In deinem Netzwerk verbinden sich Browser und ein Desktop-Viewer **direkt**.
 - Die **Mobile-Apps** verbinden sich zu Hause direkt über dein lokales Netzwerk und unterwegs über **camera.ui Cloud**.[^cloud-optional]
-- Ein Browser außerhalb von zuhause nutzt die [Remote-Zugriff-Option](/de/remote/), die du eingerichtet hast: camera.ui Cloud, einen Cloudflare-Tunnel oder deine eigene Domain.
+- Ein Browser außerhalb von zuhause nutzt die [Fernzugriffs-Option](/de/remote/), die du eingerichtet hast: camera.ui Cloud, einen Cloudflare-Tunnel oder deine eigene Domain.
 
 Du kannst außerdem mehr als einen Server als **Instanz** speichern und in derselben App zwischen ihnen wechseln.
 
@@ -71,7 +71,7 @@ Zusätzliche Maschinen können als **Worker** mitarbeiten. Ein Worker dekodiert 
 
 ## Von außen erreichen
 
-Von außerhalb deines Netzwerks nutzt du camera.ui Cloud, einen Cloudflare-Tunnel, eine eigene Domain oder Port-Forwarding. Alles davon ist optional. Siehe [Remote-Zugriff](/de/remote/).
+Von außerhalb deines Netzwerks nutzt du camera.ui Cloud, einen Cloudflare-Tunnel, eine eigene Domain oder Port-Forwarding. Alles davon ist optional. Siehe [Fernzugriff](/de/remote/).
 
 [^detect]: Erkennung benötigt ein Detection-Plugin, das zu deiner Hardware passt (CoreML, ONNX, OpenVINO, NCNN oder einen Edge-Beschleuniger wie Coral oder Hailo). Siehe [Erkennung & KI](/de/detection/).
 [^license]: Ein aktives camera.ui-Abo deckt Aufnahmen (NVR) und die darauf aufbauenden Funktionen ab, etwa Wiedergabe, Export, Gesichtserkennung, semantische Suche und KI-Beschreibungen, dazu Push-Benachrichtigungen. Live-Ansicht und Echtzeit-Erkennung sind kostenlos.

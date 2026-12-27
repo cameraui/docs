@@ -8,7 +8,7 @@ Hinter Authelia, Authentik, oauth2-proxy oder einem anderen Login-Proxy kann cam
 
 ## Einrichten
 
-Schalte unter **Einstellungen → Remote Zugriff** in der Karte **Anmeldung über Proxy** den Schalter **Aktiviert** ein, füll die Felder aus und speichere:
+Schalte unter **Einstellungen → Fernzugriff** in der Karte **Anmeldung über Proxy** den Schalter **Aktiviert** ein, füll die Felder aus und speichere:
 
 - **Port.** Der Port, mit dem sich der Proxy verbindet.
 - **Header.** Der Header mit dem Benutzernamen, `Remote-User`, solange du ihn nicht änderst.
@@ -41,7 +41,7 @@ Wer sich von einer vertrauten Adresse oder mit dem Secret verbindet, kann sich a
 
 ## In der App
 
-Der Browser öffnet camera.ui angemeldet. Alle Browser eines Benutzers teilen sich eine Sitzung, die unter **Derzeit angemeldete Benutzer** als **Reverse proxy** erscheint. Eine Anfrage ohne den Header bekommt das normale Anmeldeformular. Eine Seite einer anderen Website, die camera.ui aufruft, etwa ein Dashboard, wird nur angemeldet, wenn diese Website unter **Erlaubte Websites** steht, siehe [Andere Websites](/de/remote/reverse-proxy#andere-websites).
+Der Browser öffnet camera.ui angemeldet. Alle Browser eines Benutzers teilen sich eine Sitzung, die unter **Angemeldete Benutzer** als **Reverse proxy** erscheint. Eine Anfrage ohne den Header bekommt das normale Anmeldeformular. Eine Seite einer anderen Website, die camera.ui aufruft, etwa ein Dashboard, wird nur angemeldet, wenn diese Website unter **Erlaubte Websites** steht, siehe [Andere Websites](/de/remote/reverse-proxy#andere-websites).
 
 Nennt der Proxy einen Benutzer, den camera.ui nicht kennt, zeigt der Browser statt der App einen Fehler, und das Log nennt den Benutzernamen. Weil camera.ui das Konto über den Benutzernamen findet, lässt er sich bei einer Anmeldung über den Proxy in den Konto-Einstellungen nicht ändern. Benennt ein Admin das Konto um, ändere den Namen auch beim Proxy.
 

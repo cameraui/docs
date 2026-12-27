@@ -68,7 +68,7 @@ sudo npm install -g camera.ui
 sudo cameraui reinstall
 ```
 
-`reinstall` schreibt den Service mit dem aktuellen Launcher neu und übernimmt Nutzer, Datenverzeichnis und Worker-Einstellung des installierten Service.
+`reinstall` schreibt den Service mit dem aktuellen Launcher neu und übernimmt Benutzer, Datenverzeichnis und Worker-Einstellung des installierten Service.
 
 ## Daten
 

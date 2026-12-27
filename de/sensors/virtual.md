@@ -54,7 +54,7 @@ Der Sensor startet im Ruhezustand: aus, geschlossen, verriegelt oder deaktiviert
 - **Mediaplayer.** Befehle wie Abspielen und Pausieren. Fähigkeiten: An und aus, Lautstärke, Stumm, Eingänge, Aktuelle Wiedergabe. Der Zustand folgt dem Befehl: nach Abspielen spielt er, nach Pausieren ist er pausiert, nach Stoppen ist er bereit.
 - **Szene.** Ein Ablauf, den du auslöst. Er endet eine Sekunde später von selbst.
 - **Temperatur.** Ein Temperaturwert.
-- **Feuchtigkeit.** Ein Feuchtigkeitswert.
+- **Luftfeuchtigkeit.** Ein Feuchtigkeitswert.
 - **Gasmelder.** Klar oder ausgelöst.
 - **Kohlenmonoxid.** Klar oder ausgelöst.
 - **Hitze.** Klar oder ausgelöst.
@@ -71,7 +71,7 @@ Der Sensor startet im Ruhezustand: aus, geschlossen, verriegelt oder deaktiviert
 
 Türklingel, Schalter, Steckdose, Licht, Sirene, Schloss, Garagentor, Abdeckung, Ventil, Alarmanlage, Thermostat, Ventilator, Luftbefeuchter, Luftreiniger, Warmwasserbereiter, Saugroboter, Mähroboter, Mediaplayer und Szene bekommen dieselben Bedienelemente wie die von Plugins (siehe [Steuerung & Status](/de/sensors/controls)): im **Übersicht**-Tab einer zugewiesenen Kamera und im Bearbeiten-Dialog auf der **Sensoren**-Seite, der auch Sensoren ohne Kamera abdeckt.
 
-Kontakt, Belegung, Anwesenheit, Rauchmelder, Wassersensor, Temperatur, Feuchtigkeit, Gasmelder, Kohlenmonoxid, Hitze, Kälte, Vibration, Sabotage, Glasbruch, Problem, Strom, Helligkeit und CO₂ sind read-only. Ihr Wert kommt aus einer Automation.
+Kontakt, Belegung, Anwesenheit, Rauchmelder, Wassersensor, Temperatur, Luftfeuchtigkeit, Gasmelder, Kohlenmonoxid, Hitze, Kälte, Vibration, Sabotage, Glasbruch, Problem, Strom, Helligkeit und CO₂ sind read-only. Ihr Wert kommt aus einer Automation.
 
 Schloss, Garagentor, Abdeckung, Ventil und Alarmanlage schalten sofort, ohne Zwischenzustand wie "verriegelt gerade" oder "öffnet gerade", auch wenn eine Automation oder Home Assistant sie setzt. Eine Abdeckung oder ein Ventil mit Position fährt sofort dorthin und gilt über 0 % als offen. Wo ein Luftbefeuchter, Luftreiniger oder Thermostat seine Aktivität meldet, zeigt er im Betrieb Leerlauf und sonst aus.
 

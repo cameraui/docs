@@ -16,11 +16,11 @@ Die Story kommt aus den [KI-Beschreibungen](/de/detection/genai-descriptions). O
 - **Quiet Time.** Die Episode schließt und bekommt ihre Story, sobald es so lange ruhig war. Standard 60 Sekunden.
 - **Wrap Up After.** Sobald eine Episode diese Länge erreicht, nimmt sie keine neue Aktivität mehr auf und schließt beim nächsten natürlichen Bruch: Was noch läuft, wird zuerst zu Ende geführt, spätere Aktivität startet die nächste Episode. Standard 10 Minuten.
 - **Custom Instructions.** Freitext-Vorgaben, die dem eingebauten Prompt für die Story hinzugefügt werden, etwa worauf zu achten ist oder wie formuliert werden soll.
-- **Video in Push.** Ob ein Episoden-Push den Episoden-Clip abspielt, der wie der [Episoden-Player](#der-episoden-player) zwischen Kameras wechselt. **Off** hängt ihn nie an, **Always** immer, und **Camera setting** hängt ihn an, wenn mindestens eine Kamera der Episode [Video in Push](/de/notifications/#worüber-jede-kamera-dich-alarmiert) aktiviert hat. Standard **Camera setting**.
+- **Video in Push.** Ob ein Episoden-Push den Episoden-Clip abspielt, der wie der [Episoden-Player](#der-episoden-player) zwischen Kameras wechselt. **Off** hängt ihn nie an, **Always** immer, und **Camera setting** hängt ihn an, wenn mindestens eine Kamera der Episode [Video in der Benachrichtigung](/de/notifications/#worüber-jede-kamera-dich-alarmiert) aktiviert hat. Standard **Camera setting**.
 
 ## Wo Episoden erscheinen
 
-- **Home.** Episoden erscheinen in der **Recent Events**-Reihe als Mosaik-Karte, die zeigt, wie viele Kameras beteiligt waren.
+- **Startseite.** Episoden erscheinen in der Reihe **Ereignisse** als Mosaik-Karte, die zeigt, wie viele Kameras beteiligt waren.
 - **Aufnahmen.** Dieselbe Mosaik-Karte erscheint in der Liste. Eine Aufnahme, die zu einer Episode gehört, zeigt einen **Episode öffnen**-Button, der dorthin springt. Episoden-Karten folgen den Filtern für Kamera, Zeitraum, **Nur mit Aufnahme** und **Nur Favoriten**; jeder andere Filter (Labels, Trigger, Attribute, Fahrzeuge, Suche) blendet sie aus.
 - **Apple TV.** Episoden gibt es auch in der Apple-TV-App.
 - **Push.** Eine Episode wird gepusht, sobald ihre Geschichte fertig ist, auch von Kameras, bei denen **Benachrichtigungen senden** aus ist. Ist der Schalter bei allen Kameras aus, bekommst du Pushes nur noch für Aktivität über mehrere Kameras. [Alarmzonen](/de/cameras/zones-and-masks#alarmzonen) und ihre Gesichter- und Kennzeichenfilter zählen trotzdem: Eine Episode, deren Sichtungen alle außerhalb liegen, bleibt ohne Push in den Aufnahmen.

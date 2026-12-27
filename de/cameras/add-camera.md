@@ -19,7 +19,7 @@ Die Kameras-Seite listet Geräte, die **entdeckt** wurden und bereit zum Hinzuf�
 
 Ein Plugin teilt camera.ui außerdem mit, ob eine Kamera mit Akku läuft, über eine Cloud streamt oder eine Klingel ist, und der Dialog startet damit.
 
-**Ausblenden** im Menü eines Geräts blendet es aus, **Ausgeblendete Geräte anzeigen** holt es zurück. Die Punkte unten rechts wählen in beiden Listen aus, um mehrere hinzugefügte Kameras auf einmal zu entfernen oder mehrere entdeckte Geräte auszublenden.
+**Ausblenden** im Menü eines Geräts blendet es aus, **… ausgeblendete Geräte anzeigen** holt es zurück. Die Punkte unten rechts wählen in beiden Listen aus, um mehrere hinzugefügte Kameras auf einmal zu entfernen oder mehrere entdeckte Geräte auszublenden.
 
 <Shot src="/img/cameras/discovered-devices.png" alt="Kameras-Seite mit entdeckten Geräten" />
 <Shot src="/img/cameras/connect-dialog.png" alt="Verbinden-Dialog mit Benutzername und Passwort" />
@@ -56,17 +56,17 @@ Eine Quelle genügt; ein niedriger aufgelöster Stream entlastet Raster und Wied
 
 ### Quellen-Optionen
 
-Der Dialog zeigt pro Quelle **Audiospur** und bei mehreren Quellen **Für Snapshot verwenden**. **Streams bereithalten** unter [Betrieb](#betrieb) schaltet Hot Modus und Vorladen für alle Quellen. Die übrigen Optionen findest du in den Einstellungen der Kamera unter **Quellen**.
+Der Dialog zeigt pro Quelle **Audiospur** und bei mehreren Quellen **Für Snapshot verwenden**. **Streams bereithalten** unter [Betrieb](#betrieb) schaltet Hot-Modus und Vorladen für alle Quellen. Die übrigen Optionen findest du in den Einstellungen der Kamera unter **Quellen**.
 
 - **Für Snapshot verwenden.** Die Snapshots der Kamera kommen von dieser Quelle: die Karten, Home Assistant, HomeKit, Automationen und die API. Eine Quelle mit der Rolle **Snapshot** geht immer vor. Ohne beides kommen sie vom Stream mit der niedrigsten Auflösung, schalte es also für den Hauptstream ein, wenn du schärfere willst.
-- **Hot Modus.** Hält die Verbindung zur Kamera dauerhaft aktiv, sodass es beim Öffnen eines Streams keine Reconnect-Verzögerung gibt.
+- **Hot-Modus.** Hält die Verbindung zur Kamera dauerhaft aktiv, sodass es beim Öffnen eines Streams keine Reconnect-Verzögerung gibt.
 - **Vorladen.** Lädt den Stream vor, sodass die Kamera-Ansicht mit minimaler Verzögerung öffnet.
 - **Audiospur.** Ausgeschaltet wird die Audiospur dieser Quelle entfernt. Standardmäßig an.
 - **Gegensprechen.** Ausgeschaltet wird der Rücksprechkanal dieser Quelle entfernt, camera.ui fordert ihn bei der Kamera gar nicht erst an. Standardmäßig an.
 - **Stream-Timeout.** Sekunden ohne Video, bevor der Stream neu verbunden wird. Leer sind es 5 Sekunden bei einer selbst eingetragenen Kamera und 60 bei einer Quelle aus einem Plugin, weil das Plugin seine Kamera ohnehin überwacht.
 - **Verbindungs-Timeout.** Sekunden, die die Kamera für jeden Verbindungsschritt bekommt. Für langsam aufwachende Kameras erhöhen, etwa ein Batteriemodell. Leer bedeutet 5.
 
-Mit aktivem Hot Modus und Vorladen öffnet ein Stream nahezu sofort, egal ob die Kamera H.264 oder H.265 nutzt.
+Mit aktivem Hot-Modus und Vorladen öffnet ein Stream nahezu sofort, egal ob die Kamera H.264 oder H.265 nutzt.
 
 ## Betrieb
 
@@ -74,12 +74,12 @@ Mit aktivem Hot Modus und Vorladen öffnet ein Stream nahezu sofort, egal ob die
 
 | | Netz, lokal | Akku | Cloud |
 |---|---|---|---|
-| Aktivitätsmodus | Immer An | Standby | Standby |
+| Aktivitätsmodus | Immer an | Standby | Standby |
 | Neues Bild | Regelmäßig | Nur auf Anfrage | Beim Ansehen |
-| Aufnahmemodus | Continuous | Ad-hoc | Ad-hoc |
+| Aufnahmemodus | Durchgehend | Ad-hoc | Ad-hoc |
 | Streams bereithalten | an | aus | aus |
 
-Eine Akku-Kamera, die über eine Cloud streamt, bekommt die Akku-Werte. Jeder Wert lässt sich im Dialog und später in den Einstellungen der Kamera ändern. **Streams bereithalten** schaltet Hot Modus und Vorladen für alle Quellen.
+Eine Akku-Kamera, die über eine Cloud streamt, bekommt die Akku-Werte. Jeder Wert lässt sich im Dialog und später in den Einstellungen der Kamera ändern. **Streams bereithalten** schaltet Hot-Modus und Vorladen für alle Quellen.
 
 ## Plugins
 

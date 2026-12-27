@@ -21,7 +21,7 @@ The other filters:
 - **Camera and time range.**
 - **Rooms.** Selects the cameras placed in those rooms on the [floor plan](/cameras/floor-plan).
 - **Labels.** Person, vehicle, animal, or other.
-- **Trigger.** Motion, a doorbell, a sensor, or a sound. Under **Audio** you can pick single sounds, such as **Gunshot** or **Glass Break**.
+- **Trigger.** Motion, a doorbell, a sensor, or a sound. Under **Audio** you can pick single sounds, such as **Gunshot** or **Glass break**.
 - **Attributes.** Events that contain a face or a license plate.
 - **Vehicles.** Color and type of a vehicle, read from the picture. See [Find an object](/detection/find-object#vehicle-color-and-type).
 - **Confidence.** Hide low-confidence detections.
@@ -63,8 +63,8 @@ Admins can delete events here: **Delete event** in a card's dots menu removes th
 The search in the filter sidebar has one field, and the buttons above it switch what it searches. A running search stays when you switch.
 
 - **Search.** Labels, names, plates and the text of AI descriptions, as you type.
-- **AI Search.** Moments by description, like "a person carrying a package". See [Semantic search](/detection/semantic-search).
-- **Ask the assistant.** With the [assistant](/assistant/) set up. Type the search in your own words ("cars in the driveway yesterday", "favorites with the doorbell", "episodes from the entrance in the last hour") and it sets the filters below: cameras and rooms, time range, event types, vehicle color and type, sensors, favorites, and an AI Search when the words describe a scene the labels cannot. A note under the box says what the filters cannot express, an exact day for example.
+- **AI search.** Moments by description, like "a person carrying a package". See [Semantic search](/detection/semantic-search).
+- **Ask the assistant.** With the [assistant](/assistant/) set up. Type the search in your own words ("cars in the driveway yesterday", "favorites with the doorbell", "episodes from the entrance in the last hour") and it sets the filters below: cameras and rooms, time range, event types, vehicle color and type, sensors, favorites, and an AI search when the words describe a scene the labels cannot. A note under the box says what the filters cannot express, an exact day for example.
 - **Search by picture.** Admins only. A picture of a person or a vehicle, see [Find an object](/detection/find-object#search-by-picture).
 
 ## Heatmap

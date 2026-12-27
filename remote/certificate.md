@@ -12,7 +12,7 @@ The mobile apps, the [Apple TV app](/install/tv) and remote workers verify the s
 
 Your certificate is served only when a client asks for a name it covers. Everything else, including every connection to an IP address, still gets the internal one.
 
-The internal certificate covers `127.0.0.1`, the machine's private network addresses, and whatever you picked under **Settings → Remote Access → Network**: the server addresses and the local address. A public address is only included when you select it there. Changing those reissues the certificate, so a browser exception stored for the old one no longer applies and the warning returns. Devices that installed the [downloaded certificate](/admin/system#certificates) keep trusting the server, because the certificate authority stays the same until a [backup restore](/admin/backup#restoring).
+The internal certificate covers `127.0.0.1`, the machine's private network addresses, and whatever you picked under **Settings → Remote access → Network**: the server addresses and the local address. A public address is only included when you select it there. Changing those reissues the certificate, so a browser exception stored for the old one no longer applies and the warning returns. Devices that installed the [downloaded certificate](/admin/system#certificates) keep trusting the server, because the certificate authority stays the same until a [backup restore](/admin/backup#restoring).
 
 ## Uploading your own
 

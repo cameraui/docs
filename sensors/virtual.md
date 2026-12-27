@@ -43,25 +43,25 @@ The sensor starts in its idle state: off, closed, locked, or disarmed, depending
 - **Garage.** Open or closed.
 - **Cover.** Open or closed. Capabilities: position, tilt.
 - **Valve.** Open or closed. Capabilities: position.
-- **Security System.** Off, Home, Away, or Night.
+- **Security system.** Off, Home, Away, or Night.
 - **Thermostat.** A mode and a target temperature. Capabilities: temperature range, activity, humidity reading, target humidity.
 - **Fan.** On or off. Capabilities: speed, direction, swing.
 - **Humidifier.** On or off and a target humidity. Capabilities: humidity reading, activity.
-- **Air Purifier.** On or off. Capabilities: state, speed, auto mode, child lock, filter state.
-- **Water Heater.** A mode and a target temperature. Capabilities: away mode.
-- **Robot Vacuum.** Commands such as start and dock. The activity follows the command: after start it cleans, after dock it is docked.
-- **Lawn Mower.** Commands such as start and dock. The activity follows the command: after start it mows, after dock it is docked.
-- **Media Player.** Commands such as play and pause. Capabilities: on and off, volume, mute, inputs, now playing. The state follows the command: after play it plays, after pause it is paused, after stop it is idle.
+- **Air purifier.** On or off. Capabilities: state, speed, auto mode, child lock, filter state.
+- **Water heater.** A mode and a target temperature. Capabilities: away mode.
+- **Robot vacuum.** Commands such as start and dock. The activity follows the command: after start it cleans, after dock it is docked.
+- **Lawn mower.** Commands such as start and dock. The activity follows the command: after start it mows, after dock it is docked.
+- **Media player.** Commands such as play and pause. Capabilities: on and off, volume, mute, inputs, now playing. The state follows the command: after play it plays, after pause it is paused, after stop it is idle.
 - **Scene.** A run you trigger. It ends on its own a second later.
 - **Temperature.** A temperature reading.
 - **Humidity.** A humidity reading.
 - **Gas.** Clear or triggered.
-- **Carbon Monoxide.** Clear or triggered.
+- **Carbon monoxide.** Clear or triggered.
 - **Heat.** Clear or triggered.
 - **Cold.** Clear or triggered.
 - **Vibration.** Clear or triggered.
 - **Tamper.** Clear or triggered.
-- **Glass Break.** Clear or triggered.
+- **Glass break.** Clear or triggered.
 - **Problem.** Clear or triggered.
 - **Power.** Clear or triggered.
 - **Illuminance.** A light-level reading in lux.
@@ -69,11 +69,11 @@ The sensor starts in its idle state: off, closed, locked, or disarmed, depending
 
 ## Control it
 
-Doorbell, Switch, Outlet, Light, Siren, Lock, Garage, Cover, Valve, Security System, Thermostat, Fan, Humidifier, Air Purifier, Water Heater, Robot Vacuum, Lawn Mower, Media Player and Scene get the same controls as plugin-provided ones (see [Controls & states](/sensors/controls)): on an assigned camera's **Overview** tab, and in the sensor's edit dialog on the **Sensors** page, which also covers sensors assigned to no camera.
+Doorbell, Switch, Outlet, Light, Siren, Lock, Garage, Cover, Valve, Security system, Thermostat, Fan, Humidifier, Air purifier, Water heater, Robot vacuum, Lawn mower, Media player and Scene get the same controls as plugin-provided ones (see [Controls & states](/sensors/controls)): on an assigned camera's **Overview** tab, and in the sensor's edit dialog on the **Sensors** page, which also covers sensors assigned to no camera.
 
-Contact, Occupancy, Presence, Smoke, Leak, Temperature, Humidity, Gas, Carbon Monoxide, Heat, Cold, Vibration, Tamper, Glass Break, Problem, Power, Illuminance, and CO₂ are read-only. Their value comes from an automation.
+Contact, Occupancy, Presence, Smoke, Leak, Temperature, Humidity, Gas, Carbon monoxide, Heat, Cold, Vibration, Tamper, Glass break, Problem, Power, Illuminance, and CO₂ are read-only. Their value comes from an automation.
 
-Lock, Garage, Cover, Valve and Security System switch immediately, with no "locking" or "opening" state in between, also when an automation or Home Assistant sets them. A cover or valve with a position moves there at once and counts as open above 0 %. Where a humidifier, air purifier or thermostat reports its activity, it shows idle while it runs and off when it is off.
+Lock, Garage, Cover, Valve and Security system switch immediately, with no "locking" or "opening" state in between, also when an automation or Home Assistant sets them. A cover or valve with a position moves there at once and counts as open above 0 %. Where a humidifier, air purifier or thermostat reports its activity, it shows idle while it runs and off when it is off.
 
 The last state survives a restart.
 

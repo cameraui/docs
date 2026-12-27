@@ -6,7 +6,7 @@ title: Instances
 
 <Shot src="/img/admin/instances.png" alt="The instances list" />
 
-An **instance** is another camera.ui server saved here, so you can switch to it without logging in again. Manage them in **Instances** (in the menu). Instances are separate, full servers; to make a second machine share the load of *this* server instead, see [Workers](/admin/workers).
+An **instance** is another camera.ui server saved here, so you can switch to it without signing in again. Manage them in **Instances** (in the menu). Instances are separate, full servers; to make a second machine share the load of *this* server instead, see [Workers](/admin/workers).
 
 - **Add an instance** with a name, its URL, and a username and password for it.
 - **In a browser** the other server has to allow the address you open camera.ui at here. Add it there under **Allowed websites** in the **Reverse proxy** card, `https://192.168.1.10:3443` for example, see [Other websites](/remote/reverse-proxy#other-websites). Until then the instance's card shows **Blocked**. The mobile app doesn't need this.

@@ -95,7 +95,7 @@ server {
 
 ## Proxy on another machine
 
-For the session lists to show the client's address behind a proxy on another host, add the proxy under **Trusted proxies** in the **Reverse proxy** card under **Settings → Remote Access**. An entry is an IP address or a range like `10.0.0.0/24`, and it applies on save. A listed address can pass on any client address it likes, so list the proxy and nothing else.
+For the session lists to show the client's address behind a proxy on another host, add the proxy under **Trusted proxies** in the **Reverse proxy** card under **Settings → Remote access**. An entry is an IP address or a range like `10.0.0.0/24`, and it applies on save. A listed address can pass on any client address it likes, so list the proxy and nothing else.
 
 In Docker, `CAMERA_UI_TRUSTED_PROXIES=10.0.0.5` sets the list instead, with several entries separated by commas. The field then names the variable and stays locked, and camera.ui skips an entry it can't read and names it in the log.
 
@@ -115,11 +115,11 @@ Cameras show a placeholder, the event row never fills, and nothing updates. That
 
 ## Behind a login proxy
 
-With Pangolin, Authelia or another proxy that asks for its own login, page loads always go through the proxy, so it can ask again once its session runs out. If a browser still stays on **Cannot reach your home server**, clear its site data for camera.ui once and open the page again. To skip the camera.ui login behind such a proxy, see [Sign-in through a proxy](/remote/proxy-sign-in).
+With Pangolin, Authelia or another proxy that asks for its own login, page loads always go through the proxy, so it can ask again once its session runs out. If a browser still stays on **Cannot reach your home server**, clear its site data for camera.ui once and open the page again. To skip the camera.ui sign-in behind such a proxy, see [Sign-in through a proxy](/remote/proxy-sign-in).
 
 ## Telling camera.ui about the address
 
-Once the proxy works, enter the public address under **Settings → Remote Access** as described in [Custom domain](/remote/custom-domain).
+Once the proxy works, enter the public address under **Settings → Remote access** as described in [Custom domain](/remote/custom-domain).
 
 If the proxy also answers on your own network, put its address into **Local address** in the **Network** card on the same page, for example `https://camera.home.lan`. Apps then talk to the proxy at home instead of the server's IP. Apps that connect through [camera.ui Cloud](/remote/cloud) do this only for a local name, one ending in `.lan`, `.local` or `.home.arpa` for example, or one without a dot. They treat any other name as an internet address. The proxy needs a certificate for that name and has to pass WebSocket connections through, the same as for outside access. It also has to forward `OPTIONS` requests to camera.ui and pass its `Access-Control-*` headers on unchanged, since the apps call it from another origin. Otherwise they take the internet path at home. Camera streams keep using the IP addresses in **Server addresses** above, so leave those alone.
 

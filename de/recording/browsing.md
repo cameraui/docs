@@ -21,13 +21,13 @@ Die weiteren Filter:
 - **Kamera und Zeitraum.**
 - **Räume.** Wählt die Kameras aus, die im [Grundriss](/de/cameras/floor-plan) in diesen Räumen stehen.
 - **Labels.** Person, Fahrzeug, Tier oder Sonstige.
-- **Auslöser.** Bewegung, eine Türklingel, ein Sensor oder ein Geräusch. Unter **Audio** lassen sich einzelne Geräusche wählen, etwa **Schuss** oder **Glasbruch**.
+- **Trigger.** Bewegung, eine Türklingel, ein Sensor oder ein Geräusch. Unter **Audio** lassen sich einzelne Geräusche wählen, etwa **Schuss** oder **Glasbruch**.
 - **Attribute.** Ereignisse, die ein Gesicht oder ein Kennzeichen enthalten.
 - **Fahrzeuge.** Farbe und Typ eines Fahrzeugs, aus dem Bild gelesen. Siehe [Objekt suchen](/de/detection/find-object#farbe-und-typ-von-fahrzeugen).
 - **Konfidenz.** Erkennungen mit niedriger Konfidenz ausblenden.
 - **Rastersuche.** Ist genau eine Kamera ausgewählt, kannst du einen Bereich auf ihrem Snapshot markieren, um nur Ereignisse anzuzeigen, die in diesem Teil des Bildes erkannt wurden.
 
-Ohne gewähltes Label und ohne Auslöser zeigt die Liste die Ereignisse aus [Was die Ansichten zeigen](/de/detection/events-and-detections#was-die-ansichten-zeigen). Die Filter werden in deinem Konto gespeichert, die Suche und der Zeitraum nicht.
+Ohne gewähltes Label und ohne Trigger zeigt die Liste die Ereignisse aus [Was die Ansichten zeigen](/de/detection/events-and-detections#was-die-ansichten-zeigen). Die Filter werden in deinem Konto gespeichert, die Suche und der Zeitraum nicht.
 
 ## Ansichtsoptionen
 
@@ -54,9 +54,9 @@ Der Stern auf einer Aufnahme- oder Episoden-Karte behält diesen Moment: Die aut
 
 ## Auswählen und löschen
 
-Admins können Ereignisse hier löschen: **Ereignis löschen** im Punkte-Menü einer Karte entfernt dieses Ereignis, der Punkte-Button in der Ecke startet den Auswahlmodus für mehrere oder alle geladenen. Episoden lassen sich mit auswählen, eine gelöschte Episode nimmt ihre Ereignisse mit. Gelöschte Ereignisse verschwinden überall auf einmal: Home, Timeline, diese Liste und jeder offene Browser. Verliert eine Episode eines ihrer Ereignisse, bekommt sie eine neue Beschreibung und fehlt bis dahin in den Listen.[^delete-disk]
+Admins können Ereignisse hier löschen: **Ereignis löschen** im Punkte-Menü einer Karte entfernt dieses Ereignis, der Punkte-Button in der Ecke startet den Auswahlmodus für mehrere oder alle geladenen. Episoden lassen sich mit auswählen, eine gelöschte Episode nimmt ihre Ereignisse mit. Gelöschte Ereignisse verschwinden überall auf einmal: Startseite, Zeitleiste, diese Liste und jeder offene Browser. Verliert eine Episode eines ihrer Ereignisse, bekommt sie eine neue Beschreibung und fehlt bis dahin in den Listen.[^delete-disk]
 
-**Aufnahme löschen** entfernt das Ereignis samt Video sofort. Das funktioniert wie [Bereich löschen](/de/recording/timeline-playback#bereich-löschen) auf der Timeline: minutenweise, andere Ereignisse in diesen Minuten fallen also mit weg, und die letzten Minuten lassen sich noch nicht löschen.
+**Aufnahme löschen** entfernt das Ereignis samt Video sofort. Das funktioniert wie [Bereich löschen](/de/recording/timeline-playback#bereich-löschen) auf der Zeitleiste: minutenweise, andere Ereignisse in diesen Minuten fallen also mit weg, und die letzten Minuten lassen sich noch nicht löschen.
 
 ## Suche
 
@@ -64,7 +64,7 @@ Die Suche in der Filter-Seitenleiste hat ein Feld, die Knöpfe darüber schalten
 
 - **Suche.** Labels, Namen, Kennzeichen und der Text von KI-Beschreibungen, schon beim Tippen.
 - **KI-Suche.** Momente per Beschreibung, etwa „eine Person, die ein Paket trägt". Siehe [Semantische Suche](/de/detection/semantic-search).
-- **Assistent fragen.** Wenn der [Assistent](/de/assistant/) eingerichtet ist. Schreib die Suche in eigenen Worten („Autos in der Einfahrt gestern", „Favoriten mit Klingel", „Episoden vom Eingang der letzten Stunde") und die Filter darunter werden gesetzt: Kameras und Räume, Zeitraum, Ereignistypen, Farbe und Typ von Fahrzeugen, Sensoren, Favoriten und eine KI-Suche, wenn die Worte eine Szene beschreiben, die die Labels nicht abdecken. Ein Hinweis unter dem Feld sagt, was die Filter nicht ausdrücken können, etwa einen genauen Tag.
+- **Assistenten fragen.** Wenn der [Assistent](/de/assistant/) eingerichtet ist. Schreib die Suche in eigenen Worten („Autos in der Einfahrt gestern", „Favoriten mit Klingel", „Episoden vom Eingang der letzten Stunde") und die Filter darunter werden gesetzt: Kameras und Räume, Zeitraum, Ereignistypen, Farbe und Typ von Fahrzeugen, Sensoren, Favoriten und eine KI-Suche, wenn die Worte eine Szene beschreiben, die die Labels nicht abdecken. Ein Hinweis unter dem Feld sagt, was die Filter nicht ausdrücken können, etwa einen genauen Tag.
 - **Suche per Bild.** Nur für Admins. Ein Bild einer Person oder eines Fahrzeugs, siehe [Objekt suchen](/de/detection/find-object#suche-per-bild).
 
 ## Heatmap

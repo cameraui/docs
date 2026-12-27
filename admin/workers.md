@@ -22,13 +22,13 @@ Master and worker can mix installation types: a Docker server with a [desktop ap
 
 ## Enable workers
 
-Turn on **Enable Workers** on the master and set a **Master Address**, the LAN IP or hostname other machines use to reach this server. Workers can't be enabled without an address. A **Worker Connection Port** (default `7422`) is also required; changing it later means already-paired workers must be re-paired.
+Turn on **Enable workers** on the master and set a **Master address**, the LAN IP or hostname other machines use to reach this server. Workers can't be enabled without an address. A **Worker connection port** (default `7422`) is also required; changing it later means already-paired workers must be re-paired.
 
-A new master address needs no new pairing. Set it as the master address on each worker and restart the worker: it checks that the master behind the address is the one it was paired with and connects there. This works for the master's private IPs and the **Master Address** set here. In the same local network a worker finds the master by itself, for example after a [move](/admin/backup#moving-to-another-server): when the master has not answered for a minute, the worker looks for it on the network and restarts to connect there.[^discovery]
+A new master address needs no new pairing. Set it as the master address on each worker and restart the worker: it checks that the master behind the address is the one it was paired with and connects there. This works for the master's private IPs and the **Master address** set here. In the same local network a worker finds the master by itself, for example after a [move](/admin/backup#moving-to-another-server): when the master has not answered for a minute, the worker looks for it on the network and restarts to connect there.[^discovery]
 
 ## Pair a worker
 
-**Generate Pairing Code** creates a one-time code (valid for 15 minutes) and a configuration snippet:
+**Generate pairing code** creates a one-time code (valid for 15 minutes) and a configuration snippet:
 
 ```yaml
 worker:

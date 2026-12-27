@@ -18,7 +18,7 @@ Switch **Enabled** on and fill in the connection. Every save restarts the connec
 
 ### Built-in broker
 
-camera.ui starts the broker on **Port** (default `1883`). **Broker address** shows where devices connect, `mqtt://<server host>:<port>`, and they log in with:
+camera.ui starts the broker on **Port** (default `1883`). **Broker address** shows where devices connect, `mqtt://<server host>:<port>`, and they sign in with:
 
 - **Username.** Defaults to `cameraui`.
 - **Password.** Generated randomly on first start, replaceable with your own.[^anon]

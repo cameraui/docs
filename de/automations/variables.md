@@ -17,7 +17,7 @@ Jeder Trigger füllt Variablen, die spätere Schritte als <span v-pre>`{{event.l
 | `event.cameraName` | Name der Kamera |
 | `event.state` | `active`, wenn das Ereignis vorbei ist `ended` |
 | `event.types` | Alles, was das Ereignis bisher enthielt, durch Kommas getrennt[^types] |
-| `event.type` | Erster Eintrag von `event.types`, meist der Auslöser des Ereignisses: `motion` oder `audio` |
+| `event.type` | Erster Eintrag von `event.types`, meist der Trigger des Ereignisses: `motion` oder `audio` |
 | `event.label` | Das erkannte Objekt (`person`, `vehicle`, `animal`), sonst das Ergebnis des Klassifizierers, sonst das Audio-Ereignis, sonst `event.type` |
 | `event.confidence` | Bester Wert von `0` bis `1`, `0`, wenn nichts einen gemeldet hat (reine Bewegung) |
 | `event.faces` | Erkannte Namen, durch Kommas getrennt |
@@ -97,8 +97,8 @@ Ein Webhook wird mit `POST` und einem JSON-Objekt als Body aufgerufen, mit dem H
 
 | Variable | Schritt | Wert |
 |---|---|---|
-| `snapshot` | **Schnappschuss** | Das JPEG als Base64 |
-| `snapshot.base64` | **Schnappschuss** | Das JPEG als Data-URL, `data:image/jpeg;base64,…` |
+| `snapshot` | **Snapshot aufnehmen** | Das JPEG als Base64 |
+| `snapshot.base64` | **Snapshot aufnehmen** | Das JPEG als Data-URL, `data:image/jpeg;base64,…` |
 | `http.status` | **HTTP-Anfrage** | Statuscode, etwa `200` |
 | `http.body` | **HTTP-Anfrage** | Die Antwort als Text, Base64 bei Bildern und anderen Binärdaten |
 | `http.base64` | **HTTP-Anfrage** | Eine binäre Antwort als Data-URL |
@@ -107,16 +107,16 @@ Ein Webhook wird mit `POST` und einem JSON-Objekt als Body aufgerufen, mit dem H
 | `plugin.labels` | **Plugin-Aufruf** | Gefundene Labels, durch Kommas getrennt |
 | `plugin.detections`, `plugin.result` | **Plugin-Aufruf** | Die Erkennungen und das ganze Ergebnis als JSON |
 | `plugin.durationMs` | **Plugin-Aufruf** | Laufzeit in Millisekunden |
-| `assistant.answer` | **Assistent fragen** | Die Antwort als Text |
-| `assistant.replied` | **Assistent fragen** | `false`, wenn der Assistent nichts Mitteilenswertes fand |
+| `assistant.answer` | **Assistenten fragen** | Die Antwort als Text |
+| `assistant.replied` | **Assistenten fragen** | `false`, wenn der Assistent nichts Mitteilenswertes fand |
 | `camera.id`, `camera.name` | **Kamera-Steuerung**, **Aufnehmen** | Die geänderte oder aufnehmende Kamera |
 | `previous.success` | Die meisten Aktionen | `true` oder `false` für den zuletzt ausgeführten Schritt |
 | `previous.result` | Die meisten Aktionen | `snapshot_captured`, `snapshot_failed`, `detected`, `not_detected`, `no_response`, `assistant_replied` oder `assistant_silent` |
 | `wait.timedOut` | **Warten auf** | `true`, wenn die Zeit abgelaufen ist |
 | `wait.property`, `wait.value` | **Warten auf** einen Sensorwert | Die Eigenschaft und der Wert, der kam |
 | `wait.label`, `wait.confidence`, `wait.faces`, `wait.plates`, `wait.cameraId`, `wait.cameraName`, `wait.eventId` | **Warten auf** eine Erkennung | Die Erkennung, die kam, wie die `event.*`-Werte |
-| `automation.output` | **Automatisierung** mit **Warten, bis fertig** | Die **Ausgabe** der anderen Automation als JSON |
-| `automation.output.<label>` | **Automatisierung** mit **Warten, bis fertig** | Jedes ihrer Felder, ein Leerzeichen oder Sonderzeichen im Label wird zu `_` |
+| `automation.output` | **Automation** mit **Warten, bis fertig** | Die **Ausgabe** der anderen Automation als JSON |
+| `automation.output.<label>` | **Automation** mit **Warten, bis fertig** | Jedes ihrer Felder, ein Leerzeichen oder Sonderzeichen im Label wird zu `_` |
 
 **HTTP-Anfrage** schlägt fehl, wenn der andere Dienst länger als 30 Sekunden braucht oder mit mehr als 10 MB antwortet. Nur die ersten 100 Felder einer JSON-Antwort werden zu Variablen.
 

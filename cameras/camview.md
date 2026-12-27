@@ -10,7 +10,7 @@ Camview shows several cameras at once in a grid.
 
 ## Create a layout
 
-1. Open **Camview**, open the view menu at the top left and select **New View**. Before your first view there is no menu yet, the plus at the bottom right starts it.
+1. Open **Camview**, open the view menu at the top left and select **New view**. Before your first view there is no menu yet, the plus at the bottom right starts it.
 2. Give the view a name and pick a grid size, from a single camera up to 64 in an 8x8 grid.
 3. Select **Next** and fill the empty places as described below.
 
@@ -69,7 +69,7 @@ A bar at the bottom of the grid controls every camera in the view together. The 
 - Pick the streaming mode for all (Auto, WebRTC, MSE).
 - Mute or unmute all.
 - Turn the detection markers on or off.
-- Pick one activity mode for all (Always On, Standby, Activity), or **Per Camera** to let each camera keep its own [activity mode](/cameras/live-view#activity-mode-always-on-and-standby). Per Camera is the default. Each view remembers its mode, a tile with its own mode keeps it.
+- Pick one activity mode for all (Always on, Standby, Activity), or **Per camera** to let each camera keep its own [activity mode](/cameras/live-view#activity-mode-always-on-and-standby). Per camera is the default. Each view remembers its mode, a tile with its own mode keeps it.
 - Fullscreen the whole grid.
 
 With a tile expanded, resolution, streaming mode, sound and the microphone act on that camera only.
@@ -92,7 +92,7 @@ The fullscreen button in a tile's control bar shows that camera alone. There the
 
 Open the timeline to scrub through recordings for the whole view at the same time, with playback kept in sync across every camera. See [Timeline & playback](/recording/timeline-playback).
 
-With a single camera in the view, or one tile expanded, the timeline also has **Export** for that camera, as on the camera page. See [Export & download](/recording/export).
+With a single camera in the view, or one tile expanded, the timeline also has **Export recordings** for that camera, as on the camera page. See [Export & download](/recording/export).
 
 ## Find objects across the grid
 

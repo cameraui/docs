@@ -4,13 +4,13 @@ title: Face recognition
 
 # Face recognition
 
-Face recognition spots faces on your cameras, recognizes people you have enrolled, and groups the ones it doesn't know yet.[^license] It builds on [object detection](/detection/ai-backends), and the camera needs an AI backend in two places under its **Plugins** tab: **Face** finds the faces, **Face Recognition** turns each one into something camera.ui can compare. Without the second one faces are found but never named. If the camera detects objects itself without reporting where they are (many Reolink models), enable [Object Assist](/detection/ai-backends#object-assist) so faces get a proper crop.
+Face recognition spots faces on your cameras, recognizes people you have enrolled, and groups the ones it doesn't know yet.[^license] It builds on [object detection](/detection/ai-backends), and the camera needs an AI backend in two places under its **Plugins** tab: **Face** finds the faces, **Face recognition** turns each one into something camera.ui can compare. Without the second one faces are found but never named. If the camera detects objects itself without reporting where they are (many Reolink models), enable [Object assist](/detection/ai-backends#object-assist) so faces get a proper crop.
 
 <Shot src="/img/detection/faces-view.png" alt="Faces view with known and unknown faces" />
 
 ## Enrolling a known face
 
-In the **Faces** view (sections **Known Faces** and **Unknown Faces**), **Add Face** takes a **name** and a clear photo of the person; **Enroll** rejects a photo without a face. From then on the person is recognized in new events, with their name as an attribute on detections.
+In the **Faces** view (sections **Known faces** and **Unknown faces**), **Add face** takes a **name** and a clear photo of the person; **Enroll** rejects a photo without a face. From then on the person is recognized in new events, with their name as an attribute on detections.
 
 <Shot src="/img/detection/faces-enroll.png" alt="Enroll face dialog" />
 
@@ -18,7 +18,7 @@ In the **Faces** view (sections **Known Faces** and **Unknown Faces**), **Add Fa
 
 - **Camera position.** Mount a camera meant for faces at about head height, or with a shallow angle. Looking down steeply it sees forehead and hair, different people start to look alike, and recognition mixes them up.
 - **Pictures per person.** At least 10 pictures are recommended, from different situations (daylight, night, with a cap). Every further look up to the maximum helps. With fewer the person is often missed, their card and their dialog point it out.
-- **Unclear faces get no name.** A face seen from the side, from above, or blurred is neither named nor collected under Unknown Faces. The person is recognized in the next picture that shows them clearly.
+- **Unclear faces get no name.** A face seen from the side, from above, or blurred is neither named nor collected under Unknown faces. The person is recognized in the next picture that shows them clearly.
 - **Small faces.** A face smaller than about 40 pixels in the camera picture is too small to recognize.
 - **One picture is not enough.** A person the camera follows gets a name once three pictures of the face agree, and camera.ui looks again whenever the face shows bigger or clearer, so a good view late in a long visit still counts. When the pictures disagree, the person stays unnamed rather than getting someone else's name. A picture about as close to two enrolled people counts for neither. On a camera whose own AI reports people, faces are only read on its reports, and one picture names them.
 - **A name in doubt waits for a new picture.** After two people cross, when someone starts moving again or comes back after the camera lost sight of them, and when a picture matches someone else, the name stays hidden until a new picture of the face confirms it. If that picture matches someone else too, the event gets a second face for that person, and the first keeps its name.
@@ -26,7 +26,7 @@ In the **Faces** view (sections **Known Faces** and **Unknown Faces**), **Add Fa
 
 ## A person's pictures
 
-A person under **Known Faces** opens with their training pictures. A mark on a picture says what it does to recognition, tap it for the reason:
+A person under **Known faces** opens with their training pictures. A mark on a picture says what it does to recognition, tap it for the reason:
 
 - **No clear face.** Turned away, from above or blurred. Such a picture makes recognition worse, remove it.
 - **Recognition can't link it.** To recognition the picture looks no more like the person's other pictures than a stranger's, usually a strong profile or a view from above. It stays with the person but isn't used to recognize anyone. If it shows someone else, remove it.
@@ -36,11 +36,11 @@ A person under **Known Faces** opens with their training pictures. A mark on a p
 
 The person's card already shows how many pictures carry a mark, in red when one of them is unclear or also filed under someone else.
 
-Unknown faces carry the mark too when they are already filed under someone or only partly visible, ignored faces when they are only partly visible. A group and the **Ungrouped** list show how many of their faces carry one, and assigning warns about the same. Unclear faces never reach Unknown Faces in the first place.
+Unknown faces carry the mark too when they are already filed under someone or only partly visible, ignored faces when they are only partly visible. A group and the **Ungrouped** list show how many of their faces carry one, and assigning warns about the same. Unclear faces never reach Unknown faces in the first place.
 
 ## Unknown faces
 
-Faces that don't match anyone enrolled collect under **Unknown Faces**, grouped automatically so the same person's shots cluster together.
+Faces that don't match anyone enrolled collect under **Unknown faces**, grouped automatically so the same person's shots cluster together.
 
 - **Assign a group** to a person to enroll everyone in it at once, or assign a single face.
 - **Discard** groups or faces you don't care about, or clear all ungrouped faces.
@@ -53,7 +53,7 @@ When an event names the wrong person, open that face picture on its recording ca
 
 ## Deleting a person
 
-**Delete Person**, in the person's window or in the menu of their card, removes their pictures and takes their name out of everything recorded so far. Their faces in events turn unknown and no face search finds them anymore, descriptions and episodes say "Person" instead of the name. This runs in the background and goes on after a restart. Events and footage stay. Someone enrolled under the same name later starts clean.
+**Delete person**, in the person's window or in the menu of their card, removes their pictures and takes their name out of everything recorded so far. Their faces in events turn unknown and no face search finds them anymore, descriptions and episodes say "Person" instead of the name. This runs in the background and goes on after a restart. Events and footage stay. Someone enrolled under the same name later starts clean.
 
 ## Ignoring a face
 
@@ -61,7 +61,7 @@ Ignore a face you never want to see again (a passing stranger, the mail carrier)
 
 - **Ignore a face or a whole group.** Unknown faces have an ignore button, a group has **Ignore group** in its menu; selection mode ignores several at once.
 - **New sightings are dropped.** Once someone is ignored, their later shots don't come back as unknown faces.
-- **Ignored faces sit in their own list.** They collect under **Ignored Faces** at the bottom of the Unknown Faces section.
+- **Ignored faces sit in their own list.** They collect under **Ignored faces** at the bottom of the Unknown faces section.
 - **Restore to undo.** **Restore** puts an ignored face back among the unknown faces. New sightings of that person come back once none of their other pictures is still ignored.
 - **Discard to delete.** **Discard** deletes an ignored face right away, without restoring it first. New sightings of that person come back as they do after a restore.
 
@@ -81,7 +81,7 @@ Per camera, [Settings → Detection](/cameras/settings) has two face settings:
 
 The model is a setting of the AI backend (**Face Embedding Model**), shared by all its cameras. After a change camera.ui embeds the enrolled pictures again by itself. **Re-embed faces**, bottom left in the Faces view and admins only, starts it by hand. Recognition is patchy until it finishes. Pictures in which the new model finds no clear face are removed, and the dialog names the people this affected.
 
-To try a model, open the AI backend's page and its **Face Recognition** tab: drop a picture and it shows who camera.ui takes it for and how sure it is.
+To try a model, open the AI backend's page and its **Face recognition** tab: drop a picture and it shows who camera.ui takes it for and how sure it is.
 
 ## Rescanning
 

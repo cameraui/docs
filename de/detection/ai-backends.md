@@ -22,7 +22,7 @@ CoreML, OpenVINO, ONNX und NCNN liefern Objekt-, Gesichts- und Kennzeichen-Erken
 
 ## Modelle und Confidence
 
-In den Plugin-Settings eines Backends wählst du ein **Modell** pro Aufgabe (Objekt, Gesicht, Kennzeichen, Segmentierung, CLIP). **Default** ist das Modell, das das Backend empfiehlt. Eine Kamera folgt dieser Wahl, solange ihr Detektor auf **Global** steht. Soll eine Kamera ein eigenes Modell nutzen, wählst du es in den Einstellungen des Detektors, siehe [Sensoren einrichten](/de/sensors/setup#einstellungen-konfigurieren). Größere Modelle sind genauer, aber schwerer. camera.ui lädt die benötigten Modelle automatisch herunter. Ein Backend lädt ein Modell nur, solange eine Kamera den Detektor [nutzt](/de/sensors/setup#sensoren-für-die-kamera-wählen), der es braucht, und gibt den Speicher frei, sobald keine Kamera ihn mehr nutzt.
+In den Plugin-Einstellungen eines Backends wählst du ein **Modell** pro Aufgabe (Objekt, Gesicht, Kennzeichen, Segmentierung, CLIP). **Default** ist das Modell, das das Backend empfiehlt. Eine Kamera folgt dieser Wahl, solange ihr Detektor auf **Global** steht. Soll eine Kamera ein eigenes Modell nutzen, wählst du es in den Einstellungen des Detektors, siehe [Sensoren einrichten](/de/sensors/setup#einstellungen-konfigurieren). Größere Modelle sind genauer, aber schwerer. camera.ui lädt die benötigten Modelle automatisch herunter. Ein Backend lädt ein Modell nur, solange eine Kamera den Detektor [nutzt](/de/sensors/setup#sensoren-für-die-kamera-wählen), der es braucht, und gibt den Speicher frei, sobald keine Kamera ihn mehr nutzt.
 
 Die Konfidenz wird nicht hier gesetzt, sondern pro Kamera unter [Einstellungen → Erkennung](/de/cameras/settings), für Objekt-, Gesichts- und Kennzeichen-Erkennung gleichermaßen, und eine Änderung greift sofort. Objekte haben einen Wert pro Typ, je zwischen 0,3 und 1: **Personen-Konfidenz**, **Fahrzeug-Konfidenz** und **Tier-Konfidenz**.
 
@@ -30,9 +30,9 @@ Das Backend meldet alles ab 0,25. Unter deinem Wert startet eine Erkennung weder
 
 Welche Objekttypen eine Kamera meldet, legst du in ihren [Objektzonen](/de/cameras/zones-and-masks#objektzonen) fest. Bewegung und Audio sind davon nicht betroffen.
 
-Neben den Konfidenz-Werten liegt **Objekt Timeout** in Sekunden (mindestens 10, Standard 15). Es betrifft nur Kameras, die Objekte selbst melden, etwa viele Reolink-Modelle: Es begrenzt, wie lange so eine Erkennung aktiv bleibt, wenn die Kamera kein Ende-Signal sendet. Frame-basierte Backends ignorieren es.
+Neben den Konfidenz-Werten liegt **Objekt-Timeout** in Sekunden (mindestens 10, Standard 15). Es betrifft nur Kameras, die Objekte selbst melden, etwa viele Reolink-Modelle: Es begrenzt, wie lange so eine Erkennung aktiv bleibt, wenn die Kamera kein Ende-Signal sendet. Frame-basierte Backends ignorieren es.
 
-Darunter liegt **Statische Objekte ignorieren**, standardmäßig an, siehe [Unbewegte Objekte](/de/detection/events-and-detections#unbewegte-objekte).
+Darunter liegt **Stehende Objekte ignorieren**, standardmäßig an, siehe [Unbewegte Objekte](/de/detection/events-and-detections#unbewegte-objekte).
 
 ## Wohin die Erkennung schaut
 
@@ -42,9 +42,9 @@ Bewegt sich nichts, geht der ganze Frame durch. Das gilt auch, wenn jedes Fenste
 
 ## Was Erkennung kostet
 
-**Metrics → Kameras** zeigt zwei Tabellen. Die erste ist die Prozess-Tabelle, eine Zeile pro Kamera, mit CPU und Speicher. Die zweite, **Erkennung**, zeigt, wohin die Zeit geht:
+**Metriken → Kameras** zeigt zwei Tabellen. Die erste ist die Prozess-Tabelle, eine Zeile pro Kamera, mit CPU und Speicher. Die zweite, **Erkennung**, zeigt, wohin die Zeit geht:
 
-- **Decode**, die Zeit für ein Bild: erst der Analyse-Stream, dann der hochauflösende.
+- **Decoding**, die Zeit für ein Bild: erst der Analyse-Stream, dann der hochauflösende.
 - **Verarbeitung**, das Skalieren auf die Modelleingabe und das Zurückrechnen in Boxen. Bei einer Kamera ohne Objekterkennung steht dort das Skalieren für die Bewegungserkennung.
 - **Transport**, die Zeit, die Bild und Ergebnis zum Plugin und zurück brauchen.
 - **Netzwerk**, die Bitrate der Bilder, die über das Netzwerk an Erkennungs-Plugins auf einer anderen Maschine gehen, dahinter diese Plugins. Siehe [Worker-Zuweisungen](/de/admin/worker-assignments#kameras).
@@ -53,13 +53,13 @@ Bewegt sich nichts, geht der ganze Frame durch. Das gilt auch, wenn jedes Fenste
 - **Erkennungen**, gefundene Objekte pro analysiertem Bild.
 - **Zoom**, der Anteil der Objekterkennungen, die auf gezoomte Bewegungsfenster statt aufs ganze Bild geschaut haben, dahinter die Anzahl Fenster pro gezoomtem Bild.
 
-<Shot src="/img/admin/metrics-detection.png" alt="Die Erkennungs-Tabelle unter Metrics, Kameras" />
+<Shot src="/img/admin/metrics-detection.png" alt="Die Erkennungs-Tabelle unter Metriken, Kameras" />
 
 **Inferenz anzeigen** schaltet dieselbe Tabelle auf die Zeit innerhalb jedes Detektors um: **Bewegung**, **Objekt**, **Gesicht**, **Erkennung**, **Re-ID**, **Kennzeichen**, **Klassifizierer** und **CLIP**. Zeig auf eine Zelle, um Plugin, Modell und Gerät zu sehen; eine Kamera auf einem [Worker](/de/admin/workers) nennt diesen Worker. Die Werte sind Durchschnitte seit dem Start der Kamera; nach einem Modellwechsel **Zurücksetzen**. **Kopieren** legt beide Ansichten für jede Kamera als Text in die Zwischenablage.
 
 ### Benchmark
 
-**Benchmark** belastet den Objekt-Detektor der gewählten Kameras mit Testbildern und meldet, wie viele Erkennungen pro Sekunde die Maschine schafft, insgesamt und je Kamera, mit Plugin, Modell und Gerät jeder Kamera. **Im Plugin gleichzeitig** zeigt, wie viele der Aufrufe unter **Unterwegs** das Plugin im Schnitt gleichzeitig angenommen hat: Bei 1 nimmt es eine Erkennung nach der anderen. **Kopieren** legt das Ergebnis in die Zwischenablage.
+**Benchmark** belastet den Objekt-Detektor der gewählten Kameras mit Testbildern und meldet, wie viele Erkennungen pro Sekunde die Maschine schafft, insgesamt und je Kamera, mit Plugin, Modell und Gerät jeder Kamera. **Gleichzeitig im Plugin** zeigt, wie viele der Aufrufe unter **Gleichzeitige Aufrufe** das Plugin im Schnitt gleichzeitig angenommen hat: Bei 1 nimmt es eine Erkennung nach der anderen. **Kopieren** legt das Ergebnis in die Zwischenablage.
 
 Während des Laufs pausiert die Erkennung an jeder Kamera, auch an denen, die du nicht gewählt hast, und läuft danach weiter. Nur Admins können ihn starten.
 

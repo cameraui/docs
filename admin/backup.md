@@ -29,7 +29,7 @@ After the confirmation the server restarts, applies the backup and installs its 
 Folders a backup leaves out, such as recordings, stay as they are on this server. The summary lists the ones the old server had, with their size, so you can copy them over yourself. For a backup of this same server the list is left out, the folders are already here.
 
 - **Undo.** The setup from before the restore is kept for 7 days.[^previous] **Undo restore** under **Last restore** puts it back and restarts the server. Changes made since the restore are lost.
-- **Automatic rollback.** If camera.ui fails to start three times with the restored setup, it puts the previous one back by itself. The login page and **Last restore** say so.
+- **Automatic rollback.** If camera.ui fails to start three times with the restored setup, it puts the previous one back by itself. The sign-in page and **Last restore** say so.
 - **Interrupted restore.** If the server stops while it applies the backup, it finishes the restore at the next start.
 - **Rejected archives.** An archive with a damaged database is rejected before anything changes, and so is a backup from a newer camera.ui than the one on this server. Update camera.ui first in that case.
 
@@ -38,17 +38,17 @@ Before you confirm, choose how this server takes over the backup. camera.ui sugg
 - **Move.** This server replaces the old one and keeps its identity: certificate authority, remote access, sessions and paired workers. Apps, the Apple TV and workers keep trusting it. Turn the old server off. If it still answers on this network, the summary names its address. If camera.ui could not look for it, the summary says so, on a Mac usually because camera.ui has no access under System Settings → Privacy & Security → Local Network. If the address changed, set the new one as [master address](/admin/workers#enable-workers) on the server. Workers in the same network find the new server by themselves, others need the new address too. A backup without a certificate authority keeps this server's own, so devices that trusted the old server need the [certificate](/admin/system#certificates) again.
 - **Copy.** Both servers keep running and the copy gets its own identity. Sessions, API tokens and workers of the old server are left behind, cameras and plugins run on this server, and remote access is off.
 
-After every restore, an undo included, sign the server in to cameraui.com again under **Settings → Remote Access** and connect a licensed NVR again in its settings. Until then recording can stop, and the NVR's notification names the date.
+After every restore, an undo included, sign the server in to cameraui.com again under **Settings → Remote access** and connect a licensed NVR again in its settings. Until then recording can stop, and the NVR's notification names the date.
 
 ## Moving to another server
 
 The new server can fetch everything from the old one directly, without downloading an archive. Both servers have to reach each other on the network.
 
 1. On the old server, choose **Create move code** under **Move this server**. The code is valid for 30 minutes and is shown once. Treat it like a password, it gives access to the whole backup.
-2. On the new server, enter the code on the welcome screen under **From Another Server** or in the **Restore backup** card, then choose **Fetch backup**. The code only works on another server, the old one cannot fetch a backup while it offers a code. If the code does not find the old server, for example in another network, enter its address as `host:port` under **Address of the old server**.
+2. On the new server, enter the code on the welcome screen under **From another server** or in the **Restore backup** card, then choose **Fetch backup**. The code only works on another server, the old one cannot fetch a backup while it offers a code. If the code does not find the old server, for example in another network, enter its address as `host:port` under **Address of the old server**.
 3. The old server restarts, stops its cameras, plugins and workers, packs its backup and sends it. The summary then shows as for an archive, with **Move** suggested. Confirm as described under [Restoring](#restoring).
 
-Until the new server has fetched the backup, **Cancel move** under **Move this server** stops the move and the old server runs as before. After the transfer the old server stays stopped, and its login page says it moved. **Run here again** in the same place starts its cameras and plugins again. It does so by itself if you cancel on the new server, discard the backup there before confirming, or if the new server does not fetch the packed backup within 30 minutes. Restoring a backup on the old server lets it run again as well.
+Until the new server has fetched the backup, **Cancel move** under **Move this server** stops the move and the old server runs as before. After the transfer the old server stays stopped, and its sign-in page says it moved. **Run here again** in the same place starts its cameras and plugins again. It does so by itself if you cancel on the new server, discard the backup there before confirming, or if the new server does not fetch the packed backup within 30 minutes. Restoring a backup on the old server lets it run again as well.
 
 ## Scheduled backups
 

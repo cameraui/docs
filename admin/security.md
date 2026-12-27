@@ -22,11 +22,11 @@ If the account on a remote [instance](/admin/instances) has 2FA enabled, camera.
 
 If you cancel while adding or editing, the instance is still saved, but its card shows **Two-factor confirmation pending**. Pick **Enter code** in the card's menu to finish. Cancelling during a switch only stops the switch.
 
-## Biometric login (mobile app)
+## Biometric sign-in (mobile app)
 
 On a phone or tablet with Face ID or Touch ID, the app offers to save your credentials in the device's secure storage the first time you sign in successfully. If you pick **Not now**, the app won't ask again for that server.
 
-Once enabled, the login screen offers **Sign in with Face ID**. The **Use Face ID / Touch ID** switch under **Settings → Account** only turns biometric login off: it removes the saved credentials, and the app offers to save them again the next time you sign in.
+Once enabled, the sign-in screen offers **Sign in with Face ID**. The **Use Face ID / Touch ID** switch under **Settings → Account** only turns biometric sign-in off: it removes the saved credentials, and the app offers to save them again the next time you sign in.
 
 ## Active sessions
 

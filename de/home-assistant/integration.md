@@ -31,9 +31,9 @@ Wenn die Erkennung den Server nicht erreicht (zum Beispiel in einem anderen Subn
 
 ### API-Token
 
-Beide Wege brauchen einen [API-Token](/de/admin/security#api-tokens). Erstelle einen in camera.ui unter **Einstellungen → Account → API-Tokens**.
+Beide Wege brauchen einen [API-Token](/de/admin/security#api-tokens). Erstelle einen in camera.ui unter **Einstellungen → Konto → API-Tokens**.
 
-Nimm den Token eines **Admin-Accounts**: Sensoren und PTZ aus Home Assistant zu steuern braucht Admin-Rechte. Mit einem Viewer-Token erscheinen die Entitäten zwar, ihre Befehle werden aber abgelehnt.
+Nimm den Token eines **Admin-Kontos**: Sensoren und PTZ aus Home Assistant zu steuern braucht Admin-Rechte. Mit einem Viewer-Token erscheinen die Entitäten zwar, ihre Befehle werden aber abgelehnt.
 
 Die Einrichtung prüft den Token gegen den Server: ein abgelehnter Token ergibt einen Authentifizierungsfehler, ein unerreichbarer Server einen Verbindungsfehler.[^ssl]
 
@@ -97,7 +97,7 @@ Fügst du in camera.ui einen Sensor hinzu, benennst ihn um, weist ihn neu zu, gi
 
 Jede Kamera bekommt einen **motion**-Binärsensor. Er ist an, solange camera.ui Bewegung im Bild erkennt, wie der Bewegungssensor der Kamera.
 
-Kameras mit Objekterkennung bekommen zusätzlich je einen Binärsensor für **person**, **vehicle** und **animal**. Jeder ist an, solange camera.ui das Objekt im Bild verfolgt, und geht aus, sobald es das Bild verlassen hat. Mit [Statische Objekte ignorieren](/de/detection/events-and-detections#unbewegte-objekte) gilt ein Objekt, das eine Weile stillhält, ebenfalls als weg. Bei einer Kamera, die Objekte selbst erkennt, bleibt der Sensor an, solange die Kamera sie meldet.[^objectclass]
+Kameras mit Objekterkennung bekommen zusätzlich je einen Binärsensor für **person**, **vehicle** und **animal**. Jeder ist an, solange camera.ui das Objekt im Bild verfolgt, und geht aus, sobald es das Bild verlassen hat. Mit [Stehende Objekte ignorieren](/de/detection/events-and-detections#unbewegte-objekte) gilt ein Objekt, das eine Weile stillhält, ebenfalls als weg. Bei einer Kamera, die Objekte selbst erkennt, bleibt der Sensor an, solange die Kamera sie meldet.[^objectclass]
 
 Mit camera.ui vor 2.6.1 bleiben Bewegungs- und Objektsensoren an, bis die ganze Erkennung endet.
 
@@ -115,7 +115,7 @@ Home Assistant bekommt außerdem **Update-Entitäten** für den camera.ui-Server
 
 ### Assistent-Verbrauch
 
-Mit einem Admin-Token bekommt das Gerät **camera.ui** außerdem **Assistent-Kosten diesen Monat** und **Assistent-Tokens diesen Monat**: den [Verbrauch des Assistenten](/de/admin/assistant-setup#nachdenken-kosten-und-grenzen) aller Nutzer und Plugins, die Kosten als Schätzung von camera.ui in US-Dollar. Beide beginnen am Monatsanfang (UTC) und nach **Zurücksetzen** in camera.ui wieder bei 0. Die Statistik von Home Assistant führt die laufende Summe weiter, eine Statistik-Karte zeigt also die Kosten für jeden Zeitraum, zum Beispiel seit deiner letzten Aufladung. Ist der Assistent aus, wenn die Sensoren angelegt werden, sind sie deaktiviert: Aktiviere sie auf der Geräteseite.
+Mit einem Admin-Token bekommt das Gerät **camera.ui** außerdem **Assistent-Kosten diesen Monat** und **Assistent-Tokens diesen Monat**: den [Verbrauch des Assistenten](/de/admin/assistant-setup#nachdenken-kosten-und-grenzen) aller Benutzer und Plugins, die Kosten als Schätzung von camera.ui in US-Dollar. Beide beginnen am Monatsanfang (UTC) und nach **Zurücksetzen** in camera.ui wieder bei 0. Die Statistik von Home Assistant führt die laufende Summe weiter, eine Statistik-Karte zeigt also die Kosten für jeden Zeitraum, zum Beispiel seit deiner letzten Aufladung. Ist der Assistent aus, wenn die Sensoren angelegt werden, sind sie deaktiviert: Aktiviere sie auf der Geräteseite.
 
 ## PTZ
 
@@ -222,9 +222,9 @@ Drei Karten kommen mit der Integration und melden sich selbst an: eine Kamera, e
 
 ### Kartenzugriff
 
-Die Option **Karten und Panel** der Integration legt fest, wer sie nutzen darf: standardmäßig **Nur Administratoren**, wahlweise **Alle Home-Assistant-Benutzer**. Die Karten erreichen camera.ui über Home Assistant mit dem Token der Integration, wer sie freigibt, gibt also jedem Home-Assistant-Nutzer das, was dieses Token sehen darf. **Viewer-Token** nimmt ein zweites camera.ui-Token für alle ohne Home-Assistant-Adminrechte, damit sie ein eingeschränktes camera.ui-Konto bekommen.
+Die Option **Karten und Panel** der Integration legt fest, wer sie nutzen darf: standardmäßig **Nur Administratoren**, wahlweise **Alle Home-Assistant-Benutzer**. Die Karten erreichen camera.ui über Home Assistant mit dem Token der Integration, wer sie freigibt, gibt also jedem Home-Assistant-Benutzer das, was dieses Token sehen darf. **Viewer-Token** nimmt ein zweites camera.ui-Token für alle ohne Home-Assistant-Adminrechte, damit sie ein eingeschränktes camera.ui-Konto bekommen.
 
-Alle Dashboards, die dasselbe Token nutzen, teilen sich dessen [Verbindungslimit](/de/admin/users#verbindungslimit). Bei vielen Wanddisplays gibt ein **Viewer-Token** den Nutzern ohne Adminrechte ein eigenes Limit.
+Alle Dashboards, die dasselbe Token nutzen, teilen sich dessen [Verbindungslimit](/de/admin/users#verbindungslimit). Bei vielen Wanddisplays gibt ein **Viewer-Token** den Benutzern ohne Adminrechte ein eigenes Limit.
 
 ## Aufnahmen im Medien-Browser
 

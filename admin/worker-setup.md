@@ -45,7 +45,7 @@ The master address takes a hostname or IP, without a scheme. `CAMERA_UI_WORKER_A
 
 A machine with the [desktop app](/install/desktop) joins as a worker when you choose **Worker** in the mode picker on first start (or later via **Switch mode…** in the tray menu) and enter the master's address and the pairing code, or without the picker from the [command line](/install/desktop#starting-without-the-picker). The app then shows only a status window. If the address is wrong or the code has expired, the picker reopens with the error.
 
-Three tray options: **Open At Login** starts the app with the system, minimized to the tray, **Close to tray** keeps the worker running in the background when the window is closed,[^trayopts] and **Keep Computer Awake** (on by default) keeps the computer from sleeping while the worker runs cameras or plugins; the display can still turn off. If the computer sleeps anyway, the worker stops its work first and the master takes over until it is back. The address takes a hostname or IP, with `:port` when the master's HTTPS port is not 3443, `:3543` on a desktop app. The master shows it under **Pair New Worker**. The **Worker Connection Port** (`7422`, on a desktop app `7522`) is not the one to enter.
+Three tray options: **Open At Login** starts the app with the system, minimized to the tray, **Close to tray** keeps the worker running in the background when the window is closed,[^trayopts] and **Keep Computer Awake** (on by default) keeps the computer from sleeping while the worker runs cameras or plugins; the display can still turn off. If the computer sleeps anyway, the worker stops its work first and the master takes over until it is back. The address takes a hostname or IP, with `:port` when the master's HTTPS port is not 3443, `:3543` on a desktop app. The master shows it under **Pair new worker**. The **Worker connection port** (`7422`, on a desktop app `7522`) is not the one to enter.
 
 [^trayopts]: Open At Login is offered on Windows and macOS. Close to tray is offered on Windows and Linux; on macOS, closing the window leaves the app running anyway.
 
@@ -67,7 +67,7 @@ services:
 
 For NVIDIA, take the `environment` and `deploy` blocks from the [NVIDIA override](/install/docker#hardware-acceleration) as well, and install the NVIDIA Container Toolkit on the worker machine. On **bare-metal** and in the **desktop app** there is nothing to pass through, the host driver is all it takes.
 
-Which decoder a camera actually uses on a worker is set per camera, under **Frame Worker** in its [settings](/cameras/settings). The second selection there applies while the camera runs on a worker, so master and worker can sit on different hardware. [Hardware acceleration](/install/hardware-acceleration) covers host drivers and how to check what the container really got.
+Which decoder a camera actually uses on a worker is set per camera, under **Frame worker** in its [settings](/cameras/settings). The second selection there applies while the camera runs on a worker, so master and worker can sit on different hardware. [Hardware acceleration](/install/hardware-acceleration) covers host drivers and how to check what the container really got.
 
 ### Docker Swarm
 

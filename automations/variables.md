@@ -4,9 +4,9 @@ title: Automation variables
 
 # Automation variables
 
-Every trigger fills a set of variables that later steps use as <span v-pre>`{{event.label}}`</span>, in a notification, the body of an **HTTP Request**, or a condition. Every value is text: numbers come as digits, lists as comma-separated text, objects as JSON. How to wire steps and name your own variables is on [Building automations](/automations/#passing-values-between-steps).
+Every trigger fills a set of variables that later steps use as <span v-pre>`{{event.label}}`</span>, in a notification, the body of an **HTTP request**, or a condition. Every value is text: numbers come as digits, lists as comma-separated text, objects as JSON. How to wire steps and name your own variables is on [Building automations](/automations/#passing-values-between-steps).
 
-**If / Else** and **Switch** suggest the values a variable can take for the trigger or sensor you picked.
+**If / else** and **Switch** suggest the values a variable can take for the trigger or sensor you picked.
 
 ## Detection event
 
@@ -48,10 +48,10 @@ A value with several parts also appears field by field: a PTZ position as `senso
 | Variable | Set by | Value |
 |---|---|---|
 | `system.cameraId`, `system.cameraName` | Camera events | The camera |
-| `system.property` | **Property Changed** | The settings group that changed: `name`, `sources`, `detectionSettings`, `ptzAutotrack`, `recordingSettings`, `notificationSettings`, `zones`, `frameWorkerSettings` or `interfaceSettings` |
+| `system.property` | **Property changed** | The settings group that changed: `name`, `sources`, `detectionSettings`, `ptzAutotrack`, `recordingSettings`, `notificationSettings`, `zones`, `frameWorkerSettings` or `interfaceSettings` |
 | `system.pluginId`, `system.pluginName` | Plugin events | The plugin |
-| `system.status` | **Plugin Started**, **Plugin Stopped**, **Plugin Error** | `started`, `stopped` or `error` |
-| `system.sensorId`, `system.sensorType`, `system.sensorName` | **Sensor Added**, **Sensor Deleted** | The sensor |
+| `system.status` | **Plugin started**, **Plugin stopped**, **Plugin error** | `started`, `stopped` or `error` |
+| `system.sensorId`, `system.sensorType`, `system.sensorName` | **Sensor added**, **Sensor deleted** | The sensor |
 
 **Plugin sends a notification** adds `system.title`, `system.subtitle`, `system.body`, `system.tag`, `system.severity` (`info`, `warn`, `error` or `critical`) and every data field the plugin attaches. The NVR plugin sets `system.type` to `detection`, `episode`, `text-alert`, `text-alert-end`, `camera_online`, `camera_offline`, `storage_paused`, `storage_resumed`, `storage_path_rejected` or `cloud_reauth`, and depending on the type `system.cameraId`, `system.cameraName`, `system.eventId`, `system.episodeId`, `system.alertId` and `system.alertTitle`.
 
@@ -97,19 +97,19 @@ A webhook is called with `POST` and a JSON object as body, with the header `Cont
 
 | Variable | Step | Value |
 |---|---|---|
-| `snapshot` | **Capture Snapshot** | The JPEG as base64 |
-| `snapshot.base64` | **Capture Snapshot** | The JPEG as a data URL, `data:image/jpeg;base64,…` |
-| `http.status` | **HTTP Request** | Status code, such as `200` |
-| `http.body` | **HTTP Request** | The response as text, base64 for images and other binary data |
-| `http.base64` | **HTTP Request** | A binary response as a data URL |
-| `http.json`, `http.<field>` | **HTTP Request** | A JSON response as text, and each of its top-level fields |
-| `plugin.detected` | **Plugin Call** | `true` or `false` |
-| `plugin.labels` | **Plugin Call** | Found labels, comma-separated |
-| `plugin.detections`, `plugin.result` | **Plugin Call** | The detections and the full result as JSON |
-| `plugin.durationMs` | **Plugin Call** | Run time in milliseconds |
+| `snapshot` | **Capture snapshot** | The JPEG as base64 |
+| `snapshot.base64` | **Capture snapshot** | The JPEG as a data URL, `data:image/jpeg;base64,…` |
+| `http.status` | **HTTP request** | Status code, such as `200` |
+| `http.body` | **HTTP request** | The response as text, base64 for images and other binary data |
+| `http.base64` | **HTTP request** | A binary response as a data URL |
+| `http.json`, `http.<field>` | **HTTP request** | A JSON response as text, and each of its top-level fields |
+| `plugin.detected` | **Plugin call** | `true` or `false` |
+| `plugin.labels` | **Plugin call** | Found labels, comma-separated |
+| `plugin.detections`, `plugin.result` | **Plugin call** | The detections and the full result as JSON |
+| `plugin.durationMs` | **Plugin call** | Run time in milliseconds |
 | `assistant.answer` | **Ask the assistant** | The answer as text |
 | `assistant.replied` | **Ask the assistant** | `false` when the assistant found nothing worth telling |
-| `camera.id`, `camera.name` | **Camera Control**, **Record** | The camera it changed or records |
+| `camera.id`, `camera.name` | **Camera control**, **Record** | The camera it changed or records |
 | `previous.success` | Most actions | `true` or `false` for the last step that ran |
 | `previous.result` | Most actions | `snapshot_captured`, `snapshot_failed`, `detected`, `not_detected`, `no_response`, `assistant_replied` or `assistant_silent` |
 | `wait.timedOut` | **Wait for** | `true` when the time ran out |
@@ -118,7 +118,7 @@ A webhook is called with `POST` and a JSON object as body, with the header `Cont
 | `automation.output` | **Automation** with **Wait until done** | The other automation's **Output** as JSON |
 | `automation.output.<label>` | **Automation** with **Wait until done** | Each of its fields, a space or sign in the label becomes `_` |
 
-**HTTP Request** fails when the other service takes longer than 30 seconds or answers with more than 10 MB. Only the first 100 fields of a JSON response become variables.
+**HTTP request** fails when the other service takes longer than 30 seconds or answers with more than 10 MB. Only the first 100 fields of a JSON response become variables.
 
 ## Stored values
 

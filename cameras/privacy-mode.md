@@ -16,7 +16,7 @@ In the **General** section of the [camera settings](/cameras/settings):
 - **Privacy mode pauses recording.** Nothing is recorded or detected while privacy mode is on. The camera keeps its slot. **Pause recording** under Recording is separate: it stops only recording, with or without privacy mode.
 - **Ends.** After 1 h, after 8 h, or no end. At the end, privacy mode turns off by itself.
 
-An admin ends it from the player too, with **End privacy mode**. In an automation, the camera control action has **Privacy Mode** and **Privacy Mode Pauses Recording**.
+An admin ends it from the player too, with **End privacy mode**. In an automation, the camera control action has **Privacy mode** and **Privacy mode pauses recording**.
 
 ## While it is on
 

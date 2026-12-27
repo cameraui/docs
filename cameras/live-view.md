@@ -12,10 +12,10 @@ Open any camera to watch it live.
 
 - **Play / pause** the live stream.
 - **Mute / unmute** for cameras with audio.
-- **Two-way talk** to speak through the camera (see below).
-- **Fullscreen** and **Picture-in-Picture** to pop the video into a floating window. In fullscreen the dots in the control bar switch **Shortcuts**, the **Timeline** over the video and the **PiP Source** overlay. The timeline sits at the bottom of the screen, and below the picture where there is room, on a phone held upright or with a very wide camera. Where it covers the picture, the control bar moves to the top.
+- **Two-way audio** to speak through the camera (see below).
+- **Fullscreen** and **Picture-in-Picture** to pop the video into a floating window. In fullscreen the dots in the control bar switch **Shortcuts**, the **Timeline** over the video and the **PiP source** overlay. The timeline sits at the bottom of the screen, and below the picture where there is room, on a phone held upright or with a very wide camera. Where it covers the picture, the control bar moves to the top.
 - **Digital zoom** by scrolling or pinching, up to 5×, with a minimap. Drag to pan when zoomed in. In fullscreen the picture grows into the free part of the screen, and the controls come back when you zoom out. The crop holds while you scrub the timeline, until you double-click the picture or zoom back out.
-- **Quality** switches the source resolution (**High**, **Mid**, or **Low Resolution**).
+- **Quality** switches the source resolution (**High**, **Mid**, or **Low resolution**).
 - **Open camera** opens the full camera page with recordings and the timeline.
 
 On a touch screen a tap shows the controls, they hide again a few seconds after your last touch.
@@ -28,15 +28,15 @@ With **Detections** on, the player draws a box around everything the camera curr
 
 An object that has settled, a car parked in the driveway or a bin left at the kerb, keeps its box but gets a faded label and a timer counting how long it has been standing there. A settled object triggers no new events and no notifications, see [stationary objects](/detection/events-and-detections#stationary-objects). It goes back to a normal box as soon as it moves again. On a small card the labels are left out and only the box remains.
 
-## Two-way talk
+## Two-way audio
 
-The **Intercom** button sends your microphone to the camera's speaker, on cameras that support two-way audio.
+The **Two-way audio** button sends your microphone to the camera's speaker, on cameras that support two-way audio.
 
 ## Second stream overlay
 
-Give a source a **PiP Source** in the camera [settings](/cameras/settings) (Sources tab) and the player gets a **Toggle PiP** button. It shows that second stream as a small overlay on the video. Click the overlay to swap the two streams.
+Give a source a **PiP source** in the camera [settings](/cameras/settings) (Sources tab) and the player gets a **Toggle PiP** button. It shows that second stream as a small overlay on the video. Click the overlay to swap the two streams.
 
-The PiP Source can also be a stream of another camera, the list groups them by camera. That fits a second lens of the same device, such as the tele lens of a dual-lens camera added as a camera of its own. Clicking that overlay opens the other camera with its timeline and recordings, at the same moment while you review footage, and the camera you came from becomes its overlay.
+The PiP source can also be a stream of another camera, the list groups them by camera. That fits a second lens of the same device, such as the tele lens of a dual-lens camera added as a camera of its own. Clicking that overlay opens the other camera with its timeline and recordings, at the same moment while you review footage, and the camera you came from becomes its overlay.
 
 ## Streaming modes
 
@@ -51,25 +51,25 @@ The setting applies to the camera view. The small players elsewhere, the zone ed
 
 An **MJPEG** camera plays as MJPEG in every mode, in the browser, the mobile apps and the Apple TV app. The picture arrives as single JPEG frames, the sound, if the camera has any, over MSE. [Recording](/recording/) takes MJPEG as it is.
 
-## Activity mode: Always On and Standby
+## Activity mode: Always on and Standby
 
 Each camera has an **Activity mode** that controls when its stream runs:
 
-- **Always On** keeps the stream live while the player is in view.
-- **Standby** keeps the stream off until you click the video. It stops again a few seconds after your last click or after the picture appears, whichever is later. It stays on while you use the intercom, the PTZ controls, fullscreen, Picture-in-Picture or a menu of the player.
+- **Always on** keeps the stream live while the player is in view.
+- **Standby** keeps the stream off until you click the video. It stops again a few seconds after your last click or after the picture appears, whichever is later. It stays on while you use two-way audio, the PTZ controls, fullscreen, Picture-in-Picture or a menu of the player.
 - **Activity** keeps the stream running while there is activity and lets it rest otherwise.
 
 The setting applies to the camera view and to the [Home Assistant camera card](/home-assistant/card#camera-ui-camera) in `live` mode. [Camview](/cameras/camview) and the Home Assistant [view card](/home-assistant/card#camera-ui-view) follow it too, unless they are set to one mode for the whole view. The small players elsewhere always stay on: the zone editor, shortcut previews, the floor plan hover and the event dialog.
 
-Whatever the mode, a player scrolled out of view stops after about 10 seconds and shows its last picture until you scroll back, then starts again. The intercom, the PTZ controls, fullscreen, Picture-in-Picture and an open player menu keep it running, as in Standby.
+Whatever the mode, a player scrolled out of view stops after about 10 seconds and shows its last picture until you scroll back, then starts again. Two-way audio, the PTZ controls, fullscreen, Picture-in-Picture and an open player menu keep it running, as in Standby.
 
 ## Shortcuts
 
-**Shortcuts** are controls you place on the video to jump to another camera or operate a sensor. Turn on **Edit Shortcuts** on the player to add them. See [Shortcuts](/cameras/shortcuts).
+**Shortcuts** are controls you place on the video to jump to another camera or operate a sensor. Turn on **Edit shortcuts** on the player to add them. See [Shortcuts](/cameras/shortcuts).
 
 ## The toolbar
 
-The bar under the player holds **Shortcuts**, **Ask the assistant**, **Play on another screen** and, for admins, **Settings**, next to two menus. **Layers** toggles what shows over the picture: **Detections** on cameras that run motion or object detection, **Zones**, **Heatmap**, and **AI descriptions** when the NVR plugin is installed. The dots hold **Capture snapshot**, and for admins **Share Camera**, [**Record**](/recording/#recording-on-request) and, during playback, **Show detection trace**. **Ask the assistant** shows once the [assistant](/assistant/) is set up, on a phone on the timeline next to the microphone. See [Detection & AI](/detection/).
+The bar under the player holds **Shortcuts**, **Ask the assistant**, **Play on another screen** and, for admins, **Settings**, next to two menus. **Layers** toggles what shows over the picture: **Detections** on cameras that run motion or object detection, **Zones**, **Heatmap**, and **AI descriptions** when the NVR plugin is installed. The dots hold **Capture snapshot**, and for admins **Share camera**, [**Record**](/recording/#recording-on-request) and, during playback, **Show detection trace**. **Ask the assistant** shows once the [assistant](/assistant/) is set up, on a phone on the timeline next to the microphone. See [Detection & AI](/detection/).
 
 Cameras with pan, tilt and zoom get their own bar at the top right of the player, with the home position, the presets saved on the camera, and the **PTZ** button for the on-screen controls. See [PTZ & autotrack](/sensors/ptz).
 

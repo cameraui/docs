@@ -11,10 +11,10 @@ Jeder Sensor ist ein eigenes Objekt. Er behält Name, Einstellungen und Verlauf,
 ## Sensor-Typen
 
 - **Erkennung.** Bewegung, Objekt, Audio, Gesicht, Kennzeichen und semantisch (CLIP). Diese behandeln wir unter [Erkennung & KI](/de/detection/).
-- **Umgebung & Zustand.** Kontakt, Temperatur, Feuchtigkeit, Belegung, Rauchmelder, Wassersensor, Batterie, Gasmelder, Kohlenmonoxid, CO₂, Hitze, Kälte, Vibration, Sabotage, Glasbruch, Problem, Strom, Helligkeit und Luftqualität. Diese sind read-only.
+- **Umgebung & Zustand.** Kontakt, Temperatur, Luftfeuchtigkeit, Belegung, Rauchmelder, Wassersensor, Batterie, Gasmelder, Kohlenmonoxid, CO₂, Hitze, Kälte, Vibration, Sabotage, Glasbruch, Problem, Strom, Helligkeit und Luftqualität. Diese sind read-only.
 - **Anwesenheit.** Ob eine Person zuhause ist, und unterwegs die Zone. Read-only.
 - **Taster und Zutritt.** Ein Taster meldet jeden Druck, einmal, zweimal oder lang, ein Zutrittsleser jeden Versuch an der Tür und ob er gewährt wurde. Beide sind read-only und dienen als Trigger für [Automationen](/de/automations/).
-- **Zubehör.** Licht, Schalter, Steckdose, Schloss, Sirene, Gong, Display, Garage, Abdeckung, Thermostat, Ventilator, Luftbefeuchter, Luftreiniger, Warmwasserbereiter, Saugroboter, Mähroboter, Mediaplayer, Ventil, Szene, Alarmanlage und Türklingel. Diese lassen sich steuern.
+- **Zubehör.** Licht, Schalter, Steckdose, Schloss, Sirene, Gong, Display, Garagentor, Abdeckung, Thermostat, Ventilator, Luftbefeuchter, Luftreiniger, Warmwasserbereiter, Saugroboter, Mähroboter, Mediaplayer, Ventil, Szene, Alarmanlage und Türklingel. Diese lassen sich steuern.
 - **PTZ.** Schwenken, Neigen und Zoomen. Siehe [PTZ & Autotrack](/de/sensors/ptz).
 
 ## Kamera-Hardware und eigenständige Sensoren

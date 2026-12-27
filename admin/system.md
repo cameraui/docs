@@ -16,7 +16,7 @@ The **Language, units & location** card holds settings for the whole installatio
 
 ### Instance language
 
-**Instance language** is the language of notifications and of the texts plugins write, such as [AI descriptions](/detection/genai-descriptions). Notification texts exist in English and German so far, with any other language they stay English. Each user picks their own interface language under **Appearance**.
+**Instance language** is the language of notifications and of the texts plugins write, such as [AI descriptions](/detection/genai-descriptions). Notification texts exist in English and German so far, with any other language they stay English. Each user picks their own interface language under **Appearance**. **Device language** there follows the browser or the phone.
 
 ### Units
 
@@ -37,7 +37,7 @@ A new HTTPS port or address restarts camera.ui, the page asks first. A page open
 
 ## Logging
 
-How much camera.ui and the streaming engine write to the [log](/admin/logs), from **Fatal errors** to **Trace**. Debug and Trace are for tracking down a problem. The camera.ui level applies at once, plugins pick it up at their next start. A new level for the streaming engine restarts it.
+How much camera.ui and the streaming engine write to the [log](/admin/logs), from **Fatal error** to **Trace**. Debug and Trace are for tracking down a problem. The camera.ui level applies at once, plugins pick it up at their next start. A new level for the streaming engine restarts it.
 
 ## Advanced
 

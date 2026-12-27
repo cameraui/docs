@@ -10,9 +10,9 @@ Jede Seite der [Startseite](/de/cameras/home) ordnest du selbst. Die Seiten geh�
 
 Alles auf **Zuhause** und den Raumseiten ist ein Widget. Die Widget-Liste ordnet sie so:
 
-- **Überblick.** **Hinweise** (Alarme, offene Türen und Fenster, offene Schlösser, schwache Akkus, nicht erreichbare Geräte), **Ereignisse** und eine **Uhr**.
+- **Übersicht.** **Hinweise** (Alarme, offene Türen und Fenster, offene Schlösser, schwache Akkus, nicht erreichbare Geräte), **Ereignisse** und eine **Uhr**.
 - **Kameras.** Eine Kamerakarte.
-- **Aktionen.** **Erkennung pausieren**, **Aufnahme pausieren**, **Mitteilungen stumm** und **Privatsphäre-Modus** für alle Kameras oder die des Raums, dazu eine Karte mit allen zusammen. Jede bietet ihre Dauern an, und Aufnahme pausieren braucht langes Drücken. Benutzer ohne Admin-Rechte bekommen nur **Mitteilungen stumm**.
+- **Aktionen.** **Erkennung pausieren**, **Aufnahme pausieren**, **Benachrichtigungen stumm** und **Privatsphäre-Modus** für alle Kameras oder die des Raums, dazu eine Karte mit allen zusammen. Jede bietet ihre Dauern an, und Aufnahme pausieren braucht langes Drücken. Benutzer ohne Admin-Rechte bekommen nur **Benachrichtigungen stumm**.
 - **Grundriss.** Eine Karte pro Etage des [Grundrisses](/de/cameras/floor-plan) mit ihren Räumen, Lichtern und Aktivität. Nur auf **Zuhause**.
 - **Gruppen.** Die Geräte eines Raums, etwa ein Türsensor mit Kontakt und Temperatur. Für eine eigene Gruppe hältst du einen Sensor über einen anderen, bis der markiert ist, dann lässt du los.
 - **Szenen** und **Geräte.** Einzelne Sensoren als [Karten](/de/sensors/controls#karten). Benutzer ohne Admin-Rechte sehen sie ohne Bedienelemente.

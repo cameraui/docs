@@ -32,7 +32,7 @@ A camera's on-screen timestamp can trigger motion too, mostly at night and at hi
 
 ## The cascade
 
-When motion fires, it triggers the heavier detectors (object, face, and so on). You can also let other sensors start this cascade, for example a door contact sensor triggering object detection, under **Sensor Triggers** in the camera's detection settings.
+When motion fires, it triggers the heavier detectors (object, face, and so on). You can also let other sensors start this cascade, for example a door contact sensor triggering object detection, under **Sensor triggers** in the camera's detection settings.
 
 Any sensor assigned to the camera can be a trigger, apart from plain readings such as temperature or CO₂, and displays. It goes off when the sensor becomes active:
 

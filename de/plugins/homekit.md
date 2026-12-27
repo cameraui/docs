@@ -17,7 +17,7 @@ Das HomeKit-Plugin fügt deine Kameras und Sensoren zu **Apple Home** hinzu. Kam
 ## Einrichtung
 
 1. Installiere und aktiviere das **HomeKit**-Plugin.
-2. Weise es den Kameras zu, die du in Home willst, im **Cameras**-Tab des Plugins oder über den [Plugins-Tab einer Kamera](/de/sensors/setup).
+2. Weise es den Kameras zu, die du in Home willst, im **Kameras**-Tab des Plugins oder über den [Plugins-Tab einer Kamera](/de/sensors/setup).
 3. Öffne die **HomeKit-Einstellungen** einer Kamera. Jede Kamera wird einzeln zu Home hinzugefügt, mit eigenem **QR-Code** und **PIN**.
 4. Wähle in der Apple-**Home**-App **Gerät hinzufügen** und scanne den QR-Code der Kamera, oder gib ihren PIN ein.
 
@@ -31,7 +31,7 @@ Koppelst du auf dem Gerät, auf dem camera.ui offen ist, nimm in der Home-App **
 
 Kameras mit HEVC-Hauptstream (H.265) nutzen Apples neuere Secure-Video-Dienste. Live-Ansicht zu Hause und unterwegs, Aufnahme und Gegensprechen laufen direkt auf dem HEVC-Stream der Kamera, ohne Transkodierung, eine 4K-Kamera kostet also keinen CPU-Kern. Dafür braucht es iOS 27 oder tvOS 27 auf den Geräten, mit denen du zuschaust, und auf der Steuerzentrale.
 
-Eine Kamera mit H.264-Hauptstream kann sie ebenfalls nutzen, wenn du **HomeKit path** auf **Secure Video (HKSV3)** stellst. Ihr Hauptstream wird dann nach HEVC transkodiert, und mit [Hot Modus](/de/cameras/add-camera#quellen-optionen) und eingeschalteter Aufnahme in Home läuft diese Transkodierung durchgehend.
+Eine Kamera mit H.264-Hauptstream kann sie ebenfalls nutzen, wenn du **HomeKit path** auf **Secure Video (HKSV3)** stellst. Ihr Hauptstream wird dann nach HEVC transkodiert, und mit [Hot-Modus](/de/cameras/add-camera#quellen-optionen) und eingeschalteter Aufnahme in Home läuft diese Transkodierung durchgehend.
 
 Die Secure-Video-Aufnahmen dieser Kameras lädt das Plugin selbst in iCloud hoch. Erkennung, Mitteilungen und Gesichtserkennung laufen weiter auf der Steuerzentrale.
 
@@ -39,7 +39,7 @@ Die Secure-Video-Aufnahmen dieser Kameras lädt das Plugin selbst in iCloud hoch
 
 Kameras mit H.264-Hauptstream starten auf den klassischen HomeKit-Kameradiensten, weil Secure Video nur HEVC annimmt. Jeder andere Codec, etwa MJPEG, nutzt sie ebenfalls, nach H.264 transkodiert. Welcher Weg genommen wird, entscheidet das Plugin beim ersten Veröffentlichen der Kamera anhand des Codecs im Hauptstream. Danach bleibt er, auch wenn der Hauptstream den Codec wechselt.
 
-Bleibt dein Zuhause auf iOS 26 oder älter, stelle **HomeKit path** unter **Video** auf **Classic services**. Der HEVC-Stream der Kamera wird dann nach H.264 transkodiert, mit [Hot Modus](/de/cameras/add-camera#quellen-optionen) und eingeschalteter Aufnahme in Home durchgehend. Ein transkodiertes Bild bekommt die Breite, die die Home-App anfragt, nie mehr als die Kamera liefert, und behält Seitenverhältnis und Bildrate der Kamera. Die Bitrate richtet sich nach der Bildgröße.
+Bleibt dein Zuhause auf iOS 26 oder älter, stelle **HomeKit path** unter **Video** auf **Classic services**. Der HEVC-Stream der Kamera wird dann nach H.264 transkodiert, mit [Hot-Modus](/de/cameras/add-camera#quellen-optionen) und eingeschalteter Aufnahme in Home durchgehend. Ein transkodiertes Bild bekommt die Breite, die die Home-App anfragt, nie mehr als die Kamera liefert, und behält Seitenverhältnis und Bildrate der Kamera. Die Bitrate richtet sich nach der Bildgröße.
 
 ### Fernansicht bei langsamer Verbindung
 
@@ -107,9 +107,9 @@ Ein Mediaplayer, der nicht sagt, was er ist, wird ebenfalls ein Fernseher, etwa 
 
 ## Schnelles Streaming
 
-Eine Kamera in Home zu öffnen dauert wenige Millisekunden, mit H.264 oder H.265, solange die Quelle bereitgehalten wird: Aktiviere [Hot Modus und Vorladen](/de/cameras/add-camera#quellen-optionen) an den Kameras, die du bridgest.
+Eine Kamera in Home zu öffnen dauert wenige Millisekunden, mit H.264 oder H.265, solange die Quelle bereitgehalten wird: Aktiviere [Hot-Modus und Vorladen](/de/cameras/add-camera#quellen-optionen) an den Kameras, die du bridgest.
 
-Der Hot Modus des Hauptstreams entscheidet auch, ob Aufnahmen von HomeKit Secure Video die Sekunden vor einem Ereignis enthalten. Ohne ihn bleibt die Kamera nicht verbunden, eine Aufnahme öffnet den Stream erst mit dem Ereignis und hat nichts davor. Plugins schalten den Hot Modus bei Akku-Kameras ab, damit sie schlafen können.
+Der Hot-Modus des Hauptstreams entscheidet auch, ob Aufnahmen von HomeKit Secure Video die Sekunden vor einem Ereignis enthalten. Ohne ihn bleibt die Kamera nicht verbunden, eine Aufnahme öffnet den Stream erst mit dem Ereignis und hat nichts davor. Plugins schalten den Hot-Modus bei Akku-Kameras ab, damit sie schlafen können.
 
 Das Bild in Home folgt der [Snapshot-Einstellung](/de/cameras/home#snapshots-und-wie-sie-sich-aktualisieren) der Kamera. Solange ein Ereignis läuft oder die Klingel läutet, holt HomeKit ein frisches.
 
@@ -127,7 +127,7 @@ Unter **Video**:
 - **Always transcode recordings.** Transkodiert Aufnahmen nach H.264 in der Größe, Bildrate und Bitrate, die HomeKit anfragt, auch wenn HomeKit den Stream der Kamera unverändert nehmen könnte. Standardmäßig aus.
 - **Use Hardware Acceleration.** Nutzt die GPU, sofern eine vorhanden ist, wann immer etwas transkodiert werden muss. Standardmäßig an.
 - **Use Hardware Acceleration for recordings.** Dasselbe für Aufnahmen. Schalte es für eine Kamera aus, deren Aufnahmen abbrechen.
-- **HAP-NodeJS Debug.** Schreibt ins Log der Kamera, was HAP-NodeJS für sie tut, um einem Problem nachzugehen. Die Zeilen sind Debug-Einträge und erscheinen, sobald das [Log-Level](/de/admin/system#protokollierung) auf Debug steht. Standardmäßig aus, erscheint nur bei Secure Video.
+- **HAP-NodeJS Debug.** Schreibt ins Log der Kamera, was HAP-NodeJS für sie tut, um einem Problem nachzugehen. Die Zeilen sind Debug-Einträge und erscheinen, sobald das [Log-Level](/de/admin/system#logging) auf Debug steht. Standardmäßig aus, erscheint nur bei Secure Video.
 
 Die beiden Optionen für Aufnahmen erscheinen nur bei den klassischen Diensten. Bei Secure Video kommen die Aufnahmen aus dem Hauptstream und folgen dessen **Transcoding** und **Use Hardware Acceleration**.
 
@@ -143,13 +143,13 @@ Die Einstellungen des Plugins selbst halten dasselbe für die Bridge unter **Bri
 
 ## Gut zu wissen
 
-- Kameras mit Zwei-Wege-Audio kannst du aus der Home-App ansprechen.
+- Kameras mit Gegensprechen kannst du aus der Home-App ansprechen.
 - Eine Kamera im [Privatsphäre-Modus](/de/cameras/privacy-mode) zeigt in Home das Privatsphäre-Bild statt ihres Livebilds. Mit Secure Video ab iOS 27 schließt sich eine Live-Ansicht von ihr sofort. Secure Video nimmt weiter auf, außer **Privatsphäre-Modus pausiert Aufnahme** ist an. Dann zeigt Home die Kamera als ausgeschaltet. Eine in camera.ui deaktivierte Kamera erscheint ebenfalls als ausgeschaltet und nimmt nichts auf. Schaltest du so eine Kamera in Home ein, nimmt sie trotzdem nicht auf.
 - Bei Secure Video bleiben Live-Ansichten und Aufnahmen bis zu 30 Sekunden offen, während camera.ui die Verbindung zur Kamera neu aufbaut.
 - Lässt sich Secure Video für eine Kamera nicht einrichten, läuft sie bis zum nächsten Start über die klassischen Dienste, und das Log nennt den Grund.
 - Ein Sensor zeigt in Home **Keine Antwort**, solange sein Plugin gestoppt ist, sein Gerät nicht erreichbar ist oder, bei einem eigenen Sensor einer Kamera, die Kamera offline ist. Das gilt auch für einen Befehl, den das Gerät ablehnt, und der Sensor behält seinen Zustand. Ein Fernseher behält seinen letzten Zustand.
 - Namen, die du in Home vergibst, bleiben nach einem Neustart erhalten: Kameras mit Licht, Sirene, Bewegungssensor und Klingel, Sensoren auf der Bridge und Fernseher. Benennst du Kamera, Sensor oder Fernseher in camera.ui um, ersetzt das den Namen aus Home.
-- Kameras, Fernseher und Bridge lauschen auf den **Server-Adressen** unter **Einstellungen → Remote Zugriff → Netzwerk**, bei einem Plugin auf einem Worker auf den Adressen aus **Worker bearbeiten** (siehe [Worker-Zuweisungen](/de/admin/worker-assignments#plugins)). Ist keine gesetzt, lauschen sie auf allen; stocken oder scheitern Streams, wähle die kabelgebundene LAN-Adresse. Eine Adresse, die es auf der Maschine nicht gibt, wird übersprungen, und das Log nennt sie zusammen mit den gefundenen Adressen.
+- Kameras, Fernseher und Bridge lauschen auf den **Server-Adressen** unter **Einstellungen → Fernzugriff → Netzwerk**, bei einem Plugin auf einem Worker auf den Adressen aus **Worker bearbeiten** (siehe [Worker-Zuweisungen](/de/admin/worker-assignments#plugins)). Ist keine gesetzt, lauschen sie auf allen; stocken oder scheitern Streams, wähle die kabelgebundene LAN-Adresse. Eine Adresse, die es auf der Maschine nicht gibt, wird übersprungen, und das Log nennt sie zusammen mit den gefundenen Adressen.
 - Die Kopplungen liegen in den Einstellungen des Plugins auf dem Hauptserver. Kameras, Fernseher und Bridge bleiben gekoppelt, wenn das Plugin auf einen Worker oder zurück wandert.
 - Ein als **Kopie** eingespieltes Backup (siehe [Wiederherstellen](/de/admin/backup#wiederherstellen)) gibt Bridge, Kameras und Fernsehern neue Kopplungscodes, damit sie nicht für den ursprünglichen Server antworten. Füge sie auf der Kopie neu zu Home hinzu. Ein **Umzug** behält die Kopplungen.
 

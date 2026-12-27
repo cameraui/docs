@@ -128,11 +128,11 @@ Standardmäßig liegen Aufnahmen im `/data`-Volume. Für eine eigene Disk bindes
 
 Nutze für `/recordings` eine dedizierte lokale Disk, keine Netzwerkfreigabe. Siehe [Systemanforderungen](/de/intro/requirements#speicher-für-aufnahmen).
 
-## Workers
+## Worker
 
 Ein Worker ist eine zweite Maschine, die Kamera-Arbeit (Decoding, Plugins) von deinem Hauptserver übernimmt. Er hat keine eigene UI und keine eigene Streaming-Engine. Er nutzt dasselbe Image wie der Server, gestartet im Worker-Modus mit `CAMERA_UI_WORKER=true`.
 
-Aktiviere zuerst Workers auf dem Hauptserver und generiere dort einen Pairing-Code. compose-Datei und Umgebungsvariablen: [Worker einrichten](/de/admin/worker-setup#docker), Kamera-Zuweisung: [Worker-Zuweisungen](/de/admin/worker-assignments).
+Aktiviere zuerst Worker auf dem Hauptserver und generiere dort einen Pairing-Code. compose-Datei und Umgebungsvariablen: [Worker einrichten](/de/admin/worker-setup#docker), Kamera-Zuweisung: [Worker-Zuweisungen](/de/admin/worker-assignments).
 
 `CAMERA_UI_WORKER_CAPABILITIES` legt fest, was der Worker übernimmt: `frameDecoding` für das Decoding von Kameras, `pluginHost` für das Ausführen von Plugins. Ohne den Wert bietet der Worker beides an.
 

@@ -18,12 +18,12 @@ Wähle an einer Kamera **Kamera teilen** im Punkte-Menü der Player-Werkzeugleis
 
 Wähle **Erstellen**. camera.ui gibt dir einen **Share-Link** und einen **Zugangscode**. Der Zugangscode wird nur einmal angezeigt, kopiere ihn also vor dem Schließen.
 
-Die Zuschauer-Seite startet ohne Ton. Die Person kann ihn einschalten und bei Kameras mit Zwei-Wege-Audio über den Mikrofon-Button zurücksprechen.
+Die Zuschauer-Seite startet ohne Ton. Die Person kann ihn einschalten und bei Kameras mit Gegensprechen über den Mikrofon-Button zurücksprechen.
 
 Im Hintergrund stoppt die Zuschauer-Seite den Stream und startet ihn bei der Rückkehr neu, außer er läuft im Bild-in-Bild. Nach einem Verbindungsabbruch verbindet sie sich von selbst neu. Wer über dem Limit von **Max. Zuschauer** liegt, sieht **Maximale Anzahl an Zuschauern erreicht**, und die Seite versucht es weiter, bis ein Platz frei wird.
 
 ::: tip Erfordert camera.ui Cloud
-Teilen setzt voraus, dass dein Server mit **camera.ui Cloud** verbunden ([Einstellungen → Remote](/de/remote/cloud)) und online ist. Die Cloud hostet den Link und hilft dem Zuschauer, deinen Server zu finden. Das Video läuft **Ende-zu-Ende-verschlüsselt** zwischen Zuschauer und deinem Server, direkt oder, mit eingeschaltetem [Relay](/de/remote/#webrtc) und ohne direkten Weg, über das Relay.
+Teilen setzt voraus, dass dein Server mit **camera.ui Cloud** verbunden ([Einstellungen → Fernzugriff](/de/remote/cloud)) und online ist. Die Cloud hostet den Link und hilft dem Zuschauer, deinen Server zu finden. Das Video läuft **Ende-zu-Ende-verschlüsselt** zwischen Zuschauer und deinem Server, direkt oder, mit eingeschaltetem [Relay](/de/remote/#webrtc) und ohne direkten Weg, über das Relay.
 :::
 
 <Shot src="/img/cameras/share-dialog.png" alt="Freigabe-Dialog mit Link und Zugangscode" />

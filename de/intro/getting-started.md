@@ -38,7 +38,7 @@ Die erste Anmeldung öffnet einen Einrichtungs-Assistenten:
 
 ### Erscheinungsbild
 
-**Theme** (hell, dunkel oder dem System folgen) und **Sprache**.
+**Design** (hell, dunkel oder dem System folgen) und **Sprache**.
 
 ### Konto
 
@@ -75,19 +75,19 @@ Die vollständige Anleitung findest du unter **[Kamera hinzufügen](/de/cameras/
 
 Die Seitenleiste links ist nach Zweck gruppiert. Deine täglichen Seiten liegen oben. Eine Gruppe **Verwalten** hält Kameras, Sensoren, Gesichter, Automationen, Plugins und Instanzen. Eine Gruppe **System** fasst die Diagnose-Seiten und startet eingeklappt. Auf dem Handy erscheinen dieselben Gruppen im Menü.
 
-Der **Stift** oben in der Seitenleiste startet den Bearbeiten-Modus: zieh Seiten an eine andere Stelle oder in eine andere Gruppe, blende Settings-Seiten mit dem **Auge** aus und bestätige mit dem **Haken**. **Auf Standard zurücksetzen** stellt die ursprüngliche Anordnung wieder her. Die Anordnung wird mit deinem Konto gespeichert und folgt dir in jeden Browser und auf jedes Gerät.
+Der **Stift** oben in der Seitenleiste startet den Bearbeiten-Modus: zieh Seiten an eine andere Stelle oder in eine andere Gruppe, blende Einstellungsseiten mit dem **Auge** aus und bestätige mit dem **Haken**. **Auf Standard zurücksetzen** stellt die ursprüngliche Anordnung wieder her. Die Anordnung wird mit deinem Konto gespeichert und folgt dir in jeden Browser und auf jedes Gerät.
 
 <Shot src="/img/getting-started/sidebar-edit.png" alt="Die Seitenleiste im Bearbeiten-Modus, mit Gruppen und Ziehpunkten" />
 
-Unter **Einstellungen → Erscheinungsbild** kannst du außerdem die Settings-Seiten als eigene Gruppe in die Seitenleiste aufnehmen und wählen, welche Gruppen sich einklappen lassen.
+Unter **Einstellungen → Erscheinungsbild** kannst du außerdem die Einstellungsseiten als eigene Gruppe in die Seitenleiste aufnehmen und wählen, welche Gruppen sich einklappen lassen.
 
 Am Handy zeigt die Leiste unten Startseite, Kameras, Camview, Aufnahmen und das Menü. Unter **Einstellungen → Erscheinungsbild → Navigation** wählst du andere Seiten für die ersten vier Knöpfe. Das Menü bleibt rechts und listet alle Seiten.
 
-Listen, Raster und Tabellen funktionieren auf jeder Seite gleich. Halte einen Eintrag am Handy oder Tablet gedrückt oder klick ihn am Computer mit rechts an, dann öffnet sich sein Menü. Die Punkte eines Eintrags öffnen es ebenso, am Handy von unten. Bei einer Aufnahme- oder Episoden-Karte spielt dabei über dem Menü eine größere Vorschau, ein Gespräch mit dem Assistenten zeigt dort seine letzte Antwort, eine Benachrichtigung ihr Bild und den ganzen Text. Bei einem Sensor oder einer Kamera in einer Tabelle erscheint mit dem Menü die Kachel oder ein Snapshot, am Computer auch beim Rechtsklick, und darunter, was die Zeile enthält. Jede andere Tabelle zeigt nur diese Werte, praktisch wenn die Tabelle breiter als der Bildschirm ist. Ein Klick auf einen Spaltentitel sortiert die Tabelle, und ein Kamera- oder Plugin-Name in einer Tabelle öffnet seine Seite. **Auswählen** im Menü, ein Strg-Klick (⌘-Klick am Mac) oder die Punkte unten rechts starten eine Auswahl. Eine Leiste unten zeigt dann die Anzahl und was du mit den gewählten Einträgen tun kannst, die übrigen Knöpfe treten zurück, bis sie zu ist. Esc beendet sie, Strg+A (⌘A) wählt alle und Entf löscht. Bearbeitest du eine Seite direkt, etwa Home, Camview, den Grundriss oder eine Automatisierung, speichert der Haken (**Fertig**), das Kreuz links in der Leiste (**Verwerfen**) verwirft deine Änderungen.
+Listen, Raster und Tabellen funktionieren auf jeder Seite gleich. Halte einen Eintrag am Handy oder Tablet gedrückt oder klick ihn am Computer mit rechts an, dann öffnet sich sein Menü. Die Punkte eines Eintrags öffnen es ebenso, am Handy von unten. Bei einer Aufnahme- oder Episoden-Karte spielt dabei über dem Menü eine größere Vorschau, ein Gespräch mit dem Assistenten zeigt dort seine letzte Antwort, eine Benachrichtigung ihr Bild und den ganzen Text. Bei einem Sensor oder einer Kamera in einer Tabelle erscheint mit dem Menü die Kachel oder ein Snapshot, am Computer auch beim Rechtsklick, und darunter, was die Zeile enthält. Jede andere Tabelle zeigt nur diese Werte, praktisch wenn die Tabelle breiter als der Bildschirm ist. Ein Klick auf einen Spaltentitel sortiert die Tabelle, und ein Kamera- oder Plugin-Name in einer Tabelle öffnet seine Seite. **Auswählen** im Menü, ein Strg-Klick (⌘-Klick am Mac) oder die Punkte unten rechts starten eine Auswahl. Eine Leiste unten zeigt dann die Anzahl und was du mit den gewählten Einträgen tun kannst, die übrigen Knöpfe treten zurück, bis sie zu ist. Esc beendet sie, Strg+A (⌘A) wählt alle und Entf löscht. Bearbeitest du eine Seite direkt, etwa die Startseite, Camview, den Grundriss oder eine Automation, speichert der Haken (**Fertig**), das Kreuz links in der Leiste (**Verwerfen**) verwirft deine Änderungen.
 
 ## Nächste Schritte
 
 - **[Live-Ansicht](/de/cameras/live-view)** — Kameras live ansehen
 - **[Aufnahmen (NVR)](/de/recording/)** — 24/7- oder Ereignis-Aufnahme aktivieren
 - **[Erkennung & KI](/de/detection/)** — Bewegungs- und Objekterkennung hinzufügen
-- **[Remote-Zugriff](/de/remote/)** und die **[Mobile-Apps](/de/install/mobile)** — deine Kameras von überall erreichen
+- **[Fernzugriff](/de/remote/)** und die **[Mobile-Apps](/de/install/mobile)** — deine Kameras von überall erreichen

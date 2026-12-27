@@ -25,7 +25,7 @@ Wie der Server aktualisiert wird, hängt von der Installationsart ab:
 
 Mit Docker oder Bare-Metal braucht ein Server-Update rund 2 GB frei auf der Platte mit den Daten von camera.ui, auch auf Workern. Mit weniger startet es nicht, und die Meldung nennt den freien Platz.
 
-Die Benachrichtigung für eine Vorabversion trägt den Titel **Beta update**.
+Die Benachrichtigung für eine Vorabversion trägt den Titel **Beta-Update**.
 
 ## Beta-Updates
 

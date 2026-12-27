@@ -4,21 +4,21 @@ title: Worker assignments
 
 # Worker assignments
 
-Cameras and plugins run on the machine you assign them to under **Workers**. The status dot at the start of each row shows where the camera or plugin runs right now, for example while it installs on a worker, waits for one that restarts, or runs on the main server during a [failover](#failover). Its tooltip names the state and the reason. Changes in both tables take effect when you click **Save** below the table. The camera's settings show the same under **Frame Worker**, a plugin's status dot on its card.
+Cameras and plugins run on the machine you assign them to under **Workers**. The status dot at the start of each row shows where the camera or plugin runs right now, for example while it installs on a worker, waits for one that restarts, or runs on the main server during a [failover](#failover). Its tooltip names the state and the reason. Changes in both tables take effect when you click **Save** below the table. The camera's settings show the same under **Frame worker**, a plugin's status dot on its card.
 
 ## Cameras
 
-Under **Camera Assignments**, choose which worker decodes each camera; cameras left as **Local** stay on the main server.
+Under **Camera assignments**, choose which worker decodes each camera; cameras left as **Local** stay on the main server.
 
 Decoding runs where the camera is assigned, detection runs where the detection plugin runs. When a camera and a detection plugin that analyses its frames run on different machines, every analysed frame crosses the network: per active camera about 2.3 Mbit/s for motion and 12 to 74 Mbit/s for object detection at a 320 px model input, four times that at 640 px. A warning icon next to the camera's name shows when its frames take this path. Keep a camera and its detection plugins on the same machine.
 
 ## Plugins
 
-Under **Plugin Assignments**, an entire plugin can run on a worker instead of the main server. Only workers whose capabilities allow the job are listed, and a worker whose platform does not fit the plugin can't be chosen. Moving a plugin asks first: files it keeps on its machine stay there, such as downloaded models, and it starts without them on the new one. The worker installs and runs the plugin; it's still configured normally in the UI. A plugin version built for a plugin API the worker doesn't support is refused before the install, and the message says whether to update the worker or pick another plugin version.
+Under **Plugin assignments**, an entire plugin can run on a worker instead of the main server. Only workers whose capabilities allow the job are listed, and a worker whose platform does not fit the plugin can't be chosen. Moving a plugin asks first: files it keeps on its machine stay there, such as downloaded models, and it starts without them on the new one. The worker installs and runs the plugin; it's still configured normally in the UI. A plugin version built for a plugin API the worker doesn't support is refused before the install, and the message says whether to update the worker or pick another plugin version.
 
 A plugin update installs the new version on the worker next to the running one and then switches with one restart. If that install fails, the worker keeps the previous version. Uninstalling the plugin removes it from the worker too, its data included when you choose to remove it.
 
-A plugin on a worker uses the worker's own network addresses, not the **Server addresses** of the main server. Choose them with **Edit Worker** in the workers list; left empty, the plugin listens on all of them. Changing them restarts the plugins on that worker.
+A plugin on a worker uses the worker's own network addresses, not the **Server addresses** of the main server. Choose them with **Edit worker** in the workers list; left empty, the plugin listens on all of them. Changing them restarts the plugins on that worker.
 
 Some plugins serve the camera video on their own machine, Reolink for example. On a worker, the worker sends that video to the master's HTTPS port, nothing has to be opened for it.
 

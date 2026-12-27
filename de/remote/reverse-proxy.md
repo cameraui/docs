@@ -4,7 +4,7 @@ title: Reverse-Proxy
 
 # Reverse-Proxy
 
-Hinter Apache, nginx, Traefik oder einem anderen Reverse-Proxy braucht camera.ui mehr als reines HTTP: Live-Video, Events und die Kameraliste laufen über WebSockets. Ein Proxy, der nur normale Anfragen weiterleitet, liefert eine Oberfläche, die lädt und leer bleibt.
+Hinter Apache, nginx, Traefik oder einem anderen Reverse-Proxy braucht camera.ui mehr als reines HTTP: Live-Video, Ereignisse und die Kameraliste laufen über WebSockets. Ein Proxy, der nur normale Anfragen weiterleitet, liefert eine Oberfläche, die lädt und leer bleibt.
 
 ## Was der Server erwartet
 
@@ -95,7 +95,7 @@ server {
 
 ## Proxy auf einer anderen Maschine
 
-Damit die Sitzungslisten hinter einem Proxy auf einem anderen Host die Adresse des Clients zeigen, trag den Proxy unter **Vertrauenswürdige Proxys** in der Karte **Reverse-Proxy** unter **Einstellungen → Remote Zugriff** ein. Ein Eintrag ist eine IP-Adresse oder ein Bereich wie `10.0.0.0/24`, er gilt beim Speichern. Eine eingetragene Adresse kann jede beliebige Client-Adresse weiterreichen, trag also nur den Proxy ein.
+Damit die Sitzungslisten hinter einem Proxy auf einem anderen Host die Adresse des Clients zeigen, trag den Proxy unter **Vertrauenswürdige Proxys** in der Karte **Reverse-Proxy** unter **Einstellungen → Fernzugriff** ein. Ein Eintrag ist eine IP-Adresse oder ein Bereich wie `10.0.0.0/24`, er gilt beim Speichern. Eine eingetragene Adresse kann jede beliebige Client-Adresse weiterreichen, trag also nur den Proxy ein.
 
 In Docker setzt `CAMERA_UI_TRUSTED_PROXIES=10.0.0.5` die Liste stattdessen, mehrere Einträge durch Kommas getrennt. Das Feld nennt dann die Variable und bleibt gesperrt, und einen Eintrag, den camera.ui nicht lesen kann, überspringt es und nennt ihn im Log.
 
@@ -111,7 +111,7 @@ Eine Seite unter einer anderen Adresse, etwa ein Dashboard, kann die API von cam
 
 ## Wenn die Oberfläche lädt, aber leer bleibt
 
-Kameras zeigen einen Platzhalter, die Event-Zeile füllt sich nie, nichts aktualisiert sich. Das ist ein WebSocket-Problem, kein Anmeldeproblem. Filtere in den Entwicklertools des Browsers den Netzwerk-Tab nach WS und lade neu. Ein fehlgeschlagener Eintrag mit Status 502 oder 400 bestätigt es, das Fehlerprotokoll deines Proxys nennt den Grund.
+Kameras zeigen einen Platzhalter, die Ereigniszeile füllt sich nie, nichts aktualisiert sich. Das ist ein WebSocket-Problem, kein Anmeldeproblem. Filtere in den Entwicklertools des Browsers den Netzwerk-Tab nach WS und lade neu. Ein fehlgeschlagener Eintrag mit Status 502 oder 400 bestätigt es, das Fehlerprotokoll deines Proxys nennt den Grund.
 
 ## Hinter einem Login-Proxy
 
@@ -119,13 +119,13 @@ Mit Pangolin, Authelia oder einem anderen Proxy mit eigener Anmeldung laufen Sei
 
 ## camera.ui die Adresse mitteilen
 
-Sobald der Proxy läuft, trägst du die öffentliche Adresse unter **Einstellungen → Remote Zugriff** ein, wie unter [Eigene Domain](/de/remote/custom-domain) beschrieben.
+Sobald der Proxy läuft, trägst du die öffentliche Adresse unter **Einstellungen → Fernzugriff** ein, wie unter [Eigene Domain](/de/remote/custom-domain) beschrieben.
 
 Antwortet der Proxy auch in deinem eigenen Netzwerk, trag seine Adresse unter **Lokale Adresse** in der Karte **Netzwerk** auf derselben Seite ein, etwa `https://camera.home.lan`. Apps sprechen zuhause dann mit dem Proxy statt mit der IP des Servers. Apps, die über [camera.ui Cloud](/de/remote/cloud) verbinden, tun das nur bei einem lokalen Namen, etwa mit `.lan`, `.local` oder `.home.arpa` am Ende, oder bei einem Namen ohne Punkt. Jeden anderen Namen behandeln sie als Internetadresse. Der Proxy braucht ein Zertifikat für diesen Namen und muss WebSocket-Verbindungen durchreichen, genau wie für den Zugriff von außen. Außerdem muss er `OPTIONS`-Anfragen an camera.ui weiterreichen und dessen `Access-Control-*`-Header unverändert durchlassen, weil die Apps ihn von einem anderen Origin aus aufrufen. Sonst nehmen sie zuhause den Weg übers Internet. Kamera-Streams nutzen weiterhin die IP-Adressen unter **Server-Adressen** darüber, lass die also unangetastet.
 
 <Shot src="/img/remote/network-addresses.png" alt="Die Karte Netzwerk mit Server-Adressen und Lokale Adresse" />
 
-**Verbindung testen** prüft die Adresse, indem der Server sie selbst aufruft. Beherrscht dein Router kein Hairpin-NAT oder schickt internes DNS den Namen woandershin, kommt diese Anfrage nie zurück und der Test schlägt fehl, obwohl die Adresse von außen funktioniert. Der Remote-Zugriff läuft trotzdem weiter: camera.ui gibt eine eigene Domain erst auf, wenn der Name im öffentlichen Internet nicht mehr auflöst. Ein interner DNS-Eintrag, der auf den Proxy zeigt, lässt auch den Test durchlaufen.
+**Verbindung testen** prüft die Adresse, indem der Server sie selbst aufruft. Beherrscht dein Router kein Hairpin-NAT oder schickt internes DNS den Namen woandershin, kommt diese Anfrage nie zurück und der Test schlägt fehl, obwohl die Adresse von außen funktioniert. Der Fernzugriff läuft trotzdem weiter: camera.ui gibt eine eigene Domain erst auf, wenn der Name im öffentlichen Internet nicht mehr auflöst. Ein interner DNS-Eintrag, der auf den Proxy zeigt, lässt auch den Test durchlaufen.
 
 ## Nächste Schritte
 

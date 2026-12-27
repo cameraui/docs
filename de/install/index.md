@@ -24,5 +24,5 @@ Für durchgehende Aufnahme eignen sich ein kleiner **Intel N100** Mini-PC (mit [
 
 ## Ein paar Hinweise
 
-- **Ein Server genügt.** Desktop-App, Mobile-Apps und Browser zeigen alle denselben Server. Von außerhalb deines Netzes geht es über [Remote-Zugriff](/de/remote/).
+- **Ein Server genügt.** Desktop-App, Mobile-Apps und Browser zeigen alle denselben Server. Von außerhalb deines Netzes geht es über [Fernzugriff](/de/remote/).
 - **Die Desktop-App kann auch nur Viewer sein.** Im Viewer-Modus zeigt sie einen Server, der woanders läuft. Siehe [Desktop-App](/de/install/desktop).

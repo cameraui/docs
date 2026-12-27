@@ -68,7 +68,7 @@ Signing out turns push off for that browser. The same happens when its session e
 
 ## Push stays private
 
-Alerts are end-to-end encrypted before they leave your server. camera.ui Cloud, Google and Apple only forward them and cannot read them. Alerts that camera.ui Cloud sends itself are not encrypted this way: a new sign-in, a shared server or [a server that is offline](/remote/cloud#the-cloud-dashboard). Your phone loads pictures and clips, also with **Video in Push**, straight from your own server, so the cloud never sees a frame.
+Alerts are end-to-end encrypted before they leave your server. camera.ui Cloud, Google and Apple only forward them and cannot read them. Alerts that camera.ui Cloud sends itself are not encrypted this way: a new sign-in, a shared server or [a server that is offline](/remote/cloud#the-cloud-dashboard). Your phone loads pictures and clips, also with **Video in push**, straight from your own server, so the cloud never sees a frame.
 
 ## Your notification settings
 
@@ -78,7 +78,7 @@ Alerts are end-to-end encrypted before they leave your server. camera.ui Cloud, 
 
 - **Master switch.** All notifications on or off. Off for a new account, and the other sections only appear once it's on.
 - **This device.** On a phone, shows whether it gets push. **Sync this device** sets it up again after you removed it from the device list. In the desktop app, this switches native notifications on or off for that computer alone. In a browser, it turns [push in the browser](#push-in-the-browser) on or off.
-- **Live View on Events.** Desktop app only, its own card. See [Live view on the desktop](#live-view-on-the-desktop).
+- **Live view on events.** Desktop app only, its own card. See [Live view on the desktop](#live-view-on-the-desktop).
 - **Quiet hours.** Silence non-critical alerts during a daily window. Critical alerts still come through, and the in-app list stays current.
 - **Bell.** What the bell lists and counts: **Warnings and errors**, **Cameras**, **Plugins**, **System**, **Automations** and **Sensors**, each with its own switch. Warnings and errors follow only their own switch, wherever they come from. What you switch off still reaches your devices and stays in the full list.
 - **System notifications.** Alerts about camera.ui itself: server and app updates, plugin updates, an update that failed, a plugin crashing or recovering, a worker with cameras or plugins that is offline for two minutes and comes back, remote access that is down for ten minutes and comes back,[^remote] and a [scheduled backup](/admin/backup#scheduled-backups) that failed. Each one has its own switch.[^admin]
@@ -90,7 +90,7 @@ Alerts arrive in the [instance language](/admin/system#instance-language), the s
 
 ## Live view on the desktop
 
-In the desktop app, the **Live View on Events** card in **Settings → Notifications** opens a camera live in a small window in a screen corner when an alert for it arrives. The window shows over other apps, full-screen apps included, and does not take the focus. It does not open while the app's window is in front, and it closes once the camera has seen nothing for a few seconds.[^popup]
+In the desktop app, the **Live view on events** card in **Settings → Notifications** opens a camera live in a small window in a screen corner when an alert for it arrives. The window shows over other apps, full-screen apps included, and does not take the focus. It does not open while the app's window is in front, and it closes once the camera has seen nothing for a few seconds.[^popup]
 
 - **Position**, **Size** and **Display.** The corner, the window size, and whether the windows go on the main display or on the one the app window is on.
 - **Windows.** How many cameras show side by side. Further cameras stack in the last window, their pictures sit in its lower corner, and a click on one switches to it. Closing a window brings up the next camera from the stack.
@@ -127,7 +127,7 @@ In this mode each push goes out once and stays as it is. Without **Moment Pushes
 
 ## Sensor notifications
 
-Alarm sensors, locks and doorbells notify you without a camera. The **Sensor Notifications** card in your [notification settings](#your-notification-settings) lists every sensor that can, each with its own switch.
+Alarm sensors, locks and doorbells notify you without a camera. The **Sensor notifications** card in your [notification settings](#your-notification-settings) lists every sensor that can, each with its own switch.
 
 - **On from the start.** Smoke, carbon monoxide, gas, heat and water sensors, alarm systems, locks and doorbells. Everything else, such as contacts, motion sensors or garage doors, stays off until you switch it on.
 - **What notifies.** An alarm sensor that goes off, a triggered alarm system and a doorbell ring, as [critical alerts](#critical-alerts). A lock when it locks, unlocks or jams. A sensor's first report after it was added does not notify, and the same state notifies at most once a minute, alarms every time.
@@ -141,7 +141,7 @@ The alert carries the sensor's name and room, and tapping it opens the sensor's 
 **Critical alerts**, like a doorbell ring or an alarm, are delivered immediately and ignore both the cooldown and quiet hours.
 
 [^license]: Push notifications to the mobile apps require an active camera.ui subscription, except for [a few important alerts](#push-without-a-subscription).
-[^device]: The **This device** row and the **Live View on Events** card are the exception. They only affect the phone, computer or browser you are on.
+[^device]: The **This device** row and the **Live view on events** card are the exception. They only affect the phone, computer or browser you are on.
 [^popup]: Only while the app runs. On Windows and Linux, closing the window quits the app unless [Close to tray](/install/desktop#the-tray-icon) is on.
 [^admin]: Only admins see the system notifications section.
 [^remote]: camera.ui checks its connection to the camera.ui Cloud and its own Cloudflare tunnel. A custom domain behind your own proxy is not checked.

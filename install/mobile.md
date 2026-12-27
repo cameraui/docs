@@ -16,7 +16,7 @@ The iOS and Android apps are viewers for live view, recordings and notifications
 
 ## Connecting to your server
 
-The login page has two ways in: your camera.ui account, or **Connect directly** with the server's address. Push needs the account.
+The sign-in page has two ways in: your camera.ui account, or **Connect directly** with the server's address. Push needs the account.
 
 On Android 17 and newer the app asks at start for access to **Nearby devices**, which covers your local network. Without it, the app can't reach your server at home directly and connects only over the server's external address, such as a Cloudflare tunnel or your own domain. You can turn it on later in Android's app settings under **Permissions**.
 
@@ -38,19 +38,19 @@ On the server side this needs:
 
 Then sign in with your camera.ui user. From then on the app knows all of the server's addresses and picks the route itself, at home the local network. Away from home it needs an external route: a [Cloudflare tunnel](/remote/cloudflare), a [custom domain](/remote/custom-domain) or a VPN into your network. Without one, the app says so after the sign-in and marks the server **Home or VPN only**. A Quick Tunnel gets its own note, because its address changes with every restart.
 
-Your direct servers stay under **Your servers** on the login page and, when you're signed in with your account, under **Connected directly** in the server list. **Remove** in the row's **⋯** menu takes one off the phone along with its sign-in.
+Your direct servers stay under **Your servers** on the sign-in page and, when you're signed in with your account, under **Connected directly** in the server list. **Remove** in the row's **⋯** menu takes one off the phone along with its sign-in.
 
 ## Notifications
 
 An app signed in with your camera.ui account receives push notifications for events. A server opened with **Connect directly** sends no push, its **Settings → Notifications** links to the account sign-in instead. What you get alerted about is set under [Notifications](/notifications/).[^license]
 
-## Biometric login
+## Biometric sign-in
 
-**Settings → Account → Biometric login** signs you in with Face ID or Touch ID instead of your password. The credentials are kept in the device's secure storage; sign out and back in once after enabling it so they get stored. Turning it off removes them.
+**Settings → Account → Biometric sign-in** signs you in with Face ID or Touch ID instead of your password. The credentials are kept in the device's secure storage; sign out and back in once after enabling it so they get stored. Turning it off removes them.
 
 ## App lock
 
-**App lock with Face ID / Fingerprint** under **Account** in the app's server list asks for biometrics (or the device passcode as fallback) at every start, and again after a few minutes in the background. A brief switch away doesn't re-prompt. It is independent of biometric login.
+**App lock with Face ID / Fingerprint** under **Account** in the app's server list asks for biometrics (or the device passcode as fallback) at every start, and again after a few minutes in the background. A brief switch away doesn't re-prompt. It is independent of biometric sign-in.
 
 ## Going back
 

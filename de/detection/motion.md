@@ -21,14 +21,14 @@ camera.ui bietet mehrere Bewegungs-Plugins. Aktiviere eine pro Kamera in den [Ei
 
 <Shot src="/img/detection/detection-settings.png" alt="Erkennungs-Einstellungen pro Kamera" />
 
-Jede Engine bietet eigene Einstellungen (etwa Fläche, Schwellwert und Weichzeichnung) in ihren Plugin-Settings, mit „Zurücksetzen". Zwei Einstellungen liegen an der Kamera selbst, unter [Einstellungen → Detection](/de/cameras/settings):
+Jede Engine bietet eigene Einstellungen (etwa Fläche, Schwellwert und Weichzeichnung) in ihren Plugin-Einstellungen, mit „Zurücksetzen". Zwei Einstellungen liegen an der Kamera selbst, unter [Einstellungen → Erkennung](/de/cameras/settings):
 
-- **Bewegungs-Auflösung.** Niedrig ist am schnellsten, mittel ausgewogen, hoch am genauesten.
+- **Bewegungsauflösung.** Niedrig ist am schnellsten, mittel ausgewogen, hoch am genauesten.
 - **Bewegungs-Timeout.** Wie lange Bewegung nach dem Stillstand „aktiv" bleibt (mindestens 10 Sekunden).
 
 Wenn eine Kamera zu empfindlich ist (eine viel befahrene Straße, ein schwankender Baum), begrenze mit [Zonen](/de/cameras/zones-and-masks), wo Bewegung zählt.
 
-Auch die eingeblendete Uhrzeit einer Kamera kann Bewegung auslösen, vor allem nachts und bei höherer Bewegungs-Auflösung. Das Zeichen dafür sind Bewegungs-Ereignisse ohne erkennbaren Anlass: Zeichne eine Bewegungszone, die die Ecke mit der Uhrzeit ausspart.
+Auch die eingeblendete Uhrzeit einer Kamera kann Bewegung auslösen, vor allem nachts und bei höherer Bewegungsauflösung. Das Zeichen dafür sind Bewegungs-Ereignisse ohne erkennbaren Anlass: Zeichne eine Bewegungszone, die die Ecke mit der Uhrzeit ausspart.
 
 ## Die Kaskade
 

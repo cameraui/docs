@@ -52,7 +52,7 @@ Nur die `.AppImage` aktualisiert sich selbst. Eine `.deb`-Installation bleibt au
 Beim ersten Start fragt die App **„Wie soll camera.ui laufen?"**:
 
 - **Server.** Betreibt den camera.ui-Server auf diesem Gerät. Die All-in-One-Option.
-- **Worker.** Übernimmt einen Teil der Arbeit für einen anderen camera.ui-Server in deinem Netzwerk. Braucht die Adresse des Hauptservers und einen Pairing-Code aus dessen **Workers**-Einstellungen. Siehe [Worker einrichten](/de/admin/worker-setup#desktop-app).
+- **Worker.** Übernimmt einen Teil der Arbeit für einen anderen camera.ui-Server in deinem Netzwerk. Braucht die Adresse des Hauptservers und einen Pairing-Code aus dessen **Worker**-Einstellungen. Siehe [Worker einrichten](/de/admin/worker-setup#desktop-app).
 - **Viewer · Direkt.** Verbindet sich per Adresse mit einem vorhandenen Server.
 - **Viewer · Cloud.** Meldet sich über cloud.cameraui.com an, um einen Server über [camera.ui Cloud](/de/remote/cloud) zu erreichen.
 
@@ -95,7 +95,7 @@ GNOME zeigt ein Tray-Symbol nur mit der AppIndicator-Erweiterung. **Modus wechse
 
 ## macOS-Berechtigungen
 
-Auf macOS 15 und neuer erlaubst du beim ersten Start den Zugriff auf das **lokale Netzwerk**, sonst erreicht die App deine Kameras nicht. Gegensprechen fragt nach **Mikrofon**-Zugriff, **„Mein Standort"** beim Geofence-Trigger in den [Automatisierungen](/de/automations/) nach **Standort**-Zugriff.
+Auf macOS 15 und neuer erlaubst du beim ersten Start den Zugriff auf das **lokale Netzwerk**, sonst erreicht die App deine Kameras nicht. Gegensprechen fragt nach **Mikrofon**-Zugriff, **„Mein Standort"** beim Geofence-Trigger in den [Automationen](/de/automations/) nach **Standort**-Zugriff.
 
 ## Updates
 

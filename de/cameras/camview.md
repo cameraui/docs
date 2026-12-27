@@ -49,7 +49,7 @@ Punkte oben in der Kachel zeigen, welche Kamera gerade läuft. Ein Klick auf ein
 - **Kameras wechseln.** Von Hand, oder alle 10 Sekunden, 30 Sekunden oder jede Minute.
 - **Zu einer Kamera springen.** Bei Bewegung oder bei einer Erkennung zeigt die Kachel diese Kamera und bleibt bei ihr, solange sie etwas sieht.
 
-Beim Gegensprechen, bei der Wiedergabe von Aufnahmen und vergrößert oder im Vollbild bleibt eine Gruppe bei ihrer Kamera. Die Timeline zeigt die Aufnahmen aller Kameras der Gruppe, abgespielt wird die gezeigte.
+Beim Gegensprechen, bei der Wiedergabe von Aufnahmen und vergrößert oder im Vollbild bleibt eine Gruppe bei ihrer Kamera. Die Zeitleiste zeigt die Aufnahmen aller Kameras der Gruppe, abgespielt wird die gezeigte.
 
 ## Das Bild an die Karte anpassen
 
@@ -69,12 +69,12 @@ Eine Leiste unten im Raster steuert alle Kameras der Ansicht gemeinsam. Mit dem 
 - Den Streaming-Modus für alle wählen (Auto, WebRTC, MSE).
 - Alle stumm- oder lautschalten.
 - Die Erkennungs-Marker ein- oder ausschalten.
-- Einen Aktivitätsmodus für alle wählen (Immer An, Standby, Aktivität) oder mit **Pro Kamera** jeder Kamera ihren eigenen [Aktivitätsmodus](/de/cameras/live-view#aktivitätsmodus-immer-an-und-standby) lassen. Pro Kamera ist die Vorgabe. Jede Ansicht merkt sich ihren Modus, eine Kachel mit eigenem Modus behält ihn.
+- Einen Aktivitätsmodus für alle wählen (Immer an, Standby, Aktivität) oder mit **Pro Kamera** jeder Kamera ihren eigenen [Aktivitätsmodus](/de/cameras/live-view#aktivitätsmodus-immer-an-und-standby) lassen. Pro Kamera ist die Vorgabe. Jede Ansicht merkt sich ihren Modus, eine Kachel mit eigenem Modus behält ihn.
 - Das ganze Raster im Vollbild zeigen.
 
 Bei einer vergrößerten Kachel gelten Auflösung, Streaming-Modus, Ton und Mikrofon nur für diese Kamera.
 
-**Steuerung einblenden** oben in der Kopfleiste blendet die Leiste ein und aus, anfangs ist sie ausgeblendet. Am Handy machen die schwebenden Knöpfe ihr Platz. Im Vollbild bleibt die Leiste, wie sie war, dort blendet der Button neben dem Beenden-Button sie ein und aus. Der Timeline-Button daneben holt die Timeline unter das Raster.
+**Steuerung einblenden** oben in der Kopfleiste blendet die Leiste ein und aus, anfangs ist sie ausgeblendet. Am Handy machen die schwebenden Knöpfe ihr Platz. Im Vollbild bleibt die Leiste, wie sie war, dort blendet der Button neben dem Beenden-Button sie ein und aus. Der Zeitleisten-Button daneben holt die Zeitleiste unter das Raster.
 
 ## Was eine Kamera gerade sieht
 
@@ -90,9 +90,9 @@ Der Vollbild-Button in der Steuerleiste einer Kachel zeigt diese Kamera allein. 
 
 ## Wiedergabe über das ganze Raster
 
-Öffne die Timeline, um die Aufnahmen der ganzen Ansicht gleichzeitig zu durchsuchen, mit über alle Kameras synchroner Wiedergabe. Siehe [Timeline & Wiedergabe](/de/recording/timeline-playback).
+Öffne die Zeitleiste, um die Aufnahmen der ganzen Ansicht gleichzeitig zu durchsuchen, mit über alle Kameras synchroner Wiedergabe. Siehe [Zeitleiste & Wiedergabe](/de/recording/timeline-playback).
 
-Mit nur einer Kamera in der Ansicht oder einer vergrößerten Kachel hat die Timeline auch **Export** für diese Kamera, wie auf der Kameraseite. Siehe [Export & Download](/de/recording/export).
+Mit nur einer Kamera in der Ansicht oder einer vergrößerten Kachel hat die Zeitleiste auch **Aufnahmen exportieren** für diese Kamera, wie auf der Kameraseite. Siehe [Export & Download](/de/recording/export).
 
 ## Objekte im Raster suchen
 

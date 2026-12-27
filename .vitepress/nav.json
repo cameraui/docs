@@ -302,7 +302,7 @@
         {
           "text": {
             "en": "Events & detections",
-            "de": "Events & Erkennungen"
+            "de": "Ereignisse & Erkennungen"
           },
           "link": "/detection/events-and-detections"
         },
@@ -550,7 +550,7 @@
     {
       "text": {
         "en": "Remote access",
-        "de": "Remote-Zugriff"
+        "de": "Fernzugriff"
       },
       "collapsed": true,
       "items": [

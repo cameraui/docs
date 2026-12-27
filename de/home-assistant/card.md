@@ -14,7 +14,7 @@ Die Karten liefert dein camera.ui-Server aus, sie passen also immer zu der Versi
 
 Richte zuerst die [Integration](/de/home-assistant/integration) ein. Sie meldet die Karten an, sie erscheinen also in der Kartenauswahl, ohne dass du eine Ressource von Hand einträgst.
 
-Wer sie nutzen darf, ist eine Option der Integration: standardmäßig **nur Administratoren**, wahlweise alle Home-Assistant-Nutzer. Siehe [Kartenzugriff](/de/home-assistant/integration#kartenzugriff).
+Wer sie nutzen darf, ist eine Option der Integration: standardmäßig **nur Administratoren**, wahlweise alle Home-Assistant-Benutzer. Siehe [Kartenzugriff](/de/home-assistant/integration#kartenzugriff).
 
 ## camera.ui Camera
 
@@ -74,7 +74,7 @@ size: auto
 - **sensor.** Pflicht. Der Editor listet die Sensoren des Servers mit Name und Raum.
 - **size.** `auto` (Standard) wählt die Darstellung nach der Größe der Karte in der Abschnittsansicht: eine Zeile ist eine kompakte Zeile, eine schmale Spalte ein Icon, ein Quadrat eine Kachel, breitere oder höhere Felder bekommen das Widget und ein großes Feld die große Ansicht. `mini`, `small`, `medium`, `widget` oder `large` behält eine Darstellung bei jeder Größe. In einer Masonry-Ansicht bleibt `auto` eine Zeile.
 
-Nutzer ohne Admin-Rechte in camera.ui sehen die Karte ohne Bedienelemente.
+Benutzer ohne Admin-Rechte in camera.ui sehen die Karte ohne Bedienelemente.
 
 ## Glas-Look
 

@@ -29,7 +29,7 @@ Melde dich mit deinem camera.ui-Konto an (Google, Apple oder E-Mail), und deine 
 
 Serverseitig braucht das:
 
-- [camera.ui Cloud](/de/remote/cloud) für den Remote-Zugriff aktiviert.
+- [camera.ui Cloud](/de/remote/cloud) für den Fernzugriff aktiviert.
 - Der Server mit deinem Konto [gekoppelt](/de/remote/pairing).
 
 ### Direkt
@@ -60,7 +60,7 @@ Auf dem iPhone kommst du mit einem Wisch vom linken Rand zurück, überall wo ob
 
 Im Querformat und auf dem zugeklappten Display teilen sich die Tab-Leiste und die Knöpfe einer Seite eine Spalte am Rand. Passen beide nicht hinein, klappt die Tab-Leiste auf den aktuellen Tab zusammen: Antippen öffnet sie.
 
-Halb gefaltet teilt sich die Seite einer Kamera am Knick. Verläuft er waagerecht, liegt das Video oben und die Timeline darunter. Wie ein Buch gehalten steht das Video links und die Timeline rechts. Aufnahmen, Kameras und Freigaben öffnest du über den Menü-Knopf unten in der Timeline.
+Halb gefaltet teilt sich die Seite einer Kamera am Knick. Verläuft er waagerecht, liegt das Video oben und die Zeitleiste darunter. Wie ein Buch gehalten steht das Video links und die Zeitleiste rechts. Aufnahmen, Kameras und Freigaben öffnest du über den Menü-Knopf unten in der Zeitleiste.
 
 ## Updates
 

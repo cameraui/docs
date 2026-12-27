@@ -15,7 +15,7 @@ While the **Find** view of the [timeline](/recording/timeline-playback#timeline-
 
 A frozen picture plays on with **Continue** at its top, play, going live, a match you open, <kbd>Esc</kbd> or **End search**. The picks stay unless you end the search. Scrubbing the timeline moves a frozen picture to the new moment, so you can pick a better frame of someone who looked away.
 
-Only admins can pick, and only with the NVR plugin and object detection assigned to the camera. A camera without object detection has no **Find**, in Camview its tile says **No object detection** while Find is open. The picture is read with the models and confidences set for the camera. When the camera's own detection cannot read a picture, the AI backend set as its **Object Assist** reads it; without one the search says so.
+Only admins can pick, and only with the NVR plugin and object detection assigned to the camera. A camera without object detection has no **Find**, in Camview its tile says **No object detection** while Find is open. The picture is read with the models and confidences set for the camera. When the camera's own detection cannot read a picture, the AI backend set as its **Object assist** reads it; without one the search says so.
 
 With an AI backend as **Segmentation** in the camera's **Plugins** tab, the object gets its outline instead of a box, and where people or vehicles overlap, a click picks the one under the pointer.
 
@@ -23,7 +23,7 @@ With an AI backend as **Segmentation** in the camera's **Plugins** tab, the obje
 
 A search goes by everything the picture offers at once and lists each moment once.
 
-- **A person.** By name when the face was recognized, otherwise by the face compared with the faces of other moments. Also by clothing and build, which finds people who look alike: this needs an AI backend as **Person Re-ID** in the camera's **Plugins** tab and finds the moments of cameras that have one. Someone in other clothes looks like someone else to it, and moments from before the camera had Person Re-ID have no clothing to compare. Cameras that report their objects themselves (with or without **Object Assist**) store no clothing either.
+- **A person.** By name when the face was recognized, otherwise by the face compared with the faces of other moments. Also by clothing and build, which finds people who look alike: this needs an AI backend as **Person Re-ID** in the camera's **Plugins** tab and finds the moments of cameras that have one. Someone in other clothes looks like someone else to it, and moments from before the camera had Person Re-ID have no clothing to compare. Cameras that report their objects themselves (with or without **Object assist**) store no clothing either.
 - **A vehicle.** By its plate when one was read, with plates read one character off, and by its look: vehicles that look alike. The look needs a CLIP backend, see [Semantic search](/detection/semantic-search#what-you-need).
 
 How well people are found by name depends on [face recognition](/detection/faces).

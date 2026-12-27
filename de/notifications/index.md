@@ -7,15 +7,15 @@ title: Benachrichtigungen
 ## Wo Alarme ankommen
 
 - **In der App.** Jeder Alarm landet in der Glocke und in der [Benachrichtigungsliste](#die-benachrichtigungsliste), auf jedem Gerät.
-- **Desktop-App.** Während sie läuft, auch im Tray, zeigt sie native System-Benachrichtigungen für den Server, mit dem sie verbunden ist, außer solange ihr Fenster im Vordergrund ist. Keine Cloud und kein Konto nötig.
+- **Desktop-App.** Während sie läuft, auch im Tray, zeigt sie native Systembenachrichtigungen für den Server, mit dem sie verbunden ist, außer solange ihr Fenster im Vordergrund ist. Keine Cloud und kein Konto nötig.
 - **Handy (Push).** Die [Mobile-App](/de/install/mobile) erhält Push auch bei geschlossener App, Ende-zu-Ende-verschlüsselt zugestellt über camera.ui Cloud.[^license]
 - **Browser (Push).** Chrome, Edge, Firefox und Safari bekommen Push direkt von deinem Server, auch ohne offenen camera.ui-Tab. Siehe [Push im Browser](#push-im-browser).
 
 ## Die Benachrichtigungsliste
 
-Die Glocke zeigt die neuesten Alarme, **Alle anzeigen** öffnet die ganze Liste. Was die Glocke auflistet und zählt, legst du unter **Glocke** in deinen [Benachrichtigungseinstellungen](#deine-benachrichtigungs-einstellungen) fest. Wenn du einen Alarm öffnest, gilt er als gelesen, und ein Push ohne eigenes Ziel öffnet den Alarm in der Liste. **Glocke leeren** entfernt nur, was die Glocke zeigt. Hältst du den Knopf gedrückt oder klickst ihn mit rechts an, löschst du alle Benachrichtigungen.
+Die Glocke zeigt die neuesten Alarme, **Alle anzeigen** öffnet die ganze Liste. Was die Glocke auflistet und zählt, legst du unter **Glocke** in deinen [Benachrichtigungseinstellungen](#deine-benachrichtigungseinstellungen) fest. Wenn du einen Alarm öffnest, gilt er als gelesen, und ein Push ohne eigenes Ziel öffnet den Alarm in der Liste. **Glocke leeren** entfernt nur, was die Glocke zeigt. Hältst du den Knopf gedrückt oder klickst ihn mit rechts an, löschst du alle Benachrichtigungen.
 
-Die Liste behält die letzten 100 Alarme pro Kamera, pro Plugin, pro Automation, pro Sensor und für camera.ui selbst. Alarme derselben Kamera, die wenige Minuten auseinanderliegen, werden zu einer Zeile zusammengefasst. Die Suche umfasst die Texte, Kamera- und Quellnamen, der Filter schränkt die Liste auf **Ungelesen**, **Warnungen und Fehler**, **Kameras**, **Plugins**, **System**, **Automationen** oder **Sensoren** ein. Bei **Kameras** oder **Plugins** schränkt ein zweiter Knopf neben dem Filter die Liste auf eine Kamera oder ein Plugin ein. Eine System-Benachrichtigung oder ein Plugin, das du in deinen [Benachrichtigungseinstellungen](#deine-benachrichtigungs-einstellungen) ausschaltest, bleibt auch der Liste fern. Am Handy oder Tablet wischst du einen Alarm nach links, um ihn zu löschen, oder nach rechts, um ihn als gelesen oder ungelesen zu markieren, auch in der Glocke.
+Die Liste behält die letzten 100 Alarme pro Kamera, pro Plugin, pro Automation, pro Sensor und für camera.ui selbst. Alarme derselben Kamera, die wenige Minuten auseinanderliegen, werden zu einer Zeile zusammengefasst. Die Suche umfasst die Texte, Kamera- und Quellnamen, der Filter schränkt die Liste auf **Ungelesen**, **Warnungen und Fehler**, **Kameras**, **Plugins**, **System**, **Automationen** oder **Sensoren** ein. Bei **Kameras** oder **Plugins** schränkt ein zweiter Knopf neben dem Filter die Liste auf eine Kamera oder ein Plugin ein. Eine Systembenachrichtigung oder ein Plugin, das du in deinen [Benachrichtigungseinstellungen](#deine-benachrichtigungseinstellungen) ausschaltest, bleibt auch der Liste fern. Am Handy oder Tablet wischst du einen Alarm nach links, um ihn zu löschen, oder nach rechts, um ihn als gelesen oder ungelesen zu markieren, auch in der Glocke.
 
 - **Warnungen und Fehler von Plugins.** Schreibt ein Plugin Warnungen oder Fehler ins Log, bekommen Admins pro Plugin oder Kamera einen Eintrag, der sie sammelt, mit Anzahl und Zeitpunkt jeder Meldung. War das Plugin eine Weile ruhig oder wurde es neu gestartet, beginnt die nächste Warnung einen neuen Eintrag. **Log öffnen** öffnet das Log dieses Plugins oder dieser Kamera bei der letzten Meldung und hebt die Warnungen und Fehler dieser Sekunde hervor. Reicht das Log nicht mehr so weit zurück, sagt ein Hinweis, wo es beginnt.
 - **Alarme in einer Schleife.** Ein Plugin oder eine Automation, die weit mehr Alarme als üblich sendet, wird kurz zurückgehalten, und ein Eintrag sagt, wie viele zurückgehalten wurden.
@@ -28,7 +28,7 @@ Die durchgestrichene Glocke neben den Einstellungen in der ganzen Liste schaltet
 
 Die durchgestrichene Glocke in den Details eines Kamera-Alarms schaltet nur diese Kamera 1 Stunde stumm.
 
-Auch eine [Automation](/de/automations/) kann Push ausschalten, für alle, eine Kamera oder einen Nutzer. Push bleibt dann aus, bis eine Automation ihn wieder einschaltet, auch wenn du die Automation löschst. Die Zeile über der Liste zeigt das an, und **Wieder einschalten** beendet es. Für alle und für Kameras kann das nur ein Admin.
+Auch eine [Automation](/de/automations/) kann Push ausschalten, für alle, eine Kamera oder einen Benutzer. Push bleibt dann aus, bis eine Automation ihn wieder einschaltet, auch wenn du die Automation löschst. Die Zeile über der Liste zeigt das an, und **Wieder einschalten** beendet es. Für alle und für Kameras kann das nur ein Admin.
 
 ## Push aufs Handy bekommen
 
@@ -40,9 +40,9 @@ Push aufs Handy braucht alles davon. Fehlt eines, landen Alarme nur in der In-Ap
 
 **Push endet mit der Anmeldung.** Meldest du dich in der App ab oder endet ihre Sitzung anderswo über **Andere Geräte abmelden** oder ein neues Passwort, bekommt dieses Handy keinen Push mehr von diesem Server, bis du dich wieder anmeldest.
 
-**Push repariert sich nach einer Neuinstallation selbst.** Neu installieren, App-Daten löschen oder ein neues Handy setzt den Push-Token zurück, und die App registriert sich im Hintergrund neu beim Server. Klappt das nicht (etwa weil die Benachrichtigungs-Berechtigung aus ist), erscheint auf jedem Bildschirm ein Hinweis **Push-Nachrichten kommen nicht mehr an** mit einem **Beheben**-Button. **Erneut synchronisieren** unter **Einstellungen → Benachrichtigungen** tut dasselbe. Die Zeile **Dieses Gerät** verlangt nur dann eine Synchronisierung, wenn der Server dieses Handy wirklich nicht kennt.
+**Push repariert sich nach einer Neuinstallation selbst.** Neu installieren, App-Daten löschen oder ein neues Handy setzt den Push-Token zurück, und die App registriert sich im Hintergrund neu beim Server. Klappt das nicht (etwa weil die Benachrichtigungs-Berechtigung aus ist), erscheint auf jedem Bildschirm ein Hinweis **Push-Benachrichtigungen kommen nicht mehr an** mit einem **Beheben**-Button. **Erneut synchronisieren** unter **Einstellungen → Benachrichtigungen** tut dasselbe. Die Zeile **Dieses Gerät** verlangt nur dann eine Synchronisierung, wenn der Server dieses Handy wirklich nicht kennt.
 
-**Stummschalten aus dem Push.** Halte einen Kamera-Push gedrückt und wähle **Diese Kamera 1 Stunde stummschalten** oder **Alle Kameras 1 Stunde stummschalten**. Beides gilt für dieses Handy und den Server, von dem der Push kam, Alarme über camera.ui selbst kommen weiter an. Willst du die Knöpfe in den Pushes eines Servers nicht, schalte dort unter **Allgemein** in den [Benachrichtigungseinstellungen](#deine-benachrichtigungs-einstellungen) **Stumm-Knöpfe** aus.
+**Stummschalten aus dem Push.** Halte einen Kamera-Push gedrückt und wähle **Diese Kamera 1 Stunde stummschalten** oder **Alle Kameras 1 Stunde stummschalten**. Beides gilt für dieses Handy und den Server, von dem der Push kam, Alarme über camera.ui selbst kommen weiter an. Willst du die Knöpfe in den Pushes eines Servers nicht, schalte dort unter **Allgemein** in den [Benachrichtigungseinstellungen](#deine-benachrichtigungseinstellungen) **Stumm-Knöpfe** aus.
 
 ### Push ohne Abo
 
@@ -68,11 +68,11 @@ Abmelden schaltet Push für diesen Browser aus. Das gilt auch, wenn seine Sitzun
 
 ## Push bleibt privat
 
-Alarme werden Ende-zu-Ende-verschlüsselt, bevor sie deinen Server verlassen. camera.ui Cloud, Google und Apple leiten sie nur weiter und können sie nicht lesen. Hinweise, die camera.ui Cloud selbst schickt, sind nicht so verschlüsselt: eine neue Anmeldung, ein geteilter Server oder [ein Server, der offline ist](/de/remote/cloud#das-cloud-dashboard). Bilder und Clips, auch mit **Video in Push**, lädt dein Handy direkt von deinem Server, die Cloud sieht also nie ein Bild.
+Alarme werden Ende-zu-Ende-verschlüsselt, bevor sie deinen Server verlassen. camera.ui Cloud, Google und Apple leiten sie nur weiter und können sie nicht lesen. Hinweise, die camera.ui Cloud selbst schickt, sind nicht so verschlüsselt: eine neue Anmeldung, ein geteilter Server oder [ein Server, der offline ist](/de/remote/cloud#das-cloud-dashboard). Bilder und Clips, auch mit **Video in der Benachrichtigung**, lädt dein Handy direkt von deinem Server, die Cloud sieht also nie ein Bild.
 
-## Deine Benachrichtigungs-Einstellungen
+## Deine Benachrichtigungseinstellungen
 
-<Shot src="/img/notifications/notification-settings.png" alt="Benachrichtigungs-Einstellungen" />
+<Shot src="/img/notifications/notification-settings.png" alt="Benachrichtigungseinstellungen" />
 
 **Einstellungen → Benachrichtigungen** gehört zu deinem Konto und gilt auf jedem Gerät, auf dem du dich anmeldest.[^device]
 
@@ -81,7 +81,7 @@ Alarme werden Ende-zu-Ende-verschlüsselt, bevor sie deinen Server verlassen. ca
 - **Live-Bild bei Ereignissen.** Nur in der Desktop-App, eine eigene Karte. Siehe [Live-Bild am Computer](#live-bild-am-computer).
 - **Ruhezeiten.** Nicht-kritische Alarme in einem täglichen Zeitfenster stummschalten. Kritische Alarme kommen trotzdem durch, und die In-App-Liste bleibt aktuell.
 - **Glocke.** Was die Glocke auflistet und zählt: **Warnungen und Fehler**, **Kameras**, **Plugins**, **System**, **Automationen** und **Sensoren**, jeweils mit eigenem Schalter. Warnungen und Fehler richten sich nur nach ihrem eigenen Schalter, egal woher sie kommen. Was du ausschaltest, kommt weiter auf deinen Geräten an und bleibt in der ganzen Liste.
-- **System-Benachrichtigungen.** Hinweise zu camera.ui selbst: Server- und App-Updates, Plugin-Updates, ein gescheitertes Update, ein Plugin, das abstürzt oder sich wieder fängt, ein Worker mit Kameras oder Plugins, der zwei Minuten offline ist und wiederkommt, ein Fernzugriff, der zehn Minuten ausfällt und wiederkommt,[^remote] und ein gescheitertes [geplantes Backup](/de/admin/backup#geplante-backups). Jeder Eintrag hat einen eigenen Schalter.[^admin]
+- **Systembenachrichtigungen.** Hinweise zu camera.ui selbst: Server- und App-Updates, Plugin-Updates, ein gescheitertes Update, ein Plugin, das abstürzt oder sich wieder fängt, ein Worker mit Kameras oder Plugins, der zwei Minuten offline ist und wiederkommt, ein Fernzugriff, der zehn Minuten ausfällt und wiederkommt,[^remote] und ein gescheitertes [geplantes Backup](/de/admin/backup#geplante-backups). Jeder Eintrag hat einen eigenen Schalter.[^admin]
 - **Plugin-Benachrichtigungen.** Hinweise, die Plugins senden, etwa wenn eine Kamera offline geht oder der Speicher volläuft. Jedes Plugin hat einen eigenen Schalter. Tippst du auf einen Kamera-offline- oder -online-Alarm, öffnet sich das Log dieser Kamera, wo der Grund für den Ausfall meist zu sehen ist. Speicher-, Lizenz- und Cloud-Anmelde-Hinweise des NVR öffnen **Einstellungen → Aufnahmen**.
 - **Sensor-Benachrichtigungen.** Welche Sensoren dich selbst benachrichtigen, siehe [Sensor-Benachrichtigungen](#sensor-benachrichtigungen).
 - **Geräte.** Die Handys, Browser und anderen Ziele, an die deine Alarme gehen. Benenne eines um, pausiere es mit seinem Schalter oder entferne es ganz. Admins sehen auch die Geräte der anderen Konten und die Ziele der ganzen Installation, etwa die Notify-Ziele von Home Assistant. Diese richten sich nach den Einstellungen der Admins.
@@ -102,15 +102,15 @@ Solange die Maus über einem Fenster ist, bleibt es offen, die Stecknadel hält 
 
 ## Worüber jede Kamera dich alarmiert
 
-Jede Kamera hat eigene Benachrichtigungs-Einstellungen, in den [Einstellungen](/de/cameras/settings) der Kamera unter **Benachrichtigungen**:[^nvr]
+Jede Kamera hat eigene Benachrichtigungseinstellungen, in den [Einstellungen](/de/cameras/settings) der Kamera unter **Benachrichtigungen**:[^nvr]
 
-- **Benachrichtigungen senden.** Der eigene Schalter der Kamera. Aus heißt, diese Kamera sendet nie einen Push, ihre Ereignisse landen aber weiter auf der Timeline und in der App. Standardmäßig an.
+- **Benachrichtigungen senden.** Der eigene Schalter der Kamera. Aus heißt, diese Kamera sendet nie einen Push, ihre Ereignisse landen aber weiter auf der Zeitleiste und in der App. Standardmäßig an.
 - **Worüber du alarmiert wirst.** Legen die [Alarmzonen](/de/cameras/zones-and-masks#alarmzonen) der Kamera fest, nicht diese Einstellungen. Ohne Alarmzone alarmiert die Kamera bei allem, was sie erkennt. Zeichne eine, um es nach Typ und Bereich einzugrenzen.
-- **Kameras ohne Objekterkennung.** Sie senden stattdessen **Motion Detected** mit Bild, einmal pro Ereignis. Ihre [Bewegungszonen](/de/cameras/zones-and-masks#bewegungszonen) legen fest, wo Bewegung zählt, und die Sperrzeit gilt.
+- **Kameras ohne Objekterkennung.** Sie senden stattdessen **Bewegung erkannt** mit Bild, einmal pro Ereignis. Ihre [Bewegungszonen](/de/cameras/zones-and-masks#bewegungszonen) legen fest, wo Bewegung zählt, und die Sperrzeit gilt.
 - **Welche Gesichter und Kennzeichen dich alarmieren.** Legen ebenfalls die [Alarmzonen](/de/cameras/zones-and-masks#wer-genau-und-welches-kennzeichen) fest. Eine Zone kann benennen, für wen sie meldet, mit Einträgen für unbekannte Gesichter und für alle Hinterlegten, und dasselbe für Kennzeichen. Nichts ausgewählt meldet für alle.
 - **Bei Geräuschen melden.** Welche Geräusche, etwa Alarme oder Glasbruch.
 - **Bei Sensoren melden.** Welche Sensor-Trigger eine Benachrichtigung schicken, etwa eine Türklingel, ein Kontakt, ein Schloss oder ein Rauchmelder. Geräte wie Schalter, Lichter oder Ventilatoren melden, wenn sie eingeschaltet werden, siehe [die Kaskade](/de/detection/motion#die-kaskade), wann welcher Sensor zählt.
-- **Geschwindigkeit.** Wie lange auf ein gutes Bild gewartet wird. **Immediate** sendet sofort, mit Bild nur, wenn schon eines da ist. **Balanced** (Standard) wartet bis zu 2 Sekunden, **Best** bis zu 4. Mit **Balanced** oder **Best** wartet eine Kamera, die selbst erkennt und eine Objekt- oder Alarmzone hat, bis zu 5 Sekunden, bis die [Objekt-Assistenz](/de/cameras/zones-and-masks) das Objekt gefunden hat. Ein erkanntes Gesicht sendet immer sofort, das Bild wird danach leise nachgereicht. Mit **Moment Pushes** geht ein Erkennungs-Push einmal am Ende des Moments raus, für ihn gilt diese Einstellung nicht.
+- **Geschwindigkeit.** Wie lange auf ein gutes Bild gewartet wird. **Sofort** sendet sofort, mit Bild nur, wenn schon eines da ist. **Ausgewogen** (Standard) wartet bis zu 2 Sekunden, **Beste** bis zu 4. Mit **Ausgewogen** oder **Beste** wartet eine Kamera, die selbst erkennt und eine Objekt- oder Alarmzone hat, bis zu 5 Sekunden, bis die [Objekt-Assistenz](/de/cameras/zones-and-masks) das Objekt gefunden hat. Ein erkanntes Gesicht sendet immer sofort, das Bild wird danach leise nachgereicht. Mit **Moment Pushes** geht ein Erkennungs-Push einmal am Ende des Moments raus, für ihn gilt diese Einstellung nicht.
 - **Sperrzeit (Sekunden).** Eine Ruhephase nach einem Alarm. Standardmäßig 30 Sekunden, bis zu 600. Türklingel und Alarme umgehen sie.
 - **Video in der Benachrichtigung.** Hängt einen kurzen Clip des Moments an den Push. Auf dem iPhone spielt er direkt in der Benachrichtigung, auf Android animiert die aufgeklappte Benachrichtigung den Clip Bild für Bild,[^androidframes] und der In-App-Alarm öffnet mit einem Player. Nutzt die niedrigste aufgezeichnete Qualität. Standardmäßig aus.
 
@@ -127,7 +127,7 @@ In diesem Modus geht jeder Push einmal raus und bleibt, wie er ist. Ohne **Momen
 
 ## Sensor-Benachrichtigungen
 
-Alarmsensoren, Schlösser und Klingeln benachrichtigen dich auch ohne Kamera. Die Karte **Sensor-Benachrichtigungen** in deinen [Benachrichtigungs-Einstellungen](#deine-benachrichtigungs-einstellungen) listet jeden Sensor, der das kann, jeden mit eigenem Schalter.
+Alarmsensoren, Schlösser und Klingeln benachrichtigen dich auch ohne Kamera. Die Karte **Sensor-Benachrichtigungen** in deinen [Benachrichtigungseinstellungen](#deine-benachrichtigungseinstellungen) listet jeden Sensor, der das kann, jeden mit eigenem Schalter.
 
 - **Von Anfang an an.** Rauch-, Kohlenmonoxid-, Gas-, Hitze- und Wassermelder, Alarmanlagen, Schlösser und Klingeln. Alles andere, etwa Kontakte, Bewegungsmelder oder Garagentore, bleibt aus, bis du es einschaltest.
 - **Was meldet.** Ein Alarmsensor, der auslöst, eine ausgelöste Alarmanlage und ein Klingeln, als [kritische Alarme](#kritische-alarme). Ein Schloss, wenn es ab- oder aufschließt oder klemmt. Die erste Meldung eines Sensors nach dem Hinzufügen benachrichtigt nicht, und derselbe Zustand meldet höchstens einmal pro Minute, Alarme jedes Mal.
@@ -143,7 +143,7 @@ Der Alarm trägt Namen und Raum des Sensors, ein Tipp darauf öffnet den Verlauf
 [^license]: Push-Benachrichtigungen an die Mobile-Apps erfordern ein aktives camera.ui-Abo, bis auf [wenige wichtige Alarme](#push-ohne-abo).
 [^device]: Die Zeile **Dieses Gerät** und die Karte **Live-Bild bei Ereignissen** sind die Ausnahme. Sie betreffen nur das Handy, den Computer oder den Browser, an dem du gerade bist.
 [^popup]: Nur solange die App läuft. Unter Windows und Linux beendet Schließen des Fensters die App, außer [In den Tray schließen](/de/install/desktop#das-tray-symbol) ist an.
-[^admin]: Den Bereich mit den System-Benachrichtigungen sehen nur Admins.
+[^admin]: Den Bereich mit den Systembenachrichtigungen sehen nur Admins.
 [^remote]: camera.ui prüft die Verbindung zur camera.ui Cloud und den eigenen Cloudflare-Tunnel. Eine eigene Domain hinter deinem Proxy prüft camera.ui nicht.
 [^nvr]: Das Senden übernimmt das NVR-Plugin, eine Kamera ohne Plugin speichert die Einstellungen also und nutzt sie, sobald eins installiert ist.
 [^ai]: KI-Beschreibungen stammen vom NVR-Plugin. Schalte sie in dessen Einstellungen ein.

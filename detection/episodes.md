@@ -16,11 +16,11 @@ In **Settings → [Recordings](/recording/)**, open the **Episodes** tab and tur
 - **Quiet Time.** The episode closes and gets its story once it has been this quiet. Default 60 seconds.
 - **Wrap Up After.** Once an episode reaches this length it stops taking in new activity and closes at the next natural break: whatever is still happening finishes first, and later activity starts the next episode. Default 10 minutes.
 - **Custom Instructions.** Free-text guidance added to the built-in prompt for the story, for example what to watch for or how to phrase it.
-- **Video in Push.** Whether an episode push plays the episode clip, which switches cameras like the [episode player](#the-episode-player). **Off** never attaches it, **Always** always does, and **Camera setting** attaches it when at least one camera in the episode has [Video in Push](/notifications/#what-each-camera-alerts-you-about) turned on. Default **Camera setting**.
+- **Video in Push.** Whether an episode push plays the episode clip, which switches cameras like the [episode player](#the-episode-player). **Off** never attaches it, **Always** always does, and **Camera setting** attaches it when at least one camera in the episode has [Video in push](/notifications/#what-each-camera-alerts-you-about) turned on. Default **Camera setting**.
 
 ## Where episodes show up
 
-- **Home.** Episodes appear in the **Recent Events** row as a mosaic card, showing how many cameras took part.
+- **Home.** Episodes appear in the **Events** row as a mosaic card, showing how many cameras took part.
 - **Recordings.** The same mosaic card appears in the list. A recording that belongs to an episode shows an **Open episode** button that jumps to it. Episode cards follow the camera, time range, **Only with recording** and **Favorites only** filters; any other filter (labels, triggers, attributes, vehicles, search) hides them.
 - **Apple TV.** Episodes are available in the Apple TV app too.
 - **Push.** An episode pushes once its story is ready, also from cameras with **Send notifications** turned off. With that switch off on every camera, you get pushes only for activity across several cameras. [Alert zones](/cameras/zones-and-masks#alert-zones) and their face and plate filters still count: an episode whose sightings all lie outside them stays in Recordings without a push.

@@ -2,7 +2,7 @@
 
 **camera.ui** ist die Local-first-Plattform für deine Überwachungskameras. Sie vereint Live-Ansicht, durchgehende und ereignisbasierte Aufnahme, KI-Erkennung direkt auf dem Gerät und Smart-Home-Integration in einer Oberfläche, komplett auf Hardware, die dir gehört.
 
-Kein Dritter hält eine Kopie deiner Aufnahmen, und Remote-Zugriff ist optional.
+Kein Dritter hält eine Kopie deiner Aufnahmen, und Fernzugriff ist optional.
 
 ::: tip Neu hier?
 Der **[Schnellstart](/de/intro/quick-start)** führt in sieben Schritten von der Installation bis zur Aufnahme. Die erste Einrichtung im Detail steht in den **[ersten Schritten](/de/intro/getting-started)**.
@@ -15,7 +15,7 @@ Fehlt etwas oder ist unklar? Sag uns auf [Discord](https://discord.gg/bBGnGcbz8N
 ## Was du machen kannst
 
 - **Live ansehen.** Latenzarmes Streaming über WebRTC und MSE, Multi-Kamera-Raster, Gegensprechen, PTZ-Steuerung und Snapshots. Ein Grundriss deines Zuhauses zeigt, welche Kamera gerade etwas sieht.
-- **Rund um die Uhr aufnehmen.**[^license] Durchgehende, ereignisbasierte oder Ad-hoc-Aufnahme, mit scrubbarer Timeline, synchroner Multi-Kamera-Wiedergabe und MP4-/Zeitraffer-Export.
+- **Rund um die Uhr aufnehmen.**[^license] Durchgehende, ereignisbasierte oder Ad-hoc-Aufnahme, mit scrubbarer Zeitleiste, synchroner Multi-Kamera-Wiedergabe und MP4-/Zeitraffer-Export.
 - **Erkennen, was zählt.** Bewegungs-, Objekt-, Gesichts-, Kennzeichen- und Audio-Erkennung, lokal auf deiner eigenen Hardware, plus semantische Suche und KI-generierte Ereignisbeschreibungen.
 - **Informiert bleiben.**[^license] Push-Benachrichtigungen pro Kamera, Alarme begrenzt auf Bereich, Objekttyp oder namentlich genannte Personen, Ruhezeiten und kritische Alarme, die immer durchkommen.
 - **Kameras verbinden.** Kameras über ONVIF und Dutzende weiterer Protokolle hinzufügen und per Apple HomeKit oder Home Assistant (über MQTT)[^smarthome] ins Smart Home einbinden.

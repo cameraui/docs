@@ -1,8 +1,8 @@
 ---
-title: Events & Erkennungen
+title: Ereignisse & Erkennungen
 ---
 
-# Events & Erkennungen
+# Ereignisse & Erkennungen
 
 Wenn Erkennung auslöst, gruppiert camera.ui das Gefundene zu einem **Ereignis**.
 
@@ -24,7 +24,7 @@ Du kannst auf einen Türklingel-Druck (Trigger) filtern und alarmieren oder nur,
 
 ## Was die Ansichten zeigen
 
-Die [Startseite](/de/cameras/home) und [Aufnahmen](/de/recording/browsing) zeigen ein Ereignis, wenn es ein Objekt, einen Sensor-Trigger oder ein Alarmgeräusch enthält: Glasbruch, einen Schrei, einen Schuss, einen Alarm, eine Sirene, einen Rauch- oder Autoalarm oder eine Türklingel. Ereignisse mit nur Bewegung oder anderen Geräuschen, etwa Sprache oder Hundebellen, bleiben draußen, bis du nach ihnen filterst. Eine Kamera ohne Objekterkennung zeigt auch ihre Ereignisse mit nur Bewegung. Auf der [Timeline](/de/recording/timeline-playback) behalten sie ihre schmale Leiste.
+Die [Startseite](/de/cameras/home) und [Aufnahmen](/de/recording/browsing) zeigen ein Ereignis, wenn es ein Objekt, einen Sensor-Trigger oder ein Alarmgeräusch enthält: Glasbruch, einen Schrei, einen Schuss, einen Alarm, eine Sirene, einen Rauch- oder Autoalarm oder eine Türklingel. Ereignisse mit nur Bewegung oder anderen Geräuschen, etwa Sprache oder Hundebellen, bleiben draußen, bis du nach ihnen filterst. Eine Kamera ohne Objekterkennung zeigt auch ihre Ereignisse mit nur Bewegung. Auf der [Zeitleiste](/de/recording/timeline-playback) behalten sie ihre schmale Leiste.
 
 ## Das Bild eines Ereignisses
 
@@ -34,7 +34,7 @@ Eine Kamera, die Erkennungen meldet, ohne zu sagen, wo im Bild sie waren, etwa v
 
 ## Unbewegte Objekte
 
-**Statische Objekte ignorieren** ist in den [Einstellungen → Erkennung](/de/cameras/settings) einer Kamera standardmäßig an: Bleibt ein Objekt (ein geparktes Auto, eine Tonne) eine Weile unbewegt, zählt camera.ui es nicht mehr als Erkennung, auch über spätere Ereignisse hinweg. Die Box siehst du in der Live-Ansicht weiterhin. Sobald sich das Objekt von der Stelle bewegt oder die Kamera schwenkt oder neigt, zählt es wieder. Eine Person, die ihren Platz immer wieder verlässt und zurückkommt, zählt weiter. Kleinere Bewegungen im Sitzen oder Stehen reichen dafür nicht.
+**Stehende Objekte ignorieren** ist in den [Einstellungen → Erkennung](/de/cameras/settings) einer Kamera standardmäßig an: Bleibt ein Objekt (ein geparktes Auto, eine Tonne) eine Weile unbewegt, zählt camera.ui es nicht mehr als Erkennung, auch über spätere Ereignisse hinweg. Die Box siehst du in der Live-Ansicht weiterhin. Sobald sich das Objekt von der Stelle bewegt oder die Kamera schwenkt oder neigt, zählt es wieder. Eine Person, die ihren Platz immer wieder verlässt und zurückkommt, zählt weiter. Kleinere Bewegungen im Sitzen oder Stehen reichen dafür nicht.
 
 ## Der Erkennungsverlauf
 
@@ -42,7 +42,7 @@ Zu jedem Ereignis wird festgehalten, was der Detektor tatsächlich gesehen hat. 
 
 Er geht das Ereignis Bild für Bild mit Bildern aus der Aufnahme durch, behält nur einige Bilder rund um jede Aktivität und zeigt zu jedem Bild die Objekte und die Tracks, zu denen sie gehören, die Bewegungsboxen, die rohen Erkennungen ab 25 % Konfidenz, die Meldungen der kamera-eigenen Erkennung sowie die Zonen, wie sie damals standen. Wo etwas gesehen wurde, aber kein Ereignis daraus wurde, nennt der Verlauf den Grund: unter der Konfidenzschwelle, in einer Privatsphären-Zone, außerhalb der Objektzonen, ein Label, das die Zone nicht annimmt, am Rand eines [gezoomten Bewegungsfensters](/de/detection/ai-backends#wohin-die-erkennung-schaut) angeschnitten oder ein Track, der noch zu jung für eine Bestätigung ist. Bei einer Meldung der Kamera sind die rohen Erkennungen das, was die [Objekt-Assistenz](/de/detection/ai-backends#objekt-assistenz) auf diesem Bild gefunden hat. Was sie gefunden hat, trägt **Objekt-Assistenz**, was nur die Kamera gemeldet hat, **Kamera-KI**. Hat sie ein gemeldetes Objekt nicht gefunden, sagt der Verlauf das, und das Ereignis behält die Meldung der Kamera. Gesichter und Kennzeichen, die an den Einstellungen der Kamera gescheitert sind, erscheinen gestrichelt, mit der Einstellung, die sie verfehlt haben. Hat eine unsicherere Sichtung einen Track weitergetragen, zeigt der Track die Konfidenz dieses Bildes neben der letzten sicheren. Jedes gelesene Gesicht zeigt, wen es getroffen hat oder wer am nächsten kam, wenn niemand passte (beide Personen, wenn zwei etwa gleich nahe kamen), und wie viele Lesungen sich auf den Namen einigen. Jeder Track trägt seinen Zustand, von vorläufig über aktiv, stehend und verloren bis abgegangen.
 
-Für das ganze Ereignis listet **Auslöser**, was es gestartet und am Laufen gehalten hat (Bewegung, Geräusche, Sensoren und Linienüberschreitungen), jeweils mit den Zeitpunkten, gezählt ab dem Start des Ereignisses.
+Für das ganze Ereignis listet **Trigger**, was es gestartet und am Laufen gehalten hat (Bewegung, Geräusche, Sensoren und Linienüberquerungen), jeweils mit den Zeitpunkten, gezählt ab dem Start des Ereignisses.
 
 Gezoomt wird wie in der Live-Ansicht (Mausrad, Pinch, Doppeltipp). Ein Ereignis ohne Aufnahme zeigt seine Erkennungsdaten ohne Bilder. Kann der Browser den Haupt-Stream nicht dekodieren, stammen die Bilder aus dem kleineren und werden über die Zeit zugeordnet statt exakt.
 

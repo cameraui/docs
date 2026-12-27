@@ -18,7 +18,7 @@ Die häufigsten Probleme und wo du nachsiehst. Die **[Logs](/de/admin/logs)** ze
 - Ein roter Kreis oben rechts im Player heißt, die Live-Ansicht ist nicht verfügbar. Fahr mit der Maus darüber oder tippe darauf, dann siehst du den Grund, den die Streaming-Engine gemeldet hat.
 - Prüfe den **Codec** der Quelle im Sources-Tab; sehr ungewöhnliche Codecs brauchen eventuell Transcoding.
 - Probiere einen anderen **Streaming-Modus** in den [Interface-Einstellungen](/de/cameras/settings) der Kamera.
-- Aktiviere **[Hot Modus und Vorladen](/de/cameras/add-camera#quellen-optionen)** für die Quelle, für schnelleres, zuverlässigeres Öffnen.
+- Aktiviere **[Hot-Modus und Vorladen](/de/cameras/add-camera#quellen-optionen)** für die Quelle, für schnelleres, zuverlässigeres Öffnen.
 
 ## Erkennung löst nicht aus
 
@@ -33,21 +33,21 @@ Das OpenVINO-Plugin loggt `libOpenCL.so.1: cannot open shared object file`, wenn
 
 ## Keine Benachrichtigungen
 
-- Prüfe die **[Benachrichtigungs-Einstellungen](/de/notifications/)** auf dem Gerät: Hauptschalter, Ruhezeiten und ob das Gerät registriert ist.
-- Prüfe die Benachrichtigungs-Einstellungen der **Kamera**: welche Objekte, Geräusche und Sensoren sie meldet.
+- Prüfe die **[Benachrichtigungseinstellungen](/de/notifications/)** auf dem Gerät: Hauptschalter, Ruhezeiten und ob das Gerät registriert ist.
+- Prüfe die Benachrichtigungseinstellungen der **Kamera**: welche Objekte, Geräusche und Sensoren sie meldet.
 - Für **Push aufs Handy** brauchst du die native [Mobile-App](/de/install/mobile) (ein Browser bekommt keinen Push), eingerichtete [camera.ui Cloud](/de/remote/cloud) und eingeschaltete Benachrichtigungen unter **Einstellungen → Benachrichtigungen**. Ist Push verstummt, zeigt die App meist einen Hinweis mit einem **Beheben**-Button, der das Handy wieder einrichtet. Eine veraltete App bekommt keinen Push: aktualisiere sie und öffne sie einmal. Siehe [Push aufs Handy bekommen](/de/notifications/#push-aufs-handy-bekommen).
 
 ## Aufnahme funktioniert nicht
 
 - Aufnahmen brauchen ein **aktives Abo**. Siehe [Aufnahmen](/de/recording/).
-- Bestätige, dass der **Aufnahme-Modus** der Kamera gesetzt ist, Continuous oder Event.
+- Bestätige, dass der **Aufnahmemodus** der Kamera gesetzt ist, Durchgehend oder Ereignis.
 - Prüfe den **[Speicher](/de/recording/storage)**: eine volle Disk mit **Strict**-Retention pausiert die Aufnahme, bis du Platz freigibst. **Overwrite** pausiert erst, wenn andere Daten die Disk füllen und keine älteren Aufnahmen mehr zu löschen sind. Die Aufnahme pausiert auch, solange der Speicherpfad nicht erreichbar ist.
 - Wenn **Einstellungen → Aufnahmen** warnt, dass das Speichervolumen klein ist, rotieren die Aufnahmen schnell weg. Entweder ist die Disk wirklich so klein, oder ein erwarteter Speicher-Mount wurde nie eingehängt: prüfe den Pfad unter **[Speicher](/de/recording/storage)**.
 
 ## Server remote nicht erreichbar
 
 - Solange die App sich nicht verbinden kann, nennt sie den Grund, wenn sie ihn kennt, unter **Server nicht erreichbar** oder in der Leiste unten. **Die camera.ui Cloud findet deinen Server gerade nicht** heißt, der Server ist aus oder hat keine Internetverbindung. **Dieser Server öffnet sich nur zu Hause oder über VPN** heißt, es ist noch kein Fernzugriff eingerichtet.
-- Öffne **[Einstellungen → Remote Zugriff](/de/remote/)** und wähle den Info-Button neben dem **Verbindungsstatus**. Die **Verbindungsdetails** nennen die genutzte Adresse, was der Server sieht, und jede probierte Adresse mit Dauer und Fehlergrund. **Details kopieren** kopiert alles für einen Fehlerbericht.
+- Öffne **[Einstellungen → Fernzugriff](/de/remote/)** und wähle den Info-Button neben dem **Verbindungsstatus**. Die **Verbindungsdetails** nennen die genutzte Adresse, was der Server sieht, und jede probierte Adresse mit Dauer und Fehlergrund. **Details kopieren** kopiert alles für einen Fehlerbericht.
 - Bestätige, dass der Cloud-Zugriff **aktiviert** und der Server **registriert** ist, mit verbundenem Tunnel.
 - Im [Cloud-Dashboard](/de/remote/cloud#das-cloud-dashboard) heißt **Cloud-Zugriff ist am Server ausgeschaltet**, dass der Schalter **Aktiviert** in der **Cloud**-Karte des Servers aus ist. **Zuletzt online** markiert einen Server, der die Cloud seitdem nicht mehr erreicht hat. Ist das ein übrig gebliebener Eintrag einer früheren Installation, entferne ihn und öffne den aktuellen.
 - Nutze bei einer direkten Verbindung **Verbindung testen**, um zu prüfen, ob die Adresse erreichbar ist.
