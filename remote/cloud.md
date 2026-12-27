@@ -38,6 +38,8 @@ When a server you own loses its connection to the cloud for more than ten minute
 
 **Remove** in the menu next to a server takes it off your account, also when you can no longer reach the server itself. That frees its place in your plan, so a new server that stopped at **Server limit reached for your plan** can connect afterwards. On a server shared with you, it only ends your own access.
 
+Your account page, behind the round button at the top, has its own **Language**. It also applies to the emails and pushes the cloud sends you, **Same as device** follows the browser or phone. Your servers don't change with it, their language is under [**Settings → Appearance**](/admin/settings).
+
 ## Turning it off
 
 Disabling cloud access ends any active remote sessions and stops [share links](/cameras/shares) from working. Local connections on your network keep working.

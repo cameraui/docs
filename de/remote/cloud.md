@@ -38,6 +38,8 @@ Verliert einer deiner eigenen Server länger als zehn Minuten die Verbindung zur
 
 **Entfernen** im Menü neben einem Server nimmt ihn aus deinem Konto, auch wenn du den Server selbst nicht mehr erreichst. Damit wird sein Platz in deinem Tarif frei, und ein neuer Server, der bei **Server-Limit deines Tarifs erreicht** hängen geblieben ist, lässt sich danach verbinden. Bei einem mit dir geteilten Server beendet das nur deinen eigenen Zugriff.
 
+Deine Kontoseite hinter dem runden Knopf oben hat eine eigene **Sprache**. Sie gilt auch für E-Mails und Pushes, die die Cloud dir schickt, **Wie das Gerät** richtet sich nach Browser oder Handy. Deine Server ändern sich dadurch nicht, ihre Sprache steht unter [**Einstellungen → Erscheinungsbild**](/de/admin/settings).
+
 ## Ausschalten
 
 Den Cloud-Zugriff zu deaktivieren beendet aktive Remote-Sitzungen, und [Share-Links](/de/cameras/shares) funktionieren nicht mehr. Lokale Verbindungen in deinem Netzwerk laufen weiter.
