@@ -45,7 +45,8 @@ Each card is one moment.
 - **Faces and plates.** When a moment also has a recognized face or a read plate, arrows step through its pictures in place, one per person or plate, with the name or plate shown. Someone the camera keeps losing and finding again still gets one picture. The small tiles at the bottom jump to one. With several people in one moment, the main picture lists every name and counts the unknown faces, like Azra +1.
 - **Grouped cards.** A grouped card shows the event's other moments as small previews at the bottom. Each opens its own moment.
 - **Split cards.** With **Ungroup** on, each card shows its place in the event, like 2/3. Hovering one highlights the other cards of the same event.
-- **The dots menu.** Holds what the card does not show itself: the [detection trace](/detection/events-and-detections#the-detection-trace) (admins only), **Ask the assistant**, the download, [**Correct person**](/detection/faces#correcting-a-recognition) (admins only) when a face picture is on screen, and **Select**, **Delete event** and **Delete recording** (admins only, see below).
+- **The dots menu.** Holds what the card does not show itself: the [detection trace](/detection/events-and-detections#the-detection-trace) (admins only), **Ask the assistant**, the download, [**Correct person**](/detection/faces#correcting-a-recognition) (admins only) when a face picture is on screen, and **Select**, **Delete event** and **Delete recording** (admins only, see below). An episode card has the same menu, with **Delete episode** at the end.
+- **The same menu everywhere.** Cards on Home, below a camera's player and in search results open this menu too, and so do the pictures on the timeline and its **Detections**. **Select** is only there where you can select several cards.
 - **Hold to preview.** On a phone or tablet, hold a card: its preview plays larger above the card's menu, a tap beside it closes both. On a computer it plays on hover, and a right-click opens the menu. The preview is zoomed to what the moment was about, with a clock for the frame's time. **No preview** means there is no playable footage, or it did not load in time. An episode card previews its cut: each camera in turn, with name and time.
 
 ## Favorites
@@ -54,7 +55,7 @@ The star on a recording or episode card keeps that moment: automatic [cleanup](/
 
 ## Selecting and deleting
 
-Admins can delete events here: **Delete event** in a card's dots menu removes that event, the dots button in the corner enters select mode for several or all loaded ones. Episodes can be selected too, deleting one deletes its events. Deleted events disappear everywhere at once: Home, the timeline, this list, and every open browser. An episode that loses one of its events gets a new description and is missing from the lists until then.[^delete-disk]
+Admins can delete events here: **Delete event** in a card's dots menu removes that event, the dots button in the corner enters select mode for several or all loaded ones. **Delete episode** removes an episode with all its events, episodes can be selected too. The recordings below a camera's player have the same select mode, **Select** in a card's menu starts it. Deleted events disappear everywhere at once: Home, the timeline, this list, and every open browser. An episode that loses one of its events gets a new description and is missing from the lists until then.[^delete-disk]
 
 **Delete recording** removes the event and its video right away. It works like [deleting a range](/recording/timeline-playback#deleting-a-range) on the timeline: per minute, so other events in those minutes go too, and the most recent minutes can't be deleted yet.
 
