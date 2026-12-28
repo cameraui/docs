@@ -22,6 +22,12 @@ On a touch screen a tap shows the controls, they hide again a few seconds after 
 
 When you review recordings, the player also offers rewind, fast-forward, and playback speed. See [Timeline & playback](/recording/timeline-playback).
 
+## Picture-in-picture in the app
+
+The picture keeps running in a small window when you leave the app while a camera is live or a recording plays. It takes the big player: a camera's page, an opened event or an episode. With several cameras on the screen or while the player is paused nothing starts. Open the app again and the window closes, a recording goes on where it stopped. On the iPhone and iPad a window you opened with the button in the player stays while you use the app, and the button closes it again.
+
+You turn it off for live view and for recordings under **Settings → Appearance → Picture-in-Picture**, separately on each device. The button in the player works either way. With the [app lock](/install/mobile#app-lock) on, the window doesn't start by itself until you allow it there. The same goes on the iPhone and iPad for cameras with [privacy zones](/cameras/zones-and-masks), because the small window shows their picture without the black areas.
+
 ## Detection boxes
 
 With **Detections** on, the player draws a box around everything the camera currently sees, with the type, the confidence and the track number. A camera that reports a detection without a position gets no box.

@@ -56,6 +56,8 @@ Die **App-Sperre mit Face ID oder Fingerabdruck** unter **Konto** in der Serverl
 
 Auf dem iPhone kommst du mit einem Wisch vom linken Rand zurück, überall wo oben ein Zurück-Pfeil steht. Das geht auch, wenn du camera.ui zum Home-Bildschirm hinzugefügt hast.
 
+Ein Wisch nach unten auf dem Bild schließt ein Ereignis, eine Episode oder das Vollbild.
+
 ## iPhone Duo
 
 Im Querformat und auf dem zugeklappten Display teilen sich die Tab-Leiste und die Knöpfe einer Seite eine Spalte am Rand. Passen beide nicht hinein, klappt die Tab-Leiste auf den aktuellen Tab zusammen: Antippen öffnet sie.

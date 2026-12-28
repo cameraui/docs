@@ -144,7 +144,7 @@ Not hidden:
 - The recording on disk, and anything you export or download from it.
 - Video clips attached to push notifications.
 - RTSP, and everything that reads it: HomeKit live and HomeKit recordings, the Home Assistant stream, and other apps.
-- Picture-in-picture, which pops the bare video out of the page and leaves the black area behind.
+- Picture-in-picture in a browser and on the iPhone and iPad, which shows the bare video without the black area. When you leave the app there, the window opens by itself for a camera with privacy zones only after you allow it under **Settings → Appearance → Picture-in-Picture**. The small window of the Android app shows the area black.
 
 If an area must never be filmed at all, point the camera elsewhere, or use the camera's own privacy mask if it has one, which blanks the area before the picture reaches camera.ui.
 

@@ -144,7 +144,7 @@ Nicht verdeckt:
 - Die Aufnahme auf der Disk und alles, was du daraus exportierst oder herunterlädst.
 - Video-Clips in Push-Benachrichtigungen.
 - RTSP und alles, was darauf zugreift: HomeKit live und HomeKit-Aufnahmen, der Home-Assistant-Stream und andere Apps.
-- Bild-in-Bild, das das nackte Video aus der Seite heraushebt und den schwarzen Bereich zurücklässt.
+- Bild-in-Bild im Browser und auf iPhone und iPad, das das nackte Video ohne den schwarzen Bereich zeigt. Verlässt du dort die App, öffnet sich das Fenster bei einer Kamera mit Privatzonen erst von selbst, wenn du es unter **Einstellungen → Erscheinungsbild → Bild-in-Bild** erlaubst. Im kleinen Fenster der Android-App ist der Bereich schwarz.
 
 Soll ein Bereich gar nicht gefilmt werden, richte die Kamera anders aus, oder nutze die Privatsphärenmaske der Kamera selbst, falls sie eine hat: die schwärzt den Bereich, bevor das Bild bei camera.ui ankommt.
 

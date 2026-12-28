@@ -22,6 +22,12 @@ Auf einem Touchscreen zeigt ein Tipp die Steuerung, sie verschwindet wieder ein 
 
 Beim Durchsehen von Aufnahmen bietet der Player außerdem Zurückspulen, Vorspulen und Wiedergabegeschwindigkeit. Siehe [Zeitleiste & Wiedergabe](/de/recording/timeline-playback).
 
+## Bild-in-Bild in der App
+
+Das Bild läuft in einem kleinen Fenster weiter, wenn du die App verlässt, während eine Kamera live ist oder eine Aufnahme läuft. Es gilt für den großen Player: die Seite einer Kamera, ein geöffnetes Ereignis oder eine Episode. Bei mehreren Kameras auf dem Bildschirm oder im pausierten Player startet nichts. Öffnest du die App wieder, schließt sich das Fenster, eine Aufnahme läuft an der Stelle weiter, an der es war. Auf iPhone und iPad bleibt ein Fenster, das du mit dem Knopf im Player geöffnet hast, offen, solange du in der App bist, und geht mit demselben Knopf wieder zu.
+
+Für Livebild und Aufnahmen schaltest du es unter **Einstellungen → Erscheinungsbild → Bild-in-Bild** ab, auf jedem Gerät getrennt. Der Knopf im Player geht in jedem Fall. Mit aktiver [App-Sperre](/de/install/mobile#app-sperre) startet das Fenster erst von selbst, wenn du es dort erlaubst. Das gilt auf iPhone und iPad auch für Kameras mit [Privatzonen](/de/cameras/zones-and-masks), denn das kleine Fenster zeigt ihr Bild ohne die schwarzen Flächen.
+
 ## Erkennungsboxen
 
 Ist **Erkennungen** an, zeichnet der Player um alles, was die Kamera gerade sieht, eine Box mit Typ, Konfidenz und Track-Nummer. Eine Kamera, die eine Erkennung ohne Position meldet, bekommt keine Box.

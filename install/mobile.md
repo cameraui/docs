@@ -56,6 +56,8 @@ An app signed in with your camera.ui account receives push notifications for eve
 
 On the iPhone, a swipe from the left edge goes back wherever the top bar shows a back arrow. This also works in camera.ui added to the home screen.
 
+A swipe down on the picture closes an event, an episode or fullscreen.
+
 ## iPhone Duo
 
 In landscape and on the closed display, the tab bar and the buttons of a page share a column at the edge. When both don't fit, the tab bar folds into the current tab: tap it to open it.

@@ -41,7 +41,7 @@ Hinter dem Zahnrad oben rechts:
 
 Jede Karte ist ein Moment.
 
-- **Zeit und Kamera.** Die Karte öffnet die Wiedergabe an diesem Moment.
+- **Zeit und Kamera.** Die Karte öffnet die Wiedergabe an diesem Moment. Auf dem Handy schließt sie ein Wisch nach unten auf dem Titel oder dem Bild.
 - **Gesichter und Kennzeichen.** Hat ein Moment auch ein erkanntes Gesicht oder ein gelesenes Kennzeichen, blättern Pfeile an Ort und Stelle durch seine Bilder, eines pro Person oder Kennzeichen, mit Name oder Kennzeichen. Wen die Kamera immer wieder verliert und wiederfindet, bekommt trotzdem nur ein Bild. Die kleinen Kacheln unten springen zu einem. Sind mehrere Personen im Moment, nennt das Hauptbild alle Namen und zählt die unbekannten Gesichter mit, etwa Azra +1.
 - **Gruppierte Karten.** Eine gruppierte Karte zeigt die anderen Momente des Ereignisses als kleine Vorschauen unten. Jede öffnet ihren eigenen Moment.
 - **Geteilte Karten.** Mit **Aufteilen** an zeigt jede Karte ihre Position im Ereignis, etwa 2/3. Zeigst du auf eine, werden die anderen Karten desselben Ereignisses hervorgehoben.
