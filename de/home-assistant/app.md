@@ -57,6 +57,8 @@ Die Seite [Hardwarebeschleunigung](/de/install/hardware-acceleration) erklärt, 
 
 Das Verzeichnis `/media` ist mit Schreibrechten ins App eingebunden. Mit dem Standard-`recordings_path` `/media/camera.ui` erscheinen die Aufnahmen des NVR im **Medien**-Browser von Home Assistant.
 
+Für Aufnahmen auf einer externen Platte füg sie in Home Assistant unter **Einstellungen → System → Speicher** als lokale Disk mit der Verwendung **Medien** hinzu. Sie muss schon formatiert sein, zum Beispiel mit ext4. Danach liegt sie unter `/media/<Name>`. In camera.ui stellst du den **Storage Path** unter **Einstellungen → Aufnahmen** auf einen Ordner darauf, etwa `/media/nvr/camera.ui`. Welche Platten mithalten und wie du vorhandene Aufnahmen mitnimmst, steht unter [Speicher & Aufbewahrung](/de/recording/storage).
+
 ## Backups und Updates
 
 Home Assistant sichert das Verzeichnis `/data` des Apps, in dem Konfiguration, Datenbank und TLS-Zertifikate liegen. Drei Unterbäume sind vom Backup **ausgeschlossen**: der heruntergeladene Server, die Python-Umgebung und die installierten Plugins. Die werden beim Wiederherstellen neu geladen, also braucht ein Restore eine Internetverbindung, genau wie ein erster Start. Ebenfalls ausgenommen sind die [geplanten Backups](/de/admin/backup#geplante-backups) von camera.ui in ihrem Standardordner und unfertige Restore-Uploads.

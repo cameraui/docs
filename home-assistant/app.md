@@ -57,6 +57,8 @@ The [Hardware acceleration](/install/hardware-acceleration) page explains how th
 
 The `/media` directory is mapped into the app with read-write access. With the default `recordings_path` of `/media/camera.ui`, recordings written by the NVR appear in Home Assistant's **Media** browser.
 
+To record to an external drive, add it in Home Assistant under **Settings → System → Storage → Add storage**, with **Local disk** as the type and **Media** as the usage. It has to be formatted already, for example with ext4. The drive then appears as `/media/<name>`. In camera.ui, set the **Storage Path** under **Settings → Recordings** to a folder on it, such as `/media/nvr/camera.ui`. [Storage & retention](/recording/storage) covers which drives keep up and how to take existing recordings along.
+
 ## Backups and updates
 
 Home Assistant backs up the app's `/data` directory, which holds your configuration, database, and TLS certificates. Three subtrees are **excluded** from backups: the downloaded server, the Python environment, and installed plugins. These are re-downloaded on restore, so restoring a backup needs an internet connection, the same as a first start. camera.ui's own [scheduled backups](/admin/backup#scheduled-backups) in their default folder and unfinished restore uploads are left out as well.
