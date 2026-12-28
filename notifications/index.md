@@ -43,7 +43,19 @@ Phone push needs all of these. If one is missing, alerts only land in the in-app
 
 **Push repairs itself after a reinstall.** Reinstalling the app, clearing its data or a new phone resets the push token, and the app re-registers with the server in the background. If it can't (the phone's notification permission is off, say), a **Push notifications stopped working** note with a **Fix** button appears on any screen. **Re-sync** in **Settings → Notifications** does the same. The **This device** row only asks for a sync when the server really doesn't know this phone.
 
-**Mute from the push.** Press and hold a camera push and pick **Mute this camera for 1 hour** or **Mute all cameras for 1 hour**. Both apply to this phone and to the server the push came from, and alerts about camera.ui itself still come through. To drop the buttons from one server's pushes, turn off **Mute buttons** under **General** in its [notification settings](#your-notification-settings).
+**Mute from the push.** Press and hold a camera push and pick **Mute camera for 1 hr** or **Mute all for 1 hr**. Both apply to this phone and to the server the push came from, and alerts about camera.ui itself still come through. To drop the buttons from one server's pushes, turn off **Mute buttons** under **Push on this device** in its [notification settings](#your-notification-settings).
+
+### The opened push on the iPhone
+
+On iPhone and iPad, press and hold a camera push to open it. You see the moment and switch sensors without opening the app:
+
+- **Clip and Live.** The clip plays right away, **Live** changes to the live picture of the camera. Drag the bar to move through the clip, tap the picture to pause it, and turn on the sound with the speaker. Without [Video in push](#what-each-camera-alerts-you-about) you see the picture instead of the clip. When an alert covers several cameras, the arrow in the live picture shows the next one.
+- **Talk.** In the live picture of a camera with [two-way audio](/cameras/live-view#two-way-audio). It opens the app on that camera with the microphone on.
+- **Sensors.** Up to six of them, such as lights, locks, sirens and blinds. Tap to switch, drag sideways for brightness, position or speed. Unlocking, opening, disarming and sounding a siren needs a hold, and on a locked phone the hold opens the app instead. Switching takes an admin account, everyone else sees the states.
+
+Without a selection of your own, the sensors of the camera come first, then those of its room. Change that per camera with **Sensors in the opened push**, see [What each camera alerts you about](#what-each-camera-alerts-you-about). When they can be used is set per phone under **Push on this device**.
+
+The live picture and the sensors come straight from your server, so away from home they need [remote access](/remote/).
 
 ### Push without a subscription
 
@@ -79,6 +91,7 @@ Alerts are end-to-end encrypted before they leave your server. camera.ui Cloud, 
 
 - **Master switch.** All notifications on or off. Off for a new account, and the other sections only appear once it's on.
 - **This device.** On a phone, shows whether it gets push. **Sync this device** sets it up again after you removed it from the device list. In the desktop app, this switches native notifications on or off for that computer alone. In a browser, it turns [push in the browser](#push-in-the-browser) on or off.
+- **Push on this device.** Mobile app only, its own card. **Mute buttons** adds the two buttons under a camera push. On iPhone and iPad, **Sensors in the opened push** decides whether they are always usable, usable or shown only in the live picture, or off.
 - **Live view on events.** Desktop app only, its own card. See [Live view on the desktop](#live-view-on-the-desktop).
 - **Quiet hours.** Silence non-critical alerts during a daily window. Critical alerts still come through, and the in-app list stays current.
 - **Bell.** What the bell lists and counts: **Warnings and errors**, **Cameras**, **Plugins**, **System**, **Automations** and **Sensors**, each with its own switch. Warnings and errors follow only their own switch, wherever they come from. What you switch off still reaches your devices and stays in the full list.
@@ -114,6 +127,7 @@ Each camera has its own notification settings, in the camera's [settings](/camer
 - **Notification speed.** How long to wait for a good picture. **Immediate** sends right away, with a picture only if one is ready. **Balanced** (the default) waits up to 2 seconds, **Best** up to 4. With **Balanced** or **Best**, a camera that detects objects itself and has an object or alert zone waits up to 5 seconds for [object assist](/cameras/zones-and-masks) to find the object. A recognized face always sends immediately, and the picture is updated quietly afterwards. With **Moment Pushes** a detection push goes out once when the moment ends, so this setting does not apply to it.
 - **Cooldown (seconds).** A quiet period after an alert. 30 seconds by default, up to 600. Doorbell and alarms bypass it.
 - **Video in push.** Attach a short clip of the moment to the push. On iPhone it plays right in the notification, on Android the expanded notification animates the clip frame by frame,[^androidframes] and the in-app alert opens with a player. Uses the lowest recorded quality. Off by default.
+- **Sensors in the opened push.** What you can switch in [the opened push on the iPhone](#the-opened-push-on-the-iphone). **Automatic** takes the sensors of the camera and its room, **Own selection** up to six from any room, in the order you drag them into. An empty selection shows none. Applies to every account and phone.
 
 ## Pushes with an AI description
 
@@ -142,7 +156,7 @@ The alert carries the sensor's name and room, and tapping it opens the sensor's 
 **Critical alerts**, like a doorbell ring or an alarm, are delivered immediately and ignore both the cooldown and quiet hours.
 
 [^license]: Push notifications to the mobile apps require an active camera.ui subscription, except for [a few important alerts](#push-without-a-subscription).
-[^device]: The **This device** row and the **Live view on events** card are the exception. They only affect the phone, computer or browser you are on.
+[^device]: The **This device** row and the **Push on this device** and **Live view on events** cards are the exception. They only affect the phone, computer or browser you are on.
 [^popup]: Only while the app runs. On Windows and Linux, closing the window quits the app unless [Close to tray](/install/desktop#the-tray-icon) is on.
 [^admin]: Only admins see the system notifications section.
 [^remote]: camera.ui checks its connection to the camera.ui Cloud and its own Cloudflare tunnel. A custom domain behind your own proxy is not checked.

@@ -43,7 +43,19 @@ Push aufs Handy braucht alles davon. Fehlt eines, landen Alarme nur in der In-Ap
 
 **Push repariert sich nach einer Neuinstallation selbst.** Neu installieren, App-Daten löschen oder ein neues Handy setzt den Push-Token zurück, und die App registriert sich im Hintergrund neu beim Server. Klappt das nicht (etwa weil die Benachrichtigungs-Berechtigung aus ist), erscheint auf jedem Bildschirm ein Hinweis **Push-Benachrichtigungen kommen nicht mehr an** mit einem **Beheben**-Button. **Erneut synchronisieren** unter **Einstellungen → Benachrichtigungen** tut dasselbe. Die Zeile **Dieses Gerät** verlangt nur dann eine Synchronisierung, wenn der Server dieses Handy wirklich nicht kennt.
 
-**Stummschalten aus dem Push.** Halte einen Kamera-Push gedrückt und wähle **Diese Kamera 1 Stunde stummschalten** oder **Alle Kameras 1 Stunde stummschalten**. Beides gilt für dieses Handy und den Server, von dem der Push kam, Alarme über camera.ui selbst kommen weiter an. Willst du die Knöpfe in den Pushes eines Servers nicht, schalte dort unter **Allgemein** in den [Benachrichtigungseinstellungen](#deine-benachrichtigungseinstellungen) **Stumm-Knöpfe** aus.
+**Stummschalten aus dem Push.** Halte einen Kamera-Push gedrückt und wähle **Kamera 1 Std. stumm** oder **Alle 1 Std. stumm**. Beides gilt für dieses Handy und den Server, von dem der Push kam, Alarme über camera.ui selbst kommen weiter an. Willst du die Knöpfe in den Pushes eines Servers nicht, schalte dort unter **Push auf diesem Gerät** in den [Benachrichtigungseinstellungen](#deine-benachrichtigungseinstellungen) **Stumm-Knöpfe** aus.
+
+### Der geöffnete Push auf dem iPhone
+
+Auf iPhone und iPad hältst du einen Kamera-Push gedrückt, um ihn zu öffnen. Du siehst den Moment und schaltest Sensoren, ohne die App zu öffnen:
+
+- **Clip und Live.** Der Clip läuft sofort, **Live** wechselt zum Livebild der Kamera. Am Balken spulst du durch den Clip, ein Tipp aufs Bild hält ihn an, der Lautsprecher schaltet den Ton ein. Ohne [Video in der Benachrichtigung](#worüber-jede-kamera-dich-alarmiert) steht dort das Bild statt des Clips. Betrifft ein Alarm mehrere Kameras, zeigt der Pfeil im Livebild die nächste.
+- **Sprechen.** Im Livebild einer Kamera mit [Gegensprechen](/de/cameras/live-view#gegensprechen). Öffnet die App bei dieser Kamera mit eingeschaltetem Mikrofon.
+- **Sensoren.** Bis zu sechs, etwa Lichter, Schlösser, Sirenen und Rollos. Ein Tipp schaltet, seitliches Ziehen stellt Helligkeit, Position oder Stufe ein. Zum Aufschließen, Öffnen, Unscharfschalten und für die Sirene hältst du die Kachel gedrückt, bei gesperrtem Handy öffnet das Halten stattdessen die App. Schalten braucht ein Admin-Konto, alle anderen sehen die Zustände.
+
+Ohne eigene Auswahl kommen zuerst die Sensoren der Kamera, dann die aus ihrem Raum. Das änderst du pro Kamera mit **Sensoren im geöffneten Push**, siehe [Worüber jede Kamera dich alarmiert](#worüber-jede-kamera-dich-alarmiert). Wann sie bedienbar sind, legst du pro Handy unter **Push auf diesem Gerät** fest.
+
+Livebild und Sensoren kommen direkt von deinem Server, unterwegs brauchen sie also den [Fernzugriff](/de/remote/).
 
 ### Push ohne Abo
 
@@ -79,6 +91,7 @@ Alarme werden Ende-zu-Ende-verschlüsselt, bevor sie deinen Server verlassen. ca
 
 - **Hauptschalter.** Alle Benachrichtigungen an oder aus. Bei einem neuen Konto aus, die übrigen Bereiche erscheinen erst, wenn er an ist.
 - **Dieses Gerät.** Zeigt auf dem Handy, ob es Push bekommt. **Dieses Gerät synchronisieren** richtet es wieder ein, nachdem du es aus der Geräteliste entfernt hast. In der Desktop-App schaltest du hier die nativen Benachrichtigungen für diesen einen Computer an oder aus. Im Browser schaltest du hier [Push im Browser](#push-im-browser) an oder aus.
+- **Push auf diesem Gerät.** Nur in der Mobile-App, eine eigene Karte. **Stumm-Knöpfe** zeigt die zwei Knöpfe unter einem Kamera-Push. Auf iPhone und iPad legt **Sensoren im geöffneten Push** fest, ob sie immer bedienbar sind, nur beim Livebild bedienbar oder zu sehen oder aus.
 - **Live-Bild bei Ereignissen.** Nur in der Desktop-App, eine eigene Karte. Siehe [Live-Bild am Computer](#live-bild-am-computer).
 - **Ruhezeiten.** Nicht-kritische Alarme in einem täglichen Zeitfenster stummschalten. Kritische Alarme kommen trotzdem durch, und die In-App-Liste bleibt aktuell.
 - **Glocke.** Was die Glocke auflistet und zählt: **Warnungen und Fehler**, **Kameras**, **Plugins**, **System**, **Automationen** und **Sensoren**, jeweils mit eigenem Schalter. Warnungen und Fehler richten sich nur nach ihrem eigenen Schalter, egal woher sie kommen. Was du ausschaltest, kommt weiter auf deinen Geräten an und bleibt in der ganzen Liste.
@@ -114,6 +127,7 @@ Jede Kamera hat eigene Benachrichtigungseinstellungen, in den [Einstellungen](/d
 - **Geschwindigkeit.** Wie lange auf ein gutes Bild gewartet wird. **Sofort** sendet sofort, mit Bild nur, wenn schon eines da ist. **Ausgewogen** (Standard) wartet bis zu 2 Sekunden, **Beste** bis zu 4. Mit **Ausgewogen** oder **Beste** wartet eine Kamera, die selbst erkennt und eine Objekt- oder Alarmzone hat, bis zu 5 Sekunden, bis die [Objekt-Assistenz](/de/cameras/zones-and-masks) das Objekt gefunden hat. Ein erkanntes Gesicht sendet immer sofort, das Bild wird danach leise nachgereicht. Mit **Moment Pushes** geht ein Erkennungs-Push einmal am Ende des Moments raus, für ihn gilt diese Einstellung nicht.
 - **Sperrzeit (Sekunden).** Eine Ruhephase nach einem Alarm. Standardmäßig 30 Sekunden, bis zu 600. Türklingel und Alarme umgehen sie.
 - **Video in der Benachrichtigung.** Hängt einen kurzen Clip des Moments an den Push. Auf dem iPhone spielt er direkt in der Benachrichtigung, auf Android animiert die aufgeklappte Benachrichtigung den Clip Bild für Bild,[^androidframes] und der In-App-Alarm öffnet mit einem Player. Nutzt die niedrigste aufgezeichnete Qualität. Standardmäßig aus.
+- **Sensoren im geöffneten Push.** Was du im [geöffneten Push auf dem iPhone](#der-geöffnete-push-auf-dem-iphone) schaltest. **Automatik** nimmt die Sensoren der Kamera und ihres Raums, **Eigene Auswahl** bis zu sechs aus allen Räumen, in der Reihenfolge, in die du sie ziehst. Eine leere Auswahl zeigt keine. Gilt für alle Konten und Handys.
 
 ## Pushes mit KI-Beschreibung
 
@@ -142,7 +156,7 @@ Der Alarm trägt Namen und Raum des Sensors, ein Tipp darauf öffnet den Verlauf
 **Kritische Alarme**, etwa ein Türklingel-Läuten oder ein Alarm, werden sofort zugestellt und ignorieren sowohl die Sperrzeit als auch die Ruhezeiten.
 
 [^license]: Push-Benachrichtigungen an die Mobile-Apps erfordern ein aktives camera.ui-Abo, bis auf [wenige wichtige Alarme](#push-ohne-abo).
-[^device]: Die Zeile **Dieses Gerät** und die Karte **Live-Bild bei Ereignissen** sind die Ausnahme. Sie betreffen nur das Handy, den Computer oder den Browser, an dem du gerade bist.
+[^device]: Die Zeile **Dieses Gerät** und die Karten **Push auf diesem Gerät** und **Live-Bild bei Ereignissen** sind die Ausnahme. Sie betreffen nur das Handy, den Computer oder den Browser, an dem du gerade bist.
 [^popup]: Nur solange die App läuft. Unter Windows und Linux beendet Schließen des Fensters die App, außer [In den Tray schließen](/de/install/desktop#das-tray-symbol) ist an.
 [^admin]: Den Bereich mit den Systembenachrichtigungen sehen nur Admins.
 [^remote]: camera.ui prüft die Verbindung zur camera.ui Cloud und den eigenen Cloudflare-Tunnel. Eine eigene Domain hinter deinem Proxy prüft camera.ui nicht.
